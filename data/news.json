@@ -1,11 +1,53 @@
 {
-  "last_updated": "2026-11-30T20:36:34.171885+00:00",
+  "last_updated": "2026-12-01T12:51:30.066519+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Thailand Loses 160,000 Winter Seats With Norse Atlantic\u2019s Collapse",
+      "link": "https://skift.com/2026/12/01/thailand-loses-160000-winter-seats-with-norse-atlantics-collapse/",
+      "published": "Tue, 01 Dec 2026 12:26:16 +0000",
+      "summary": "Thailand needs European long-haul seats to offset weak Chinese demand. Norse couldn&apos;t survive higher fuel costs, and the national carrier isn&apos;t rushing to fill the gap. Unless a rival steps in, the UK and Nordic winter peak will shrink.",
+      "source": "Skift"
+    },
+    {
+      "title": "The Surprising Economics of Travel\u2019s Biggest Experiences Platforms",
+      "link": "https://skift.com/2026/12/01/the-surprising-economics-of-travels-biggest-experiences-platforms/",
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "The largest tours and activities platforms have taken very different paths to scale, and their profitability suggests size alone tells little about their economics.",
+      "source": "Skift"
+    },
+    {
+      "title": "Hormuz Crisis Didn\u2019t Touch SAF Supply, but Its Price Rose Anyway",
+      "link": "https://skift.com/2026/12/01/hormuz-crisis-didnt-touch-saf-supply-but-its-price-rose-anyway/",
+      "published": "Tue, 01 Dec 2026 11:32:39 +0000",
+      "summary": "Airlines are betting their climate plans on SAF, but they can&apos;t see what it really costs. Jet fuel prices surged after Hormuz, and SAF rose by almost exactly the same amount. The reason lies in how deals are written.",
+      "source": "Skift"
+    },
+    {
+      "title": "Japanese OTA Adventure Buys Its Way Into India and the Gulf",
+      "link": "https://skift.com/2026/12/01/japanese-ota-adventure-buys-its-way-into-india-and-the-gulf/",
+      "published": "Tue, 01 Dec 2026 10:47:09 +0000",
+      "summary": "Adventure is paying for a ready-made network of 6,200 travel agents rather than building one. The catch is a business that keeps about three cents of every dollar it sells, in a wholesale market where margins are shrinking.",
+      "source": "Skift"
+    },
+    {
+      "title": "Adani Says It Wants to Invest in Indian Airlines After Months of Mixed Signals",
+      "link": "https://skift.com/2026/11/30/adani-says-it-wants-to-invest-in-indian-airlines-after-months-of-mixed-signals/",
+      "published": "Tue, 01 Dec 2026 04:55:06 +0000",
+      "summary": "India needs more airlines, and Adani has the money to back one. The harder question is whether the country&apos;s biggest private airport operator can own part of a carrier while staying neutral toward all the others that use its airports.",
+      "source": "Skift"
+    },
+    {
+      "title": "United\u2019s AI Ban Works\u00a0\u2014 But Only If AI Agents Agree",
+      "link": "https://skift.com/2026/11/30/uniteds-ai-ban-works-but-only-if-ai-agents-agree/",
+      "published": "Mon, 30 Nov 2026 21:17:54 +0000",
+      "summary": "Travel companies want control over who does the booking. But for now, enforcing agentic AI bans isn&apos;t fully in their control either.",
+      "source": "Skift"
+    },
     {
       "title": "Tripadvisor Moves to Block Activist Investor, Keeps a Sale in Play",
       "link": "https://skift.com/2026/11/30/tripadvisor-moves-to-block-activist-investor-keeps-a-sale-in-play/",
@@ -21,46 +63,32 @@
       "source": "Skift"
     },
     {
-      "title": "Lindblad Goes Private in $3.2 Billion Deal With Cond\u00e9 Nast Owner",
-      "link": "https://skift.com/2026/11/30/breaking-lindblad-goes-private-in-3-2-billion-deal-with-conde-nast-owner/",
-      "published": "Mon, 30 Nov 2026 13:57:15 +0000",
-      "summary": "Lindblad has spent a decade assembling a portfolio of founder-led adventure travel businesses. Its new owner has the capital and long-term investment horizon to accelerate that strategy.",
-      "source": "Skift"
+      "title": "FAA contractor identifies cause of outage that disrupted more than 18,000 flights - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSTFjamNqck1NX3VfSFR5R2RabUJiYXFDa29hZ25HNTR4X1UtcGhRZmF3WmVlRTZ1T0x3VHlIOER6Tkx2SUpUNTJ2R194VnVwalhJUXA0WTFPakUtTWdXc0VTeTdNYXdESVFoV29TdnpIVkFPejFlSDZGc0g1bkE0NW5UTTRFdTFPQ3NrMkQzNTV3NGNEZjd5VTJDYldkRFVzSWdnNEEwSnR5ZnVKb040bm8wNDhqVjRSQTZiaHhiS0JVdmdNQ2liOGFJcVlBZw?oc=5",
+      "published": "Tue, 01 Dec 2026 11:25:33 GMT",
+      "summary": "FAA contractor identifies cause of outage that disrupted more than 18,000 flights&nbsp;&nbsp;Yahoo",
+      "source": "Google News Travel"
     },
     {
-      "title": "Airlines Say SAF Is Too Expensive, but the EU Asks If It\u2019s Too Cheap",
-      "link": "https://skift.com/2026/11/30/airlines-say-saf-is-too-expensive-but-the-eu-asks-if-its-too-cheap/",
-      "published": "Mon, 30 Nov 2026 12:53:54 +0000",
-      "summary": "Europe built its aviation decarbonization plan on SAF which, today, hinges on Chinese and Asian supplies. Shielding EU producers from cheap imports could help domestic supply in the long run but leaves airlines paying even more for a fuel they have long argued is too expensive.",
-      "source": "Skift"
+      "title": "FAA reveals technical issue which forced a nationwide air travel ground stop - CNN",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONExVWi1NbS15bHhpNDZOV2M1Tk5ycG16dHdFUm5tNHc5VWFJcjBjV1p2UWNWMDFDX1BVTk92TUxwa05LLUtLVVJlYlhLQkMzZEU2cW5ZSzZZREN1WGdVVmt4czRCRE14UUpYR0JVSU9KSmVUSjBQUE10YkdnNU16QjdUTktaU1E?oc=5",
+      "published": "Tue, 01 Dec 2026 11:49:31 GMT",
+      "summary": "FAA reveals technical issue which forced a nationwide air travel ground stop&nbsp;&nbsp;CNN",
+      "source": "Google News Travel"
     },
     {
-      "title": "Expedia\u2019s Biggest Buying Spree Since 2015 Looks Nothing Like the Last One",
-      "link": "https://skift.com/2026/11/30/expedias-biggest-buying-spree-since-2015-looks-nothing-like-the-last-one/",
-      "published": "Mon, 30 Nov 2026 11:00:00 +0000",
-      "summary": "Expedia&apos;s Ariane Gorin is the new M&amp;A gunslinger in town. She&apos;s buying mostly smaller brands for tech and supply, and risks adding complexity to the mix.",
-      "source": "Skift"
+      "title": "What caused the nationwide FAA ground stop? We may finally know - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1pSN2dFYlFpaFc5VS1LUnAwZW5SY2UzczlBdmgwY1p0ak5QV043ZWpHVVY1SUkxc0RBUmdoTnpTZUtkOUF3VWNIR1N0RlFFRFlTNDB4X1FSWnM2TEUtclNFU1lBcGZjM2RTejg4X0V0enZUVXZ3YWZZajdNdTNfQmRUMzdTYlNvb3VZVnQ0RmVFSmdCVGsyWlJmel81QQ?oc=5",
+      "published": "Tue, 01 Dec 2026 11:55:00 GMT",
+      "summary": "What caused the nationwide FAA ground stop? We may finally know&nbsp;&nbsp;USA Today",
+      "source": "Google News Travel"
     },
     {
-      "title": "Marriott Tests Outdoor Collection With Eight Rare India Hotels",
-      "link": "https://skift.com/2026/11/30/marriott-tests-outdoor-collection-with-eight-rare-india-hotels/",
-      "published": "Mon, 30 Nov 2026 06:30:00 +0000",
-      "summary": "Eight hotels will barely move Marriott\u2019s room-count needle. But the Rare India deal gives Bonvoy a foothold in experiential travel and Marriott a new way to grow through independent hotel partnerships.",
-      "source": "Skift"
-    },
-    {
-      "title": "Leonardo\u2019s UK Loss Shows the Cost of Renting Hotels",
-      "link": "https://skift.com/2026/11/27/leonardos-uk-loss-shows-the-cost-of-renting-hotels/",
-      "published": "Fri, 27 Nov 2026 15:50:11 +0000",
-      "summary": "Leonardo&apos;s UK hotels are making money from guests, but not enough to cover the rent. With costs rising and more rooms coming onto the market, the lease-heavy model that let hotel groups expand fast in the UK is starting to look like a liability.",
-      "source": "Skift"
-    },
-    {
-      "title": "Norse Atlantic Collapses as Norwegian Arm Files for Bankruptcy",
-      "link": "https://skift.com/2026/11/27/norse-atlantic-collapses-as-norwegian-arm-files-for-bankruptcy/",
-      "published": "Fri, 27 Nov 2026 15:44:52 +0000",
-      "summary": "Norse\u2019s efforts to diversify beyond low-cost, long-haul flying ultimately proved insufficient to keep its planes in the air. The focus now shifts to what, if anything, can be salvaged from the business.",
-      "source": "Skift"
+      "title": "Flights delayed across US on one of busiest travel days of the year - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xQ0dfbFVWMkJhV0NqaU5qcHJ4LVE1MEhybGhxWVZTcFVSYzRoLXVGeEJWOWtQUHpYRGJKc21qZEVaYlFtbmwzVTl6ejBoZ1VqcVp3TXF0N01SMTQ?oc=5",
+      "published": "Mon, 30 Nov 2026 01:28:40 GMT",
+      "summary": "Flights delayed across US on one of busiest travel days of the year&nbsp;&nbsp;BBC",
+      "source": "Google News Travel"
     },
     {
       "title": "63 million under alerts as powerful winds, difficult weather impact last of Thanksgiving travel for some - CBS News",
@@ -70,10 +98,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Thanksgiving travelers head home by air and road on one of the year\u2019s busiest travel days - CNN",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSWmtpRnlYWFpaczZRX0w0eFQxaTRWYm52QjZEcXc1bFQ4bVIxMlpfU1lqSS1NdVFuaFRweDFIbzgxMXpHNUVJaEdyUExpUFY1c3VTTjBQd2lzdTIt?oc=5",
-      "published": "Sun, 29 Nov 2026 17:15:04 GMT",
-      "summary": "Thanksgiving travelers head home by air and road on one of the year\u2019s busiest travel days&nbsp;&nbsp;CNNFlights delayed across US on one of busiest travel days of the year&nbsp;&nbsp;BBCThanksgiving Travelers Brace for Busy Airports After Aviation Problems&nbsp;&nbsp;The New York",
+      "title": "Over 1,144 flights delayed, 98 canceled amid widespread U.S. travel disruptions - NJ.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG83UnhiVkRvZkJvZHdiVXVtdW1FTmNwTkdIcldJLS14aEVSS3hzeGx5ZllFT3Q3ZEY0Ml91aEdiaTFibG5uVjY0eVA4SU9yOVNOY2lkck93VmhxeTNqYUhPdU8zbEZydWc1UnJydGhTRThOR19tM3E4aHdGd0U2RFZrazdzOWpfSUM5YVZfNlRCY0hON0dfeUE3ZU1NTGZ3SlI3ODlmbXFFNlVJLVpRazZB0gHGAUFVX3lxTE5WNFVyNDVIRGlJQXF0WjZCVHNHampNcF8wOTFiNGtkRHNwWk9xcmlTYnlTU2tUcXVHYjN4c050dzlEWTRaSWVPeGxfQmlLNHN5RF85SlBULVM0SmlRWmZjVVRWZHVvNm5pVndhTTFVRGhYVmo0WTRLMFNSMUR1am50cW14eENmczhhTjZNSTJYcE1XblFzNmRoT05JOUpEaHF0bGs0N0F3U3dCZ2hkd3BRaXpFYU14YkRqYWZ5XzYzMDZHQ2FiZw?oc=5",
+      "published": "Mon, 30 Nov 2026 15:05:00 GMT",
+      "summary": "Over 1,144 flights delayed, 98 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
       "source": "Google News Travel"
     },
     {
@@ -84,38 +112,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Map Shows Where Storms Are Set To Hamper Post-Thanksgiving Travel - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aWEd4WUkwcDQ5UEptMU9wYXlFVVpLX0U2cGVZcXFuRmdkSjZ3cFVxdVJocjlZOWJhZ2ZQYklPRTY5dlZtTjZrZFdYMmNxOGZxWnplWDFUUmlNelVkQ2ZVbXAzWUQ0c3RPeklvc1YwdWM3dw?oc=5",
-      "published": "Sat, 28 Nov 2026 16:29:00 GMT",
-      "summary": "Map Shows Where Storms Are Set To Hamper Post-Thanksgiving Travel&nbsp;&nbsp;Newsweek",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Stormy weather delays hundreds of flights at SFO - SFGATE",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nbGVpZ1FwTnEwMmRWZVNoWHdIRjBrZjRjRkVWTmZweWlFSUZGaDJ3MjljWHBmWEtIc25zRDd1Rk8ya1FuNUJkOGJHT1ZNcnpoaExLc2V2cTBDVXhLcldBelJkMVdOU3M4OVZYeHBFU1BpM1d6TXR3?oc=5",
-      "published": "Sun, 29 Nov 2026 22:36:35 GMT",
-      "summary": "Stormy weather delays hundreds of flights at SFO&nbsp;&nbsp;SFGATE",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Americans eyeing dream vacation trip warned that rescue crews could take days to reach them - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTJMalh5ODh1cDhyQm9kODkzcExrenNDTlZhdHg4ek5HTHpXYlZ6WnpqTkVMYnUxYnVPc0hZRGN3UzFyYmp1MEpmcl9JM2ZDaF95RXhSc292aXpOcExEOVM0aE1IbU9LNHEtMG5CeUxGRk8yV0prOWE5Z3h6MUF4TGJkbWkySUdvdWItQkFSWkwzOEFEQ19fbmgwZUgtS2hwYjNUZzZHbVVmam5ZVWV0TmhkZDjSAboBQVVfeXFMT2VWd3JXYVhzcEpqOUdrbmZIMkVhNkIxc1Mwa2VwZ1Y0QS1VcHhTajg3WHhzdWxHbkp3T1ZKc1pZeGlGVDFFVTFZVUtUM2FEajJ4WFY1dlhKWUVoWURaVUFGSDZXMU12Y0ZKMV9tWkFPc043MTg3bDRlcHB4RnJ1d2JNNy0wd2FiUXBKcEhLcmlmOUc5c1pDT2FBLXNJbzM5RlplV2FQWmw4WXloM3ZNeTlIN20xUy1GYnZn?oc=5",
-      "published": "Fri, 27 Nov 2026 16:20:29 GMT",
-      "summary": "Americans eyeing dream vacation trip warned that rescue crews could take days to reach them&nbsp;&nbsp;Fox News",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Thanksgiving travel hell hits California as state\u2019s biggest airports see ground stop, mass delays - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVUtxQVNVM2xxYzNqOHlaMGlHUFBnMFJwYkxRZGxZcXNSZ2lUdkVYa3ZubHdqa3hjTmpTYlM1cGNoWGdBMVQzX1ZMaWhmX3B6NVFiQmg4MjM0UXAtZC13YXJ5cGNmVHNLUzM4OHlyQW1WQ29qdzBhNG1PdXM3eVp1VWN4R2JBdkF6ZjAxbnBBcVItMTdwWDdwQlhNc3dSanhQQ1pKdVF1cw?oc=5",
-      "published": "Sun, 29 Nov 2026 21:45:19 GMT",
-      "summary": "Thanksgiving travel hell hits California as state\u2019s biggest airports see ground stop, mass delays&nbsp;&nbsp;Yahoo",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Over 1,144 flights delayed, 98 canceled amid widespread U.S. travel disruptions - MLive.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHZwSzFRZW9WUTBmaTJXRmpWM093Yk5ILTRjTmtEV3RaWGdWTlRLTUtDc0dGUVRvbVRzNnAwUzVwdWM2UUN0Q01WRTdwQVVfdW5QT2pmWXhORzVlUG5raGJZc1JVMmJENk9UZWF6MW43LUEzS2dYeWtPT0lLTTNOTlVHem52RHJuYktoQmhYS29ZWkVkUldHU3UxWWZZZTRVc21ONm0xM0lIYjFHSjhsQ0VFLUJYUQ?oc=5",
-      "published": "Mon, 30 Nov 2026 15:05:00 GMT",
-      "summary": "Over 1,144 flights delayed, 98 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;MLive.com",
+      "title": "Americans get urgent alert to avoid country after severe risks and missing embassy support - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JbmVzcUkyUTRmLWMxSmxxSUk5b01KbGhwcEZqUXNwSTRFcjJiWUlHcy1HVGJOa1dsQkl4a2NmeFBKVXhydnh4Z0cyTm1RdkFfWEt2eWRR?oc=5",
+      "published": "Mon, 30 Nov 2026 22:08:53 GMT",
+      "summary": "Americans get urgent alert to avoid country after severe risks and missing embassy support&nbsp;&nbsp;Fox News",
       "source": "Google News Travel"
     }
   ]
