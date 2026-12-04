@@ -1,11 +1,25 @@
 {
-  "last_updated": "2026-12-03T17:36:38.409573+00:00",
+  "last_updated": "2026-12-04T10:01:18.694813+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Paris Hilton\u2019s Hotel Group Plans 12 Properties and an HQ Staff Under 10: Exclusive",
+      "link": "https://skift.com/2026/12/03/paris-hiltons-hotel-group-plans-12-properties-and-an-hq-staff-under-10-exclusive/",
+      "published": "Thu, 03 Dec 2026 22:24:33 +0000",
+      "summary": "Paris Hilton is co-founding her own hotel company, Human in Kind. It will use AI as a more efficient way to run the back office. Expect the first The Paris hotel in 2028.",
+      "source": "Skift"
+    },
+    {
+      "title": "Vrbo Will Auto-Enroll Hosts in New Rate Match Program",
+      "link": "https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/",
+      "published": "Thu, 03 Dec 2026 20:12:25 +0000",
+      "summary": "Rate Match looks like Vrbo getting much of what a now-withdrawn rate parity clause was meant to deliver, through a different route. The clause made matching prices a contractual obligation. Rate Match makes it an automatic setting that hosts have to opt out of.",
+      "source": "Skift"
+    },
     {
       "title": "Air France-KLM Sheds Corporate Name After 22 Years, Unveils Aravel Group",
       "link": "https://skift.com/2026/12/03/air-france-klm-sheds-corporate-name-after-22-years-unveils-aravel-group/",
@@ -42,52 +56,45 @@
       "source": "Skift"
     },
     {
-      "title": "MGM CEO Bill Hornbuckle: U.S. Policy Is Driving Away Visitors",
+      "title": "MGM CEO Bill Hornbuckle: U.S. Policy and Rhetoric Are Driving Away Visitors",
       "link": "https://skift.com/2026/12/02/mgm-ceo-bill-hornbuckle-u-s-policy-is-driving-away-visitors/",
       "published": "Wed, 02 Dec 2026 21:01:21 +0000",
       "summary": "MGM CEO Bill Hornbuckle&apos;s scorecard for the past two years of being chair of the U.S. Travel Association leans on damage avoided. He notes work needs to be done.",
       "source": "Skift"
     },
     {
-      "title": "Marriott\u2019s Newest Luxury Brands Are Built to Stay Small",
-      "link": "https://skift.com/2026/12/02/marriotts-newest-luxury-brands-are-built-to-stay-small/",
-      "published": "Wed, 02 Dec 2026 17:46:22 +0000",
-      "summary": "Marriott has more than 300 luxury hotels in its pipeline. Its newest luxury brands, though, are being capped at a few dozen hotels or fewer, because scarcity is part of what they sell.",
-      "source": "Skift"
-    },
-    {
-      "title": "Inside the Guest Experience Strategy Behind MSC World Asia",
-      "link": "https://skift.com/2026/12/02/inside-the-guest-experience-strategy-behind-msc-world-asia/",
-      "published": "Wed, 02 Dec 2026 15:15:43 +0000",
-      "summary": "The test of a cruise ship\u2019s design is how well it lets guests spend the same vacation differently. Flexible dining, adaptable venues, and shared spaces for different age groups give families more control over their day without making it harder to spend time together.",
-      "source": "Skift"
-    },
-    {
       "title": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed - Fox Business",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjJWN1B1RWJpNzVWZFJ5aGlfcnRjVGRNQmtodHg5elIwUllVOWhVNHpZYXZwVDg3SEE2VjJGRTQ3cEJOdDZ3ZUNCSW1PcG5zMzI0akZseE01OXgzaTFkNjBxQ09GYkhHTk9JNkp6bk1XQ2ZqZFJnUFZjUlcyQ3E0aVJWcU9tdndQcFo0Q1NJY214cGc2U3dIYUo2aU9mYjA1MHFoT08tNUdCOEZ4ZW5XT0RzWFRDUURIY2lfQnJyc9IBxAFBVV95cUxNdmNreGZsdnkwc3ZkbzlVQzl1VXE3VXVibEFSZHp1c2dETWdJYWpMeVQ5LXZqZGZiWFYycFU1ZVloLUFHMl9OQ01wck9mS2N6TmxQZHlFNzZQUGxtTnFaNmI0UTB1U3M5anV0eENtUjZEZ2JWaTFFQUQ5X0Q0MVVwa2t5bXhHa0tSdVN0cWQwZGt4dzRrdFNfNktiNXlMeFAzT0JtVjRmUDB1VGQ1dnhnME1TYXc5WDFHNHB2MzV6MnA5ZzJt?oc=5",
       "published": "Thu, 03 Dec 2026 13:25:00 GMT",
-      "summary": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed&nbsp;&nbsp;Fox BusinessDelta blames \u2018brief\u2019 IT disruption for morning flight delays&nbsp;&nbsp;The GuardianDelta Outage Leaves Flights Grounded&nbsp;&nbsp;NewsweekDelta Air Lines hit by ",
+      "summary": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed&nbsp;&nbsp;Fox Business",
       "source": "Google News Travel"
     },
     {
-      "title": "Over 921 flights delayed, 46 canceled amid widespread U.S. travel disruptions - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjJYMWI0UzdEU3ZpWHRYbXU3U0x0bE5LQllCSnRncEJvc3dmMDV0b09CQ3d4RjdlVzBMQi1XUjBMTE5KY3lscHZHNlYyXzZUOHh2ZEYwNDZmdUppMGNyVWxuTlR5aFJWNzI5S0d2TzAzeXJJMzdGZG9hM29LWU1mQzluVkNKdHQtV1o5bXpRbmZVY0xzWjRRT0ZZRVFtX05XSndoRlJwMC1NeVU1MElqWtIBxAFBVV95cUxPclJja2VrQkRwUlRreHJqNW5YQWVkX1pJQjlSdDBURmVTVGpWRVpjMVpVZ1FTZExQcmtTUlQ3N0Y5WUtBOUJwZnVyNXd4WEhEYlNLWEIyNFFXUi1JZXhrZ3pfOTNSLXNNXzl5SThVSkJjYVREZTFfX2lhbl9HTkZhTTZmWVV3MnJ3dE40SU55ZFdqRnZYTVJTbDRyeDAtUENRTnRnazFTTnc3MzlzUFhFODRPeUZVNVFRbkoxTG1DNmVmR2ND?oc=5",
-      "published": "Thu, 03 Dec 2026 15:27:00 GMT",
-      "summary": "Over 921 flights delayed, 46 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
+      "title": "Delta blames \u2018brief\u2019 IT disruption for morning flight delays - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FTFBVXzVIeWJ1LWlaRUZhZmp6WDUySlZtUXZtNW5iRVQzQmhoYlJNS0tieUV4dGxVcFBVQVZEOEJOYnluTm5FUVJJdmZYbnhmeTlqUk1OUFBpQVhmdnVwbFdNWU1pTjZPVW43bnhSSHVael9fanc?oc=5",
+      "published": "Thu, 03 Dec 2026 14:08:00 GMT",
+      "summary": "Delta blames \u2018brief\u2019 IT disruption for morning flight delays&nbsp;&nbsp;The Guardian",
       "source": "Google News Travel"
     },
     {
-      "title": "Delta Air Lines technology disruption causes early morning flight delays - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVUtX0FYTnUwd01EdjNXWEtsMnVIdXFzNm15XzRtYkg4N2ZzVUVTNlZtXzFHcWtpQ3VES3VWSFBzMjk5bGNZdGdhVjYwUDUzdjFKWEl3UW54VU5oVldndU5KNXg4RGp2MUhLdWxDVUVwZE5ZbGNWQlV2UVdzbGRyLVpRd2JoSTdWbGxneldtQVFiUlRVYk9hLVhxV3VRbnZOVG9fNFdGMTdZU1pnRkE4?oc=5",
-      "published": "Thu, 03 Dec 2026 11:18:38 GMT",
-      "summary": "Delta Air Lines technology disruption causes early morning flight delays&nbsp;&nbsp;CBS News",
+      "title": "Delta says brief IT disruption delayed flights - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSl93SkNYcUlqaDVHYVhHaTlRb0Q5UTJZU0pqTjhfSXlwaEVOWjFsTFNBR0N3dmwyaHl5azZCVGowYktHNFZKdzBIdlBGSnNKVER4SzdDY3M2bEkyZHFvUEtzcmsxeVdwTllyTUxvQW9xU3d0NThrTnhlRXVlb2dKS0dOclRfZFHSAYwBQVVfeXFMUFA4RlFiTE1hSUkxWUFpbmpnMlAxMU5YVHQtNmRNMlJnQVlWVjRPcFZ0eGN1VU85ekY2aXU5TTFodUhoejMwb3E2M1o4R0FEdWhFX2FMdjJ0YXloeHJnSXkwYkFlOHpULTA3ZFJxeG8tX1FJZEpxVTdxVUFGOGtwVmRaZF9ya2hZYy1QS0w?oc=5",
+      "published": "Thu, 03 Dec 2026 21:38:00 GMT",
+      "summary": "Delta says brief IT disruption delayed flights&nbsp;&nbsp;The Hill",
       "source": "Google News Travel"
     },
     {
-      "title": "US warns Americans of kidnappings and sexual assaults in island nation: \u2018Prepare a will\u2019 - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3g4UXdTNEdZOGVPaklab3Y1VUVIZGtqR0dXLU8zbV9makFMY2d0dnQ5UmtPdHdhUGt4cHF3VHluNkJnUDZZQ3RSUDRYX01jXzRpT2hJSk5FbkxTSVNOUlB6bWVHc2R1T2RTSXNfRk9jQ2VKaEdQdTFPSnA4S0hvRHZxVUNsN0JuZHljdU9pOGttXzF5YnJPdUFRT0x3SkdXYVlXQ05Jb9IBrAFBVV95cUxQTWVFYUQwUC1kd0ctNllkazhsdjVUV0pScG1SRGQxLTE5RTlZZ1llU1hGSXJfMTRmMkFUNTc4Wm5wRDNzWUtERWtrdkMxOFFiM3lvZWVfYjFGS0VoNmRqWTN0bFZDV3l0eTVpVjBjdzFOSjZQc0dOZ0xLdXo0b3VJVmowbDRlY1QxZXlrclZqWnN6d2J3UEN4dFFPXzNIM3ZKeUx5Qlgwd2NFRzBM?oc=5",
-      "published": "Thu, 03 Dec 2026 14:40:11 GMT",
-      "summary": "US warns Americans of kidnappings and sexual assaults in island nation: \u2018Prepare a will\u2019&nbsp;&nbsp;Fox News",
+      "title": "FAA\u2019s New Rule Threatens Over 2 Million Delta Air Lines Passengers With Cancellations Starting December 14 - TheTravel",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2NEaXZndHdnVnBwaU5NbnNOWHdqWTBveGRNRnEwQ1duTEwwYXpOOTlzUmFodXVsV3Z0WF93LVhzQ1cxREltRXl2UTQ0Uy1GSkpBanZiLURhN3htZWQ5enRMRG5UdVB2M2pKZ2lXMWNGd05ucFRiT01LZEJ2OXo3YVNEVzFieXFJODZVUjQycmROUjk1emxuc1ZfcUg3elhOQm5qejJwX1pWc1djU19Ld1R6LVlGYjNKS3dqQUU5NVYwU1o2Z3VqaS1XUHo?oc=5",
+      "published": "Thu, 03 Dec 2026 15:02:22 GMT",
+      "summary": "FAA\u2019s New Rule Threatens Over 2 Million Delta Air Lines Passengers With Cancellations Starting December 14&nbsp;&nbsp;TheTravel",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Delta Air Lines hit by computer outage 'impacting TSA vetting systems' as passengers are left on tarmac - The Sun",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcS1RS0t0akJHUmI5bnBjeXJPTF9QQ3hCMVZwSUJOYmlSYkVEdW5mYnRBX1VYRjdqYmxvRllZTXFkYWZmbGRQRnNXUFV5SFdDUTNnQzN2OFBiRi1vR1hWQ1hCLUZPeWFvSXpRZHVLVnhkUU9ObzF6UFN3VGdsVWl2emt3cGY5VmhPQktXNnNVU0paaVlZMTJNOERBQ0xEdw?oc=5",
+      "published": "Thu, 03 Dec 2026 08:25:00 GMT",
+      "summary": "Delta Air Lines hit by computer outage 'impacting TSA vetting systems' as passengers are left on tarmac&nbsp;&nbsp;The Sun",
       "source": "Google News Travel"
     },
     {
@@ -98,24 +105,17 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Record-Breaking Thanksgiving Travel Marred By Severe Weather, Flight Disruptions - TravelPulse",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmNQeGMtbkJVX3hqaGFJWnNxMloxLVFTRmV1QXZmNDJMUG5RcXQ1cjh2RXliNDRyZXRlN0doUm0xRWQySW83S2l2Q0h1Z3dtTU9FOERydVZjem5ybWlpZmR0dHRFN2o1WXRxTURuWlFBUkt3WHFFeWIwNWRtQlQ0RlBhc1VKMjVxOGxYSjB6dmYtTUZUYmdqeGd1bXhlVnhrR2VYM2NKZEpaUDlLLTA4d0hSSklPSjd0ZkVpRmVZYzJFSmdPS09sRA?oc=5",
-      "published": "Mon, 30 Nov 2026 14:00:00 GMT",
-      "summary": "Record-Breaking Thanksgiving Travel Marred By Severe Weather, Flight Disruptions&nbsp;&nbsp;TravelPulse",
+      "title": "Ground stop impacting Denver airport expires - 9News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWR3NDl5RkhPaGYwbHk1TGNRQ3pIVW93MHE2MjZGSVV0R0pqN0JRX1EwRUZnNW9SaWk0NzkxMEhOQVYxNk1MS2RhdTIwNDVEOUZyY1JqSS1oRGFXUWJ4UThpci12QlpqeHVEV1RORWZ4VGlBRkgyY1NzRGJXVW00LTV4VDM5dTcwSFZUNTFHM2NtTGZoem4yY0VfNmF4RDZEbUdNWVlmWHpxdFhUU2otZkFPSHN6S1pYaWJkTHhB?oc=5",
+      "published": "Thu, 03 Dec 2026 15:48:00 GMT",
+      "summary": "Ground stop impacting Denver airport expires&nbsp;&nbsp;9News",
       "source": "Google News Travel"
     },
     {
-      "title": "Over 1,144 flights delayed, 98 canceled amid widespread U.S. travel disruptions - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXFwWlpYeFhiVzlnQkUyYjE5ejVhMkFYWUdSTW5UTXgzaXJUaWNVNnhFR2E1aGV6TS1OQTBjSnh0RWgycFp5R18yWUxpVVRZd3ZWZktxNDdIWWc1QS1DQ0xDNDFiZFJ3aWlBaEVRZF82azJaU2FOLUpBMllkMm9PTWsxbF9xRFRjR3Zz?oc=5",
-      "published": "Mon, 30 Nov 2026 20:58:46 GMT",
-      "summary": "Over 1,144 flights delayed, 98 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;Yahoo",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Travel Advisory on Cancelled Flights Due to Runway Closure - Philippine Airlines",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUFdiN1Q3S2J5OV9QWDJqNFpIa05JUkxfNk1GdUFsZG1aa2UtblVsSzNvZHpEWmRXZGQ3UzVja2Y0Mko3VWpWcUlldzRlWXhwdWtEZDIyS0ZPQm4tUVlkWHVRNTVad0JtMzdUa2ZTeTY4Ukc3X05wTlhtR204alY3QXh1MUY1cjJSc1VKS0VvWnRrbExrMGk4QjZrWXZGTWNnTHl4bDJISWFQMnRKSHZxbUhPTlBkbUFPOGRxVURzV0hoT05MemRMekJmVW9ZLUlm?oc=5",
-      "published": "Mon, 30 Nov 2026 01:34:21 GMT",
-      "summary": "Travel Advisory on Cancelled Flights Due to Runway Closure&nbsp;&nbsp;Philippine Airlines",
+      "title": "Delta Air Lines technology disruption causes early morning flight delays - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVUtX0FYTnUwd01EdjNXWEtsMnVIdXFzNm15XzRtYkg4N2ZzVUVTNlZtXzFHcWtpQ3VES3VWSFBzMjk5bGNZdGdhVjYwUDUzdjFKWEl3UW54VU5oVldndU5KNXg4RGp2MUhLdWxDVUVwZE5ZbGNWQlV2UVdzbGRyLVpRd2JoSTdWbGxneldtQVFiUlRVYk9hLVhxV3VRbnZOVG9fNFdGMTdZU1pnRkE4?oc=5",
+      "published": "Thu, 03 Dec 2026 11:18:38 GMT",
+      "summary": "Delta Air Lines technology disruption causes early morning flight delays&nbsp;&nbsp;CBS News",
       "source": "Google News Travel"
     }
   ]
