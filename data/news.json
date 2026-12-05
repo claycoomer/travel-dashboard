@@ -1,11 +1,18 @@
 {
-  "last_updated": "2026-12-04T20:01:21.163618+00:00",
+  "last_updated": "2026-12-05T05:03:12.361801+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Airline Price-Fixing Lawsuits: What to Know About ATPCO and Fares",
+      "link": "https://skift.com/2026/12/04/atpco-airlines-class-action-lawsuits-explained/",
+      "published": "Fri, 04 Dec 2026 21:46:43 +0000",
+      "summary": "Class action lawsuits filed in three states accuse airlines and ATPCO of rebuilding a fare-sharing arrangement that was curbed by the government in the 1990s.",
+      "source": "Skift"
+    },
     {
       "title": "Japan\u2019s Bullet Train Is Selling the Luxury of Privacy",
       "link": "https://skift.com/2026/12/04/japans-bullet-train-is-selling-the-luxury-of-privacy/",
@@ -56,11 +63,60 @@
       "source": "Skift"
     },
     {
-      "title": "Vrbo Will Auto-Enroll Hosts in New Rate Match Program",
-      "link": "https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/",
-      "published": "Thu, 03 Dec 2026 20:12:25 +0000",
-      "summary": "Rate Match looks like Vrbo getting much of what a now-withdrawn rate parity clause was meant to deliver, through a different route. The clause made matching prices a contractual obligation. Rate Match makes it an automatic setting that hosts have to opt out of.",
-      "source": "Skift"
+      "title": "Potential government shutdown could derail holiday travel - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMlFpWXV6cHZ0LXc1V0pTMFh5QllEd0o1RjY4S0lVb2pKaktVRWN1N0swNEVBeDdmaXgwVWY3VFljSUZKR1ZibUZaQllnY2g4eHN0MEs4R1NRT1NrYnBoY1BGRm5QMzVQOGo2OVNsUzBQSDMweThJclhYUdIBgAFBVV95cUxPVmRzWVRaX2IzaXBHQ24zSEVxU1BDckdRWTByaHQyU0lic2tkNEdsa1hqY0xhSEQxaGJ6d3o5ZHpoWlBGaVlONjdpcVkwQ2RaX0s2Yks2UFFFNmFXMWdRLWhQQjVWVEVSSXhPM1RMNHN5UFIxZ0NwVnp5NDh4UDZRVw?oc=5",
+      "published": "Fri, 04 Dec 2026 18:37:32 GMT",
+      "summary": "Potential government shutdown could derail holiday travel&nbsp;&nbsp;CNBC",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed - Fox Business",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjJWN1B1RWJpNzVWZFJ5aGlfcnRjVGRNQmtodHg5elIwUllVOWhVNHpZYXZwVDg3SEE2VjJGRTQ3cEJOdDZ3ZUNCSW1PcG5zMzI0akZseE01OXgzaTFkNjBxQ09GYkhHTk9JNkp6bk1XQ2ZqZFJnUFZjUlcyQ3E0aVJWcU9tdndQcFo0Q1NJY214cGc2U3dIYUo2aU9mYjA1MHFoT08tNUdCOEZ4ZW5XT0RzWFRDUURIY2lfQnJyc9IBxAFBVV95cUxNdmNreGZsdnkwc3ZkbzlVQzl1VXE3VXVibEFSZHp1c2dETWdJYWpMeVQ5LXZqZGZiWFYycFU1ZVloLUFHMl9OQ01wck9mS2N6TmxQZHlFNzZQUGxtTnFaNmI0UTB1U3M5anV0eENtUjZEZ2JWaTFFQUQ5X0Q0MVVwa2t5bXhHa0tSdVN0cWQwZGt4dzRrdFNfNktiNXlMeFAzT0JtVjRmUDB1VGQ1dnhnME1TYXc5WDFHNHB2MzV6MnA5ZzJt?oc=5",
+      "published": "Thu, 03 Dec 2026 13:25:00 GMT",
+      "summary": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed&nbsp;&nbsp;Fox Business",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "How a government shutdown could affect holiday travel - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOay02SGVZOEtWdW53WTd6aWxraTU1NFk1anJ3SEM3SGk4SHRSaUQ1NW9iaW5XUGJWRGNZLWR1ZkdaZWFKNkFWNExoWjJJUFhTbkJDdXVTSkgwZl9PWnM2ZlRDU0xhVV9nNjhWMG1xaWdFWFdSaEVpUzVsR3ltNXlaRy1GdkU4Vk9oM1hQajBEUTNYOFVaMEZwbGx1TkRWajQyckc0VkdLR0ctYWhP?oc=5",
+      "published": "Fri, 04 Dec 2026 03:33:00 GMT",
+      "summary": "How a government shutdown could affect holiday travel&nbsp;&nbsp;Yahoo",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 2, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXJZU3ZIZHJkNC12T0gwLXJFNmxVLUhhMVBKM0tmTjlqQ2NXN2lJSFMtV1c5YjFNQWlYUURpTnBYSXBfbGRnX0tQTjN4by1ackNielI0MFNGQ3JhVVlLQjVFOEU5T1dfNnVYbVducng0UndXZGZIY2FYem5OVE14UzFEcjljMVlpYzFfRg?oc=5",
+      "published": "Wed, 02 Dec 2026 14:32:31 GMT",
+      "summary": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 2, 2026&nbsp;&nbsp;U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Ground stop impacting Denver airport expires - 9NEWS",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWR3NDl5RkhPaGYwbHk1TGNRQ3pIVW93MHE2MjZGSVV0R0pqN0JRX1EwRUZnNW9SaWk0NzkxMEhOQVYxNk1MS2RhdTIwNDVEOUZyY1JqSS1oRGFXUWJ4UThpci12QlpqeHVEV1RORWZ4VGlBRkgyY1NzRGJXVW00LTV4VDM5dTcwSFZUNTFHM2NtTGZoem4yY0VfNmF4RDZEbUdNWVlmWHpxdFhUU2otZkFPSHN6S1pYaWJkTHhB?oc=5",
+      "published": "Thu, 03 Dec 2026 15:48:00 GMT",
+      "summary": "Ground stop impacting Denver airport expires&nbsp;&nbsp;9NEWS",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Over 921 flights delayed, 46 canceled amid widespread U.S. travel disruptions - NJ.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjJYMWI0UzdEU3ZpWHRYbXU3U0x0bE5LQllCSnRncEJvc3dmMDV0b09CQ3d4RjdlVzBMQi1XUjBMTE5KY3lscHZHNlYyXzZUOHh2ZEYwNDZmdUppMGNyVWxuTlR5aFJWNzI5S0d2TzAzeXJJMzdGZG9hM29LWU1mQzluVkNKdHQtV1o5bXpRbmZVY0xzWjRRT0ZZRVFtX05XSndoRlJwMC1NeVU1MElqWtIBxAFBVV95cUxPclJja2VrQkRwUlRreHJqNW5YQWVkX1pJQjlSdDBURmVTVGpWRVpjMVpVZ1FTZExQcmtTUlQ3N0Y5WUtBOUJwZnVyNXd4WEhEYlNLWEIyNFFXUi1JZXhrZ3pfOTNSLXNNXzl5SThVSkJjYVREZTFfX2lhbl9HTkZhTTZmWVV3MnJ3dE40SU55ZFdqRnZYTVJTbDRyeDAtUENRTnRnazFTTnc3MzlzUFhFODRPeUZVNVFRbkoxTG1DNmVmR2ND?oc=5",
+      "published": "Thu, 03 Dec 2026 15:27:00 GMT",
+      "summary": "Over 921 flights delayed, 46 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Delta Air Lines technology disruption causes early morning flight delays - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVUtX0FYTnUwd01EdjNXWEtsMnVIdXFzNm15XzRtYkg4N2ZzVUVTNlZtXzFHcWtpQ3VES3VWSFBzMjk5bGNZdGdhVjYwUDUzdjFKWEl3UW54VU5oVldndU5KNXg4RGp2MUhLdWxDVUVwZE5ZbGNWQlV2UVdzbGRyLVpRd2JoSTdWbGxneldtQVFiUlRVYk9hLVhxV3VRbnZOVG9fNFdGMTdZU1pnRkE4?oc=5",
+      "published": "Thu, 03 Dec 2026 11:18:38 GMT",
+      "summary": "Delta Air Lines technology disruption causes early morning flight delays&nbsp;&nbsp;CBS News",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Delta Outage Leaves Flights Grounded - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdW9Zd3ZWdy1fTkRzamNsV3RQaDgtaTQ2M3B1b3ZtRG96aWM5anFBV3ZCZzlVaDVPaHF0dlNuNjY3V2xrTXU0d3NYZU40TGpmN0wwTTN0Z1JBREJzM0MtRWxLam0yVC1MNWtOc3dFa0dYNDNIdk5aZmJ4Z2JFTkVTUUlGU2l5RUdWdFVMcVM1ODFOVm90U283Y2oxb29feHVVZDBV?oc=5",
+      "published": "Thu, 03 Dec 2026 10:26:00 GMT",
+      "summary": "Delta Outage Leaves Flights Grounded&nbsp;&nbsp;Newsweek",
+      "source": "Google News Travel"
     }
   ]
 }
