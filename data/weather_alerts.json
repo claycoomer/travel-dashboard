@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T08:55:59.878273+00:00",
+  "last_updated": "2026-12-08T22:45:00.976104+00:00",
   "error": "400 Client Error: Bad Request for url: https://api.weather.gov/alerts/active?status=actual&message_type=alert&severity=Extreme%2CSevere&urgency=Immediate%2CExpected&limit=100",
   "alerts": []
 }

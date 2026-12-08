@@ -1,11 +1,46 @@
 {
-  "last_updated": "2026-12-08T08:56:00.940326+00:00",
+  "last_updated": "2026-12-08T22:45:02.018152+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "The Airline Profit Squeeze Is About to Get Worse",
+      "link": "https://skift.com/2026/12/08/the-airline-profit-squeeze-is-about-to-get-worse/",
+      "published": "Tue, 08 Dec 2026 20:35:22 +0000",
+      "summary": "Fuel costs, higher operating costs, and softer spending power are expected to bite into airline profits in the new year.",
+      "source": "Skift"
+    },
+    {
+      "title": "Accor\u2019s Direct Booking Link to Meta\u2019s Muse: How It Works",
+      "link": "https://skift.com/2026/12/08/accors-direct-booking-link-to-metas-muse-how-it-works/",
+      "published": "Tue, 08 Dec 2026 19:53:04 +0000",
+      "summary": "Accor\u2019s new Muse integration steers travelers to its own booking and loyalty platform. But Meta\u2019s expansions give it a growing say in which hotels get the booking.",
+      "source": "Skift"
+    },
+    {
+      "title": "EU Splits Over Charging International Flights for Carbon",
+      "link": "https://skift.com/2026/12/08/eu-splits-over-charging-international-flights-for-carbon/",
+      "published": "Tue, 08 Dec 2026 17:09:15 +0000",
+      "summary": "The EU Council presidency wants international flights kept out of Europe\u2019s carbon market, while a European Parliament committee voted to keep them in. Airlines face months of uncertainty over what they&apos;ll pay for emissions on flights leaving Europe until a final decision is ",
+      "source": "Skift"
+    },
+    {
+      "title": "Tourism Boards Own Almost Nothing in Distribution But Still Have to Prove What Works",
+      "link": "https://skift.com/2026/12/08/dmos-own-almost-nothing-in-distribution-but-still-have-to-prove-what-works/",
+      "published": "Tue, 08 Dec 2026 16:52:14 +0000",
+      "summary": "Destination marketers own no rooms or seats, yet they answer for the arrivals their partners deliver, and most can&apos;t say which partner dollars change behavior. What they can control is how they run their budgets and partnerships to answer that question, and how complete and ",
+      "source": "Skift"
+    },
+    {
+      "title": "What Oyo\u2019s IPO Tells Us About India\u2019s Place in the World",
+      "link": "https://skift.com/2026/12/08/what-oyos-ipo-tells-us-about-indias-place-in-the-world/",
+      "published": "Tue, 08 Dec 2026 12:18:30 +0000",
+      "summary": "India&apos;s emerging multinationals are finding that global ownership \u2014 and the ability to finance and sustain it \u2014 matters more than global brand recognition.",
+      "source": "Skift"
+    },
     {
       "title": "Minor Joins Uzbekistan\u2019s Hotel Rush, With Central Asia in Its Sights",
       "link": "https://skift.com/2026/12/07/minor-joins-uzbekistans-hotel-rush-with-central-asia-in-its-sights/",
@@ -28,52 +63,24 @@
       "source": "Skift"
     },
     {
-      "title": "Amadeus Nears Billion-Dollar Deal to Buy Hotel Revenue Management Leader Ideas: Scoop",
-      "link": "https://skift.com/2026/12/07/amadeus-nears-billion-dollar-deal-to-buy-hotel-revenue-management-leader-ideas/",
-      "published": "Mon, 07 Dec 2026 17:01:23 +0000",
-      "summary": "Nearly a decade after buying TravelClick, Amadeus is looking to make another billion-dollar investment in the technology that underpins the hotel business.",
-      "source": "Skift"
-    },
-    {
-      "title": "Fairmont Is Revamping Gold to Sell More Privacy in Its Biggest Hotels",
-      "link": "https://skift.com/2026/12/07/fairmont-is-revamping-gold-to-sell-more-privacy-in-its-biggest-hotels/",
-      "published": "Mon, 07 Dec 2026 16:54:03 +0000",
-      "summary": "Fairmont\u2019s big hotels sell two things at once: large conferences and weddings, and private Gold floors that cost a median 43% more. Renaming Gold and adding programming is a bet that guests will keep paying for quiet inside a crowd, and that it can lift yield where Fairmont is bi",
-      "source": "Skift"
-    },
-    {
-      "title": "Oyo Parent Prism Finally Launches Its IPO, Pitching Itself as a Global Platform",
-      "link": "https://skift.com/2026/12/07/oyo-parent-prism-finally-launches-its-ipo-pitching-itself-as-a-global-platform/",
-      "published": "Mon, 07 Dec 2026 16:21:14 +0000",
-      "summary": "Ritesh Agarwal wants investors to value Prism as a global hospitality platform built in India, not a hotel company. With more than half its bookings now coming from the U.S., the test is whether it can keep growing without more acquisitions or more debt.",
-      "source": "Skift"
-    },
-    {
-      "title": "What Travelers Want in 2027: New Signals for Hotels on Loyalty, Luxury, and Discovery",
-      "link": "https://skift.com/2026/12/07/gha-travel-trends-hotel-choice-2027/",
-      "published": "Mon, 07 Dec 2026 14:00:00 +0000",
-      "summary": "New research from Global Hotel Alliance reveals how shifting traveler priorities around experiences, loyalty, and AI are influencing hotel choice, offering independent brands new opportunities to attract guests and strengthening relationships.",
-      "source": "Skift"
-    },
-    {
-      "title": "The Forgotten Conference That Changed the Airline Industry",
-      "link": "https://skift.com/2026/12/07/the-forgotten-conference-that-changed-the-airline-industry/",
-      "published": "Mon, 07 Dec 2026 12:46:07 +0000",
-      "summary": "In 1929, airline executives gathered in Kansas City to work out the commercial mechanics of air travel. Two companies that emerged from the industry&apos;s subsequent efforts, ATPCO and ARC, remain central to how flights are sold today.",
-      "source": "Skift"
-    },
-    {
-      "title": "Ground stop expires for Denver airport as flight delays continue to grow - 9News",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObi1OU0xVMXlvWUFuTFJHMHl5TFlUMUtGMnByYm1ETDBKenk2N3QwcWwzc1REVk4xVm5SYUpwbXRhV2QxQ21GZFJ1R2d0VVRTaUQ3Ny1WMEdlQU9MZEVIYkY5ZlFwLWI4cFdJeGZSRTNtTjJWdXQxNEpXc2ZTencwVndNallVc1ZFSXFBT2VSRW8weFFlNkpweHRTWkFlY0J2X2Z4SDFqSV8wMTNjSV9DS2J0T1N5TTRlWTlvMHBVZS1WRHEtYjNpSDRvbzFvU0Q5MGFKdlR5MEcwOHVsZ0prSUthbEZINzNr?oc=5",
-      "published": "Sun, 06 Dec 2026 17:14:00 GMT",
-      "summary": "Ground stop expires for Denver airport as flight delays continue to grow&nbsp;&nbsp;9News",
+      "title": "Democratic lawmakers seek aviation reforms after increasing travel delays - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMU9ZOHh2OUc1WEJqUGtjcFVFSnNFbFgya2FlelpKWV9ESXN2eERpLXA3WkhXNTlqSkhsUkVkSFF3VjQ5UUVWQkJYTHRhM0ZjZmJHYnV5am03R2E5dGVyUDJGTEZOcXRKLW9Edk5TYTZCTldlNEY2UmxkYU1IVVVNSjBpRDNoYldNWE1McU5MVjUtV2Z1UWlEam5JaGVmdzlwM19xS0JTWmZkUDEzOG5ZeFctODNPTHJkclM0?oc=5",
+      "published": "Tue, 08 Dec 2026 21:41:39 GMT",
+      "summary": "Democratic lawmakers seek aviation reforms after increasing travel delays&nbsp;&nbsp;Reuters",
       "source": "Google News Travel"
     },
     {
-      "title": "Over 1,235 flights delayed, 214 canceled amid widespread U.S. travel disruptions - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanBQOUtSQXRHb0x1T2JHZkcxTXc3TXFhNVpSeTVuYi1VNmFkTUlqQzBrSHZFMnp1NExxbUYzbktJcThlVGdfblhmYzEwVVZJaU5WZUx6ZklQcU9VUnhCREo4Y3hOcmphYS1mMjEyZTA4NVpyc1JaT1NReDMzaHhQZEJWZnB1b0pQYlJDc283dzRUbnlvMjQ3cDZfaFV2blpJdDk5cGxtVVdoR044MnI5cU52VdIBxwFBVV95cUxPTFQyS0NnMFF2ZlB5NE0wS21JZkx0TlZDNHJlcm5xQmp3Vmo0M3c5cklXWno2UE1yRWJlQWRRV3RHSmdCQzVFdGdLd09xMjVDYWJGNjFqUzMzX3A3NW84dTBTcVdydGVPTGtLMFVDZjJSb29GVUdZTGpmSFdCUmc2cU40dTNaQktuQlBUMjl2bTFsTEhSdEFyV0JfMXFTaEgzZUVNY2lDTkVSRS11Sm1MS3hjVmg4QjZNXy1PQzYtZTJMajdKSzJZ?oc=5",
-      "published": "Mon, 07 Dec 2026 15:11:00 GMT",
-      "summary": "Over 1,235 flights delayed, 214 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
+      "title": "Pilot Tells Stranded Passengers He\u2019s \u2018Nauseous\u2019 Over 17-Hour Ordeal That Left Them Stranded in Airport - People.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmVERnNmNElRcW5oSWNuUXMySWU4bzduMGcyT2VIeFE0X1A0aDZhSTBzdkhLZzRPNU1kenNZVVRKSnJoR2RBWmpOY3RaZFRTQXBadm5sRFNQd1J3NkZBaE9XSzRWRlNEb3ZUTEhKYUlka19lb0FOOWYxeDR2a2cwOS1nTUlnU2V1WkN4N3hYM3JaZlNVRDVOaEQweUhDdU1HQ2c?oc=5",
+      "published": "Tue, 08 Dec 2026 18:20:01 GMT",
+      "summary": "Pilot Tells Stranded Passengers He\u2019s \u2018Nauseous\u2019 Over 17-Hour Ordeal That Left Them Stranded in Airport&nbsp;&nbsp;People.com",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Over 768 flights delayed, 47 canceled amid widespread U.S. travel disruptions - NJ.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUpGMEh2dHF1ZXRXYlpUdWY2TEVJbDByeE9nV1FqZnhTX2tTcU93dmRocUp2b2dGZDJoZkV2ZVFGUkRUUHV5TnY0Q255LUU5Z25WdGQyTFIzWlBYRVpQUUtHVXdJQ3hLa3RIVEotclA5M2swN3YtY3VxS2QyZDZ4NU1Bel9SVTlzWmdVNUJDaWFVQUpaOFh3UkQ4SlZsSTNzbm81Nk56UThMTVNQOXItcNIBxAFBVV95cUxNcDdoZFNYUEx0MlgyaUhEVEtuTlRTYlN6UzlhNzlkbllZSW05U0dwWHhhMkdsSW44STFMS3M0OEd5cjFNVkJXaXZXakkwV1YxWEFlallrNTExNlJXVGZycC1YWGpHSTFkX2w3SzdMLW9MSjN5SjM0VEk4UDBnVjZBWDBvYkhqTmFKbUdtbjJHSFNZRzQ5UmZkVjRsVEtRWTcxcWVxV19uTVREU3dMY3NtSjIwOUEwTGxJQXZ4NGJSdWNUbW9u?oc=5",
+      "published": "Tue, 08 Dec 2026 15:00:00 GMT",
+      "summary": "Over 768 flights delayed, 47 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
       "source": "Google News Travel"
     },
     {
@@ -84,38 +91,31 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Lakers Face Major Travel Disruption Ahead of Thunder Clash After Storm And Tornado Warning - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1Y3ck9wNE42eXBIR1ZjbGxuT2xpeU5WQ2pjUmlkdFA0elhZNkxDT3VJN195ZG1HOXJERk1oRkRUdDVWbEVhOUZ6UkFaVUdUWVk5R2ZSbXVfNmlUYmIwUE1jcEQyQ0xtajQ1QXM1N18xVDBmZ2E5SUdEd2VRZmZ0ZHM0bm91dHhFakt6SDgwcWdMZw?oc=5",
-      "published": "Sun, 06 Dec 2026 12:05:00 GMT",
-      "summary": "Lakers Face Major Travel Disruption Ahead of Thunder Clash After Storm And Tornado Warning&nbsp;&nbsp;Yahoo Sports",
+      "title": "Major airline cuts 10 routes across 17 cities for 2027 - PennLive.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS3ZmeXBnR3RrVkV1dEh1b21RYkctbjRfTEhPTGMtV2FPQmNXMThBQ0Y1NzhTdHRPdFBzdTV1U0RWa0dxc3VWdDhfc2wyU2tobjZiSkl6RnB1NU1kNFpfYU1CblhmNVQxTGxOR01uQWZsZU5lZk5DUlhISktGXzFaV0hKZk9ydm5EUmw4MFJFTEJ5aXBlcS0wYWR2Z1BuUdIBsgFBVV95cUxQN09kMEo2V0VkSWt4ak1veVN0M2FGcE5GMklQVDkxUFk1OVBlcDE5OEdtaC11eEJTSVhoWHJ3bkMxQXgyR2NURkJZcWJEYkJBVl9VbGNvb2Z3ZVpoNWRUdlFVVXFLUDJabW45cjI2WXQyeGIwTlJndW82UlVnMkJXT2JVNFZzNnJma0d5endNRkFaYngyWlRqdUdQRmRXd05WTl94RDd3VXB6QWk5ZkdQYWJn?oc=5",
+      "published": "Tue, 08 Dec 2026 20:54:00 GMT",
+      "summary": "Major airline cuts 10 routes across 17 cities for 2027&nbsp;&nbsp;PennLive.com",
       "source": "Google News Travel"
     },
     {
-      "title": "New FAA rule on freezing fog could affect your air travel this holiday season and beyond - LiveNOW from FOX",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHhDQU5wcTdocDhNeklKMFBoaEFFT0F4em5JNmE5R1RJZVhYRHdrUDJfeU9OSTdRMDNkbjQ2TzF4MXNlZHFycnJXWVFTYlVudXl4TE1fcVNCczVGRUl6V0VFTjloYUtXZDNNYVhjMGxrUHRtZTBORlFjbFV2WU8zYm1MMEp3ZmN6VDc3WU5nTnVNeHJpZEZpS192emN6eW5GSk16MkYzRzRqTFdu0gGyAUFVX3lxTE0zYS0xUWFxTWZ3cVpZUGpnWk54T3JBNVFBamdkTUdyNmpoQ2NkODJjaENLM0VUZXhYX3lsaU8zMThVMnBOX09KZzBvRGw2VjRaZnpxTk9lVzJZcVg2SkkxTThGZENOdUpLSDZTRGZVZDFWM0pYLXFhbWVObWNrVk5SeDd5eVluY0dQakl0VTh1eGJzWXd6ZG5DOUFYMmxGSVVEQUJfTkplRmNpT0plV3NUMmc?oc=5",
-      "published": "Sun, 06 Dec 2026 21:34:39 GMT",
-      "summary": "New FAA rule on freezing fog could affect your air travel this holiday season and beyond&nbsp;&nbsp;LiveNOW from FOX",
+      "title": "Ground stop expires for Denver airport as flight delays continue to grow - 9News",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObi1OU0xVMXlvWUFuTFJHMHl5TFlUMUtGMnByYm1ETDBKenk2N3QwcWwzc1REVk4xVm5SYUpwbXRhV2QxQ21GZFJ1R2d0VVRTaUQ3Ny1WMEdlQU9MZEVIYkY5ZlFwLWI4cFdJeGZSRTNtTjJWdXQxNEpXc2ZTencwVndNallVc1ZFSXFBT2VSRW8weFFlNkpweHRTWkFlY0J2X2Z4SDFqSV8wMTNjSV9DS2J0T1N5TTRlWTlvMHBVZS1WRHEtYjNpSDRvbzFvU0Q5MGFKdlR5MEcwOHVsZ0prSUthbEZINzNr?oc=5",
+      "published": "Sun, 06 Dec 2026 17:14:00 GMT",
+      "summary": "Ground stop expires for Denver airport as flight delays continue to grow&nbsp;&nbsp;9News",
       "source": "Google News Travel"
     },
     {
-      "title": "Flights halted at major US airports as FAA orders ground stops and delays - Daily Mail",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUnZDN3F2MFpjOVFMUzN5b0t0dy1xMlUzZWl4UXM3dzNGYmxRRlVKZHR0ekxMa1I5MnFRWjI4eHlibUtzMElOWFM5aHppQ1AzbERDaTItWnB3UUUwMTJKbS1qSVlIeEtKd1VTUlhkbnZIcHVvWk5iV2pfd1hBaU8ySWtqYlBlNTZZcUtSNlZOZzBhRWZYWjRNVGpSQlJqVzZyNzlXdFdXYm43dw?oc=5",
-      "published": "Mon, 07 Dec 2026 20:03:41 GMT",
-      "summary": "Flights halted at major US airports as FAA orders ground stops and delays&nbsp;&nbsp;Daily Mail",
+      "title": "FAA Temporarily Halts Flights At 4 Major U.S. Airports: Hartsfield-Jackson Airport Nears Triple-Digit Cancellations In Single Day - TheTravel",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSlh3R3IzN1JCRDZPOTNhQ3RxRkhhR3VMQ0pQQXo3QUtCbFlmcWw3aG5GNTVXbkFVSTB6aml5cU5fZFVDSl90UjJ2WG0yMFpQQVdMSXNqWHktU3pzU2tHczNpSEZtUFZ1ZDhBZGxIWWpNZmFnNDJpdXI2MFhUQml0dzBKTlhWRnVpOUhJMC1zOXZYRk9fakxUbzVoX290Xy1yTEwtNkRhdDBndXRO?oc=5",
+      "published": "Mon, 07 Dec 2026 11:30:22 GMT",
+      "summary": "FAA Temporarily Halts Flights At 4 Major U.S. Airports: Hartsfield-Jackson Airport Nears Triple-Digit Cancellations In Single Day&nbsp;&nbsp;TheTravel",
       "source": "Google News Travel"
     },
     {
-      "title": "Ground delays reported at NYC airports due to high wind gusts - PIX11",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZTYxQ2J4Wjc3V1puU2htM2xFSzVvVkxETUk5enNlaUxBV2thWUtLQURlWGRUOWJMQ1pFcWtTN1I0SmxDUmF4TXVTNDZJVjE1Y3M3ZzFXUERxTURSaTI5aWM5Y0Q1NFpJUGwxNnBUanVKS2RDVWJJd3laaFg3Y0VVc2ltWHk1WXB2VENlYjVCdU8yY3NKTnVYNjByOU_SAaIBQVVfeXFMTkZYdHZaZ1FDU0oxbWJKTGlQaF9iMnVINmR1Vm52NUVzdGwwLWhaNzRaR3d3V2xZVTRjd0xtSW9CS0JtSmpFT1dJb1o2ekFidVJsYzU4MTk0WFV3U2R0WHRwWVhsakc0aUNGZDJsRGhlakdJOXV6c1RLeVdBbG9WTDZTVF81YnM4ckZSVTQyM3JtNTdmOHRJaHFkd3l4dmNkelNR?oc=5",
-      "published": "Mon, 07 Dec 2026 18:06:56 GMT",
-      "summary": "Ground delays reported at NYC airports due to high wind gusts&nbsp;&nbsp;PIX11",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Brief ground stop declared at Logan Airport due to high winds - The Boston Globe",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94T1pWS1FfQk0yR1BrQlZwN1ZNMUNrYkZ5OU5nTEtvVkQ4SmJPX3FkLUY4SGhoMXdfekRJWG1VbzRXbEtxYmhxVnFqbXFNMm9UTVpWV2hMOWs4WXBpQVozQ1U0YURTYzBtZDI1dnV2NnV5RFJqMmt6REVlMA?oc=5",
-      "published": "Mon, 07 Dec 2026 15:45:00 GMT",
-      "summary": "Brief ground stop declared at Logan Airport due to high winds&nbsp;&nbsp;The Boston Globe",
+      "title": "Christmas holiday travel in peril as TSA and air traffic controllers left hanging by government shutdown threat - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZXdXTjI2c2p0VXo5MC14bGJERGlISHhlTVlfaHNZOGRodGxmUXJ6bG00RGh5U24yN0JrNS1abFQwU2RDTWFnZXEyaWZDRnhsMU1SVjgzM29RbnY1WjBIVVFWNjFoczRZV2hPVXBqSVVQM0EwaUY2V2dtTGlKTTVwNFJPaV9nVGJPeE81ZTMtelc0ajh3aW91QmNheVNqalphM0drM084aHY2azRqVGhWUF9WVmZNNU1fY0hHbk95ZEw?oc=5",
+      "published": "Tue, 08 Dec 2026 20:58:00 GMT",
+      "summary": "Christmas holiday travel in peril as TSA and air traffic controllers left hanging by government shutdown threat&nbsp;&nbsp;The Independent",
       "source": "Google News Travel"
     }
   ]
