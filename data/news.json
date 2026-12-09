@@ -1,11 +1,25 @@
 {
-  "last_updated": "2026-12-08T22:45:02.018152+00:00",
+  "last_updated": "2026-12-09T08:25:02.150387+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Air Travel Takes the Biggest Hit in Holiday Forecast as Fares Jump",
+      "link": "https://skift.com/2026/12/09/aaa-holiday-travel-forecast-2026/",
+      "published": "Wed, 09 Dec 2026 05:01:00 +0000",
+      "summary": "Flyers are pulling back faster than any other group, with AAA projecting air travel to fall nearly 2% after fares jumped by double digits.",
+      "source": "Skift"
+    },
+    {
+      "title": "Agoda Turns to K-Beauty to Sell Korea Hotel Rooms",
+      "link": "https://skift.com/2026/12/08/agoda-turns-to-k-beauty-to-sell-korea-hotel-rooms/",
+      "published": "Wed, 09 Dec 2026 01:00:00 +0000",
+      "summary": "South Korea\u2019s Olive Young has become a destination in its own right, with international visitors timing trips around its sales. Agoda&apos;s coupon deal is a bet that the retailer can help sell Korea hotel stays.",
+      "source": "Skift"
+    },
     {
       "title": "The Airline Profit Squeeze Is About to Get Worse",
       "link": "https://skift.com/2026/12/08/the-airline-profit-squeeze-is-about-to-get-worse/",
@@ -49,45 +63,10 @@
       "source": "Skift"
     },
     {
-      "title": "Tripadvisor Names Interim CEO, Moves Up Transition by Six Weeks",
-      "link": "https://skift.com/2026/12/07/tripadvisor-names-interim-ceo-moves-up-transition-by-six-weeks/",
-      "published": "Tue, 08 Dec 2026 00:42:29 +0000",
-      "summary": "Tripadvisor will soon have an interim CEO and interim CFO, Kristen Dalton, while the board looks for replacements.",
-      "source": "Skift"
-    },
-    {
-      "title": "Allegiant Targets More Credit Card Revenue, Says Expedia Deal Added $15 Million",
-      "link": "https://skift.com/2026/12/07/allegiant-targets-more-credit-card-revenue-says-expedia-deal-added-15-million/",
-      "published": "Mon, 07 Dec 2026 21:44:21 +0000",
-      "summary": "Allegiant&apos;s path to mid-teens margins depends more on its credit card than on its fares.",
-      "source": "Skift"
-    },
-    {
       "title": "Democratic lawmakers seek aviation reforms after increasing travel delays - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMU9ZOHh2OUc1WEJqUGtjcFVFSnNFbFgya2FlelpKWV9ESXN2eERpLXA3WkhXNTlqSkhsUkVkSFF3VjQ5UUVWQkJYTHRhM0ZjZmJHYnV5am03R2E5dGVyUDJGTEZOcXRKLW9Edk5TYTZCTldlNEY2UmxkYU1IVVVNSjBpRDNoYldNWE1McU5MVjUtV2Z1UWlEam5JaGVmdzlwM19xS0JTWmZkUDEzOG5ZeFctODNPTHJkclM0?oc=5",
       "published": "Tue, 08 Dec 2026 21:41:39 GMT",
       "summary": "Democratic lawmakers seek aviation reforms after increasing travel delays&nbsp;&nbsp;Reuters",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Pilot Tells Stranded Passengers He\u2019s \u2018Nauseous\u2019 Over 17-Hour Ordeal That Left Them Stranded in Airport - People.com",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmVERnNmNElRcW5oSWNuUXMySWU4bzduMGcyT2VIeFE0X1A0aDZhSTBzdkhLZzRPNU1kenNZVVRKSnJoR2RBWmpOY3RaZFRTQXBadm5sRFNQd1J3NkZBaE9XSzRWRlNEb3ZUTEhKYUlka19lb0FOOWYxeDR2a2cwOS1nTUlnU2V1WkN4N3hYM3JaZlNVRDVOaEQweUhDdU1HQ2c?oc=5",
-      "published": "Tue, 08 Dec 2026 18:20:01 GMT",
-      "summary": "Pilot Tells Stranded Passengers He\u2019s \u2018Nauseous\u2019 Over 17-Hour Ordeal That Left Them Stranded in Airport&nbsp;&nbsp;People.com",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Over 768 flights delayed, 47 canceled amid widespread U.S. travel disruptions - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUpGMEh2dHF1ZXRXYlpUdWY2TEVJbDByeE9nV1FqZnhTX2tTcU93dmRocUp2b2dGZDJoZkV2ZVFGUkRUUHV5TnY0Q255LUU5Z25WdGQyTFIzWlBYRVpQUUtHVXdJQ3hLa3RIVEotclA5M2swN3YtY3VxS2QyZDZ4NU1Bel9SVTlzWmdVNUJDaWFVQUpaOFh3UkQ4SlZsSTNzbm81Nk56UThMTVNQOXItcNIBxAFBVV95cUxNcDdoZFNYUEx0MlgyaUhEVEtuTlRTYlN6UzlhNzlkbllZSW05U0dwWHhhMkdsSW44STFMS3M0OEd5cjFNVkJXaXZXakkwV1YxWEFlallrNTExNlJXVGZycC1YWGpHSTFkX2w3SzdMLW9MSjN5SjM0VEk4UDBnVjZBWDBvYkhqTmFKbUdtbjJHSFNZRzQ5UmZkVjRsVEtRWTcxcWVxV19uTVREU3dMY3NtSjIwOUEwTGxJQXZ4NGJSdWNUbW9u?oc=5",
-      "published": "Tue, 08 Dec 2026 15:00:00 GMT",
-      "summary": "Over 768 flights delayed, 47 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Flight Delays, Power Outage Map: States Hit Hardest By Northeast Windstorm - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2I4MnZhV1JBYjFvdl9Ga1pHZFNBMTQwRk5ESHdQSHd3d1ZkYW5CcFdFYVRXa1l3SVlpQUJyMkRKWmxXMWNuVzhGeUtMTDV5SjhuSm9MM01KOWtlcnI3NG1ueW45M3FVMkstOHo0aFBRdDlGMllzOHFnZEI3TnFxc1JQQW9JdHBsdWFKX0UxRzdtbjE1NkNTN2M3R3ZuM043UHRON25qVXlJdw?oc=5",
-      "published": "Mon, 07 Dec 2026 23:51:00 GMT",
-      "summary": "Flight Delays, Power Outage Map: States Hit Hardest By Northeast Windstorm&nbsp;&nbsp;Newsweek",
       "source": "Google News Travel"
     },
     {
@@ -98,10 +77,17 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Ground stop expires for Denver airport as flight delays continue to grow - 9News",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObi1OU0xVMXlvWUFuTFJHMHl5TFlUMUtGMnByYm1ETDBKenk2N3QwcWwzc1REVk4xVm5SYUpwbXRhV2QxQ21GZFJ1R2d0VVRTaUQ3Ny1WMEdlQU9MZEVIYkY5ZlFwLWI4cFdJeGZSRTNtTjJWdXQxNEpXc2ZTencwVndNallVc1ZFSXFBT2VSRW8weFFlNkpweHRTWkFlY0J2X2Z4SDFqSV8wMTNjSV9DS2J0T1N5TTRlWTlvMHBVZS1WRHEtYjNpSDRvbzFvU0Q5MGFKdlR5MEcwOHVsZ0prSUthbEZINzNr?oc=5",
-      "published": "Sun, 06 Dec 2026 17:14:00 GMT",
-      "summary": "Ground stop expires for Denver airport as flight delays continue to grow&nbsp;&nbsp;9News",
+      "title": "Christmas holiday travel in peril as TSA and air traffic controllers left hanging by government shutdown threat - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZXdXTjI2c2p0VXo5MC14bGJERGlISHhlTVlfaHNZOGRodGxmUXJ6bG00RGh5U24yN0JrNS1abFQwU2RDTWFnZXEyaWZDRnhsMU1SVjgzM29RbnY1WjBIVVFWNjFoczRZV2hPVXBqSVVQM0EwaUY2V2dtTGlKTTVwNFJPaV9nVGJPeE81ZTMtelc0ajh3aW91QmNheVNqalphM0drM084aHY2azRqVGhWUF9WVmZNNU1fY0hHbk95ZEw?oc=5",
+      "published": "Tue, 08 Dec 2026 20:58:00 GMT",
+      "summary": "Christmas holiday travel in peril as TSA and air traffic controllers left hanging by government shutdown threat&nbsp;&nbsp;The Independent",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Flight Delays, Power Outage Map: States Hit Hardest By Northeast Windstorm - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2I4MnZhV1JBYjFvdl9Ga1pHZFNBMTQwRk5ESHdQSHd3d1ZkYW5CcFdFYVRXa1l3SVlpQUJyMkRKWmxXMWNuVzhGeUtMTDV5SjhuSm9MM01KOWtlcnI3NG1ueW45M3FVMkstOHo0aFBRdDlGMllzOHFnZEI3TnFxc1JQQW9JdHBsdWFKX0UxRzdtbjE1NkNTN2M3R3ZuM043UHRON25qVXlJdw?oc=5",
+      "published": "Mon, 07 Dec 2026 23:51:00 GMT",
+      "summary": "Flight Delays, Power Outage Map: States Hit Hardest By Northeast Windstorm&nbsp;&nbsp;Newsweek",
       "source": "Google News Travel"
     },
     {
@@ -112,10 +98,24 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Christmas holiday travel in peril as TSA and air traffic controllers left hanging by government shutdown threat - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZXdXTjI2c2p0VXo5MC14bGJERGlISHhlTVlfaHNZOGRodGxmUXJ6bG00RGh5U24yN0JrNS1abFQwU2RDTWFnZXEyaWZDRnhsMU1SVjgzM29RbnY1WjBIVVFWNjFoczRZV2hPVXBqSVVQM0EwaUY2V2dtTGlKTTVwNFJPaV9nVGJPeE81ZTMtelc0ajh3aW91QmNheVNqalphM0drM084aHY2azRqVGhWUF9WVmZNNU1fY0hHbk95ZEw?oc=5",
-      "published": "Tue, 08 Dec 2026 20:58:00 GMT",
-      "summary": "Christmas holiday travel in peril as TSA and air traffic controllers left hanging by government shutdown threat&nbsp;&nbsp;The Independent",
+      "title": "Over 1,235 flights delayed, 214 canceled amid widespread U.S. travel disruptions - AL.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2pKVXRvbmpNLW13bXpncEJERFVqTUx6Uy0xd0ZRQjAzSjdsUVo4UU5BVWloTVR3cG1MeGp3SDF4Qm5qaExzWTY3Z1R3RUt4OHI1ZVRkN2dyRjRHU2J0dEU4ZHp1TC1jZGVqSXJGUE9pcEdxblVaVHptUkZfVUpzMjZ5SW5TQVI4R1M3WERGSEhYS1BURV8waDRRLTlkS2JXVjlnQjFQN2taMmZVa2R1OHAzMNIBxwFBVV95cUxQOTlvel9qNEQ2WnZOaUdzWnk2OHBQVnkwblBnWTJ2QVE4bVFTSE8wcHNHY21IQmhsWThlaS1UWm9DdFlmeVRPc0lYb2JVVVlaNXZGQ1BrNEZ4TXFZMkFtRUZ4X1psYUVpZmNuVEh2RTNpUkhTTmJpZ2VjUmFPUDFidkpNdU5ZLTczaENzbHRRM1gxN08xb3RuOHVvWEtmN3h3Z2N1b19Fa2hrbC1pX09YaEpmZndkM3U3YzNSNEotb1dlN21leG40?oc=5",
+      "published": "Mon, 07 Dec 2026 15:11:00 GMT",
+      "summary": "Over 1,235 flights delayed, 214 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;AL.com",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Thousands of flights delayed ahead of Christmas travel rush. What passengers should know - Cleveland.com",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcXVmUGpPTkwxRndGaUg4VzVzejhmVGlkc1VlclFmZnpCR3pCNVZ6dU9HanlOUzlfOHVjZm15ZWFTeXp4b1N5VS13dVlhSjdmWTNIUjBPMlYycWtaT0UySlo0RnNucGhTLVlMUlU5WU5jRzRIZ3pJckQ3NDlyZkVxUWhYZzJad2R5WENxNE1aU2VrektoQlR5b3hzcm42OHhFS2RtZF8xa3ROdnB0aFNyVjh3dWhqMnlEMHcwdGtyWmpoWVVwd2t3RllGONIB3wFBVV95cUxOQnNVRGVoOFIycmwxQVR4bXFHb09JMkZFX3JfLWZGd2xwZ1hIbE9UeGlUcmdheVBmWFVMV1dWdnBZREFhR2I2WGNqbHJabk5vQ3FRd095b1c0UUZGeko5R21iWklYNHNwWExCeEV6VlRQb2FVM2tSVEliaGt0SUFxSnVwVU96dGJ3X2E1RVcyTkx3cDd0SmVabmNDWU9xOE9ZVTJINzlSWHduN0twazBxUUNudE1KTU9WbmZpczU4elF6WTl3MElsbmp3Q3c2STYtaTlQY0dtYkRfSW5GTGl3?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "Thousands of flights delayed ahead of Christmas travel rush. What passengers should know&nbsp;&nbsp;Cleveland.com",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Travelers Want AI to Handle Flight Disruptions - TravelAge West",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ONmdVYVNjSGo2VkVMSWdPT2lBN2hkYWFvNDJ0ZFotcHRkMHExR3E3ZFhBRjhjdzhTd2tCXzBCTHJGLW1xdmM0S2phWEVtSWNEZFMxSUdSOVdHOS1UbVdWclVsRlVOQTEwRmlVQU1sYVlDUGM?oc=5",
+      "published": "Wed, 09 Dec 2026 07:04:56 GMT",
+      "summary": "Travelers Want AI to Handle Flight Disruptions&nbsp;&nbsp;TravelAge West",
       "source": "Google News Travel"
     }
   ]
