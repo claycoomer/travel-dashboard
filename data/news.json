@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T04:42:51.210204+00:00",
+  "last_updated": "2026-12-12T23:28:52.304869+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
@@ -63,13 +63,6 @@
       "source": "Skift"
     },
     {
-      "title": "How a government shutdown could impact holiday travel - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanozd2w3RkI3RzBXY1cwZHFlU0lHYU95SC02WjdFMTVtMVNrRTlYMTl0cEp3SjJpRlNJaWMtN21SY1g5clNmdnJiQTV5LUphSm5McVd3aVcwb05FREQwclYxOEFsbnlTNW9FRjFWYTFaTHdYM1Ztb2tMU3I2WjVSTmpTWFd4LUtSSjlZQlVETkpWWjhiNm1ISHNQOFhuOTl6STJzUEwwMHRYNUJmZEE?oc=5",
-      "published": "Fri, 11 Dec 2026 12:35:00 GMT",
-      "summary": "How a government shutdown could impact holiday travel&nbsp;&nbsp;USA Today",
-      "source": "Google News Travel"
-    },
-    {
       "title": "Security Alert: U.S. Mission Saudi Arabia \u2013 December 11, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLXRtMi03emFEQ2pvNTNSTkFhaC05R1pVM1FudWFHRXBGTFhJeGdleXdYaVJUbVBrbFU1M3BjUzRpVXRUbmxfOWdlblZFMFdfQnJCcE9JZjdGZVBMemU2S1RpSko3eUNKc19aU19rTE1xUzNNQ3luakplSWFsbG1ZdjExTUoyck5jREE?oc=5",
       "published": "Fri, 11 Dec 2026 18:47:01 GMT",
@@ -77,10 +70,17 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Over 853 flights delayed, 45 canceled amid widespread U.S. travel disruptions - AL.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaVVsVmNWeHBJLThJNjFJZzJ0bzJpTDBCNlF4MDZDdlR6M212eklXNWVXQ3JFWU5Zb3dQUGlSUm5TbmE4Zmd3cUJXSXBmZktqSksxYy1CU1paV1dEUG5MdDJJSUJpWHJXcFF6c1dDRzc5djNiQXlMMktLclNkcUpUekllTm80dnJ1V2lYb21vVHRHOEpWRlR5ZU0wMjd3YXZFU0I3Z2ZVNWNUcU5GOGplQ9IBxAFBVV95cUxOcTQ5Qy01a3h2UUx0TkN0aDV5R3hKdkZXUDJ2Ukd5aTJYaGRXNUlUYXRzbXhMQTJ2VlRwdEJ6WUFOT3VhUlhyZDZnZ0d3M19VdnUzMmZiQlpIbllDQXE1SFhMajlOYmVxTHRsRzlyU3VNTTc0bkhhQU9xNEZDVGFRRjB2eHFLbUk2R3hVUDUzQk5neVJPcVdHS2ZscEhJd0VweEpHYURuRDVfTl9PYkZJZ0ctNFFvOWhZdVptUlhWYnQyVnc3?oc=5",
+      "title": "Over 853 flights delayed, 45 canceled amid widespread U.S. travel disruptions - NJ.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUC11RXBnanpRYURXb3AtRkxPQjFZV0FJUlFQdGVEQ015eHgxMWJINGFfdFFKOFFDLWJXd1VSSFVMVGp4cXczMGJkT0pDUlc3cW4zTDNIRW1MTEZDaEdLWWduSW42YVZnNUJiUnBGWFhVRFoxVV82bVFBZG1iaDZkQ3g3Nlp0dEIxY1RVcUVRUnpzQW50TFZMd2s0cEZGMXpWbVg2OE1qZWpQWXp2YjJzRdIBxAFBVV95cUxNQUUwOUFyQURkcHBqeksxS1cxbVJlbXV4bTkyY2VTd2NGT1BRMWNleGFxZW1Qenp6MWZ2a1lJQmNKZklXUE9HbW9KWUdNT29yYWRJSTctbHNxUk1iWXJ2cnJSdjRyb2JKY3BuanFveU5UT2I4UVNOTmxqcDctTXBzSFN0OHR0TVU3TnRKNVdQTTNDSUx1TktMekJ5NGtTVE5pemd2ZEhnTWc2Sm8zTjM4ZkhFd1ZMa3VqRWxXWFRCRjJlV3A0?oc=5",
       "published": "Fri, 11 Dec 2026 15:30:00 GMT",
-      "summary": "Over 853 flights delayed, 45 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;AL.com",
+      "summary": "Over 853 flights delayed, 45 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "How a government shutdown could impact holiday travel - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanozd2w3RkI3RzBXY1cwZHFlU0lHYU95SC02WjdFMTVtMVNrRTlYMTl0cEp3SjJpRlNJaWMtN21SY1g5clNmdnJiQTV5LUphSm5McVd3aVcwb05FREQwclYxOEFsbnlTNW9FRjFWYTFaTHdYM1Ztb2tMU3I2WjVSTmpTWFd4LUtSSjlZQlVETkpWWjhiNm1ISHNQOFhuOTl6STJzUEwwMHRYNUJmZEE?oc=5",
+      "published": "Fri, 11 Dec 2026 12:35:00 GMT",
+      "summary": "How a government shutdown could impact holiday travel&nbsp;&nbsp;USA Today",
       "source": "Google News Travel"
     },
     {
@@ -91,17 +91,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Major airline cuts 10 routes across 17 cities for 2027 - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGJROEl3cFRpRTg4RExEejA4RTBlU1RYSU5lMEpaRFZadzhjd2QzSVV6eDMzbjV0Qm5hdVI2cExYLWJXbG1hZUdBbG45NUR1aFNQRWpoaWNia2NfZFF5dlJDWjZuQVFXaF9aaHFuRzMzenIyRmFoTS03WTlPWnE3X0U2RnNKd3VubjdFMG9tUVpHMG5tMmfSAaoBQVVfeXFMTjlUTkpzS21JUG95NGs5QzY0YmNMQVhqNWFHQXN4X2FpS0JzcVpzelI1QTNmNlZOdkN3S284aGc4OEp1MDdsVGNlNVpCbXhlSzFoTnJuS2ZkMTZURlVaSW5LZFdJZlBRN3hiZ3hRT1lrY182R2dhT2lXUVk4aVZMUFhtekRpSDZQNUNPQlZ5eFp2QllKMVdtdndUTmZZTjk2b25wSGlsbjlvLXc?oc=5",
-      "published": "Tue, 08 Dec 2026 20:54:00 GMT",
-      "summary": "Major airline cuts 10 routes across 17 cities for 2027&nbsp;&nbsp;NJ.com",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "U.S. State Department Issues New Travel Advisory For One Of The Caribbean's Safest Islands - Travel Off Path",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVZIREtPSWZtQWVNLXJhbGJjR0tQWmZ3b05QeUlmdTgzNkc1SzNJUmdfNEJ5VVVWVnJVZnVqYmsyZWoxSGVUOHB4OXlqeGlaNzItWmwxM2RqOXgyeUo2Mk8tVEd6S1BuRkg0a1NUVDl0cHAtM1E5dmlzcVd5TmZkOW1HV0VoN21oeFMtRFhIbEdEQy0yam1yNXRVeDJod2NLOWdnbkYzRmlOVnRGY3lDdVVRQ0lrTVBaUm9Z?oc=5",
-      "published": "Fri, 11 Dec 2026 16:56:46 GMT",
-      "summary": "U.S. State Department Issues New Travel Advisory For One Of The Caribbean's Safest Islands&nbsp;&nbsp;Travel Off Path",
+      "title": "U.S. Increases Travel Warning Level for Popular Island Getaway - Men's Journal",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMDJTUDdScGlGa0ctVThjYmdaaTB3czk4Y3dSWXUxOVpUUk9xS1pHV0pFY2p0bEs4LUFfNFpBQlQ1LWh2RDhJQUcyNloyTk1xRUctUWhZZlhPYjRuODByd0NwNU9QT2xzZ2RZVFBIU0xsR3ZGUV9LQ0tWeHk0ZDJoTk5qSWUzZWpydnBGbk40Q3phUQ?oc=5",
+      "published": "Sat, 12 Dec 2026 17:44:22 GMT",
+      "summary": "U.S. Increases Travel Warning Level for Popular Island Getaway&nbsp;&nbsp;Men's Journal",
       "source": "Google News Travel"
     },
     {
@@ -112,10 +105,17 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Potential shutdown threatens holiday travel plans for Des Moines travelers - WHO13.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNzBycE5nU2taODJKU3p1dTFNZlFRS21xWWhybHRZeHdIXzh2aFFHbmxibnYxUVE0c2ZtWGotc1I4R1ZfbDU4cUxlNm93bndBdmh5bHA0UE91YTg3Um1hX0NMUWJ1c3BBeEIyYzkxNjQ4cjJXdXNFZzVwNTV4bXFjWERKbElHSHRDZGVjc2p2V0JHMjJZUkR1MVNLTF94UEd3MzNFblRXdVRIbnNs0gGyAUFVX3lxTE9hdkNVTUpxZy1FY3lQY29yN09pa3FINVFFTkFkYTZMM2NfZlRheVBabGkxUzhreWJiZFctazNpWjV3QTNFRWVSQUJVR082Q1ZjM0J5YkFuY1JyNVpVWFJodXVtaGlTaGZMR19XV3JkNkpZNVktZXhtWmczaTdYUS1WSnlmeWpnYlptVzRBQWQ3LTNYVVFEVTVQOVhqeW84SUdTUE9TbnZXMlZDT1hHTERsMEE?oc=5",
-      "published": "Thu, 10 Dec 2026 04:07:02 GMT",
-      "summary": "Potential shutdown threatens holiday travel plans for Des Moines travelers&nbsp;&nbsp;WHO13.com",
+      "title": "Government shutdown could impact holiday travel plans at airports - FOX 10 Phoenix",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMGpGNDREcW9xa1RNMFdmZnFxT0U0cElRNHYtT0xuckNwYmdjdjRfUmpQaDJLLXZLWjB5cG00dlJKUHU2SXFoOC1zcUNtd0JYWjhxY0c5ZTRNek5QNW9xVUlkV2pYcWdRdWtsSGJQSHlYY1dxRXpOcFlDczA2RWg0dW4tbXBRYUtOS1FVaUd6M1dSTEFyS25RNmVHdjjSAaIBQVVfeXFMUDVqcm9BeDhXTHpoM1ZmN2N0V3k3aXp5U2dHSU9DQTZUMmZFaG5zTmZ4WjNsNjIxaVZ5cUJIRHNIenhJLTdqczNSNGFkejg5Y0J0azJyVEl0MGp0VFBFRlFsbFYwM1Z6bFdNVktxWmJpMU9oWGNDMnR4WmYyd3JOa0pkZ0otOTI0a1NNZU1LQ1A3V3FxaXg4am5FWVY1eUtDT1JR?oc=5",
+      "published": "Fri, 11 Dec 2026 15:48:23 GMT",
+      "summary": "Government shutdown could impact holiday travel plans at airports&nbsp;&nbsp;FOX 10 Phoenix",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Ground stop lifted at San Diego International Airport after runway light repair - cbs8.com",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQ0tIM0g2NTFRRFpqYlJsZXRFWnJrckNkdDk3UGRfOGVWbkNkeXZCV1RXaWtuVzd5ZXpBdE9RZkZLajliNTM0UklvNUlweUhBLXhyTHdQSHVkOU5DY3RSdGJ2dkZtNFZxV0R1eURrOWYwc3VWVHA5WHRkamlhODRlM3NjS21RZTFtWWFCWC1nOVkzNGRka2NMRFFYejVlQ1pNN2ZxWEUtamdyY2stY092NGpSaDE3akdzQlhGbE5zemR3ZTNBQmkyb0k0OFFXX01WWUJCX0FoMlRzTjQxUnVVWE5Wcm5GY3MxOWc?oc=5",
+      "published": "Sat, 12 Dec 2026 00:20:00 GMT",
+      "summary": "Ground stop lifted at San Diego International Airport after runway light repair&nbsp;&nbsp;cbs8.com",
       "source": "Google News Travel"
     }
   ]
