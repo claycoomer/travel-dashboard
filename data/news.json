@@ -1,11 +1,53 @@
 {
-  "last_updated": "2026-12-11T09:54:05.300907+00:00",
+  "last_updated": "2026-12-12T04:42:51.210204+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Tour Operators Scramble as International Groups Lose Break on $100 Park Fee",
+      "link": "https://skift.com/2026/12/11/tour-operators-react-national-park-fee-change-international-groups/",
+      "published": "Fri, 11 Dec 2026 22:12:54 +0000",
+      "summary": "The Department of the Interior says international visitors will pay the new park fees. Trade groups say tour contracts signed months in advance mean U.S. operators could absorb much of the cost in 2027.",
+      "source": "Skift"
+    },
+    {
+      "title": "Delta Sued Over Claims It Uses Customer Profiles to Set Individual Fares",
+      "link": "https://skift.com/2026/12/11/delta-sued-over-claims-it-uses-customer-profiles-to-set-individual-fares/",
+      "published": "Fri, 11 Dec 2026 18:04:24 +0000",
+      "summary": "The lawsuit&apos;s claims are unproven, and Delta flatly denies using personal data to set individual fares. Still, the case adds to growing legal and regulatory pressure on airlines\u2019 pricing practices.",
+      "source": "Skift"
+    },
+    {
+      "title": "Lego\u2019s Owners Buy Merlin, Taking Full Control of a Struggling Theme Park Empire",
+      "link": "https://skift.com/2026/12/11/legos-owners-buy-merlin-taking-full-control-of-a-struggling-theme-park-empire/",
+      "published": "Fri, 11 Dec 2026 15:54:30 +0000",
+      "summary": "The Merlin deal raises a bigger question for the experiences economy: whether the companies that own the intellectual property are better suited to own the physical experiences, too.",
+      "source": "Skift"
+    },
+    {
+      "title": "UAE Hotels Are Trading Rate for Occupancy as Europe Stays Away",
+      "link": "https://skift.com/2026/12/11/uae-hotels-are-trading-rate-for-occupancy-as-europe-stays-away/",
+      "published": "Fri, 11 Dec 2026 14:00:26 +0000",
+      "summary": "Operators say occupancy has held since May on domestic and Gulf demand. Rates have not, and a Houthi strike on Riyadh\u2019s Kingdom Tower gives European travelers another reason to stay away.",
+      "source": "Skift"
+    },
+    {
+      "title": "Measuring the Impact of Third-Party Media on AI Hotel Recommendations",
+      "link": "https://skift.com/2026/12/11/third-party-media-ai-hotel-recommendations/",
+      "published": "Fri, 11 Dec 2026 14:00:00 +0000",
+      "summary": "A new hotel case study shows how targeted third-party media coverage can coincide with gains in AI recommendations and competitive share, offering early lessons for commercial leaders navigating an increasingly fragmented discovery landscape.",
+      "source": "Skift"
+    },
+    {
+      "title": "Silent Living\u2019s Next Chapter Starts With the Land",
+      "link": "https://skift.com/2026/12/11/silent-livings-next-chapter-starts-with-the-land/",
+      "published": "Fri, 11 Dec 2026 13:00:00 +0000",
+      "summary": "Silent Living\u2019s next project grows from its founder\u2019s changing relationship with family land. The opportunity is to connect guests more deeply to a place while helping fund its restoration. The challenge is building a business that can sustain both.",
+      "source": "Skift"
+    },
     {
       "title": "Southwest CEO Says First Class and Long-Haul Flights Are Years Away",
       "link": "https://skift.com/2026/12/10/southwest-ceo-says-first-class-and-long-haul-flights-are-years-away/",
@@ -21,59 +63,45 @@
       "source": "Skift"
     },
     {
-      "title": "Vrbo Follows Airbnb With Limits on Checkout Chores and Guest Penalties",
-      "link": "https://skift.com/2026/12/10/vrbo-follows-airbnb-with-limits-on-checkout-chores-and-guest-penalties/",
-      "published": "Thu, 10 Dec 2026 18:19:20 +0000",
-      "summary": "The vacation rental industry is rebuilding the hotel one rule at a time. The problem is that if guests won&apos;t strip beds anymore, somebody will, and that person sends an invoice.",
-      "source": "Skift"
-    },
-    {
-      "title": "Canadian Travel to the U.S. Keeps Growing \u2014 but the Hole Is Still Deep",
-      "link": "https://skift.com/2026/12/10/canadian-travel-to-the-u-s-keeps-growing-but-the-hole-is-still-deep/",
-      "published": "Thu, 10 Dec 2026 17:54:36 +0000",
-      "summary": "The U.S. midterm elections haven&apos;t been a turning point for Canadian travel to the U.S. \u2014 yet. Canadians are looking again, but until looking turns into booking, the recovery will stay stuck in low gear.",
-      "source": "Skift"
-    },
-    {
-      "title": "Amex Wants a Say in Your Hotel Choice Before the Card Comes Out",
-      "link": "https://skift.com/2026/12/10/amex-wants-a-say-in-your-hotel-choice-before-the-card-comes-out/",
-      "published": "Thu, 10 Dec 2026 16:38:33 +0000",
-      "summary": "Amex is using AI to steer users toward premium hotels. The harder part is staying the card of choice when someone else&apos;s bot does the booking.",
-      "source": "Skift"
-    },
-    {
-      "title": "Industry Insights: Wynn Las Vegas on the Business of Experiential Luxury",
-      "link": "https://skift.com/2026/12/10/industry-insights-wynn-las-vegas-experiences-luxury/",
-      "published": "Thu, 10 Dec 2026 14:13:00 +0000",
-      "summary": "Luxury hospitality\u2019s growth opportunity lies beyond the guest room. Distinctive experiences and exceptional service can earn brands a greater share of travelers\u2019 time, spending, and loyalty.",
-      "source": "Skift"
-    },
-    {
-      "title": "How Airlines Can Make Connectivity Part of the Passenger Experience",
-      "link": "https://skift.com/2026/12/10/airline-connectivity-passenger-experience/",
-      "published": "Thu, 10 Dec 2026 14:00:00 +0000",
-      "summary": "Airlines are incorporating more of the passenger experience into their apps, from booking and boarding updates to disruption assistance and personalized ancillary offers. Reliable mobile connectivity can help those investments pay off after passengers leave the aircraft \u2014 because",
-      "source": "Skift"
-    },
-    {
-      "title": "How Abu Dhabi Is Using Live Events to Drive Year-Round Tourism Demand",
-      "link": "https://skift.com/2026/12/10/how-abu-dhabi-is-using-live-events-to-drive-year-round-tourism-demand/",
-      "published": "Thu, 10 Dec 2026 14:00:00 +0000",
-      "summary": "Abu Dhabi&apos;s growing live events calendar is creating opportunities to convert short, event-led visits into longer holidays, with benefits for hotels, attractions, and the travel trade.",
-      "source": "Skift"
-    },
-    {
       "title": "How a government shutdown could impact holiday travel - USA Today",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanozd2w3RkI3RzBXY1cwZHFlU0lHYU95SC02WjdFMTVtMVNrRTlYMTl0cEp3SjJpRlNJaWMtN21SY1g5clNmdnJiQTV5LUphSm5McVd3aVcwb05FREQwclYxOEFsbnlTNW9FRjFWYTFaTHdYM1Ztb2tMU3I2WjVSTmpTWFd4LUtSSjlZQlVETkpWWjhiNm1ISHNQOFhuOTl6STJzUEwwMHRYNUJmZEE?oc=5",
-      "published": "Thu, 10 Dec 2026 05:01:00 GMT",
+      "published": "Fri, 11 Dec 2026 12:35:00 GMT",
       "summary": "How a government shutdown could impact holiday travel&nbsp;&nbsp;USA Today",
       "source": "Google News Travel"
     },
     {
-      "title": "Over 581 flights delayed, 37 canceled amid widespread U.S. travel disruptions - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVJoWFVUR0dpM2pkRV9xMFNNVFdpTkN2dTdodUo3clQzSGZDaGxkSHlVOUl4dUVvVklVcDRKZHJjMXhubG8zempFQ2tOcU1TU3QwN21KODhpZmRkX1llSW9UTFA2Q182bDhCWFRrbm1FNXVwb2Fhcmd0NUxhalVva1UybklNMlVYbjRGVnVWUU1TZGIxb1h4cU1OemJiVlRaV29GR2xfOTd2bDdBR19oVtIBxAFBVV95cUxQcExydGRjVGJyOHJ0TTd1MlZvblZabDU4VXQ2d0FVTlZXQ2RMS3JoNFo0Tkk0a0FZVE1fWWdtX2tHY0Z0RDFSVkJqUWhIWTc1d1l0RTFua2JOMk9aWGRIdm5xZXNWX3FSTU9oc0dOSlhMc2NGdURSVFhBZDJ1YnZBZmhNb2p2SDdKQWJfWUNJY1NFNk05WGgtbFdGdG5kUFRUTE4zS1ZWa2JVZU9zdFhjRmJaaDRGTTFyaURBd1RnYk9QUzAw?oc=5",
-      "published": "Thu, 10 Dec 2026 14:31:00 GMT",
-      "summary": "Over 581 flights delayed, 37 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
+      "title": "Security Alert: U.S. Mission Saudi Arabia \u2013 December 11, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLXRtMi03emFEQ2pvNTNSTkFhaC05R1pVM1FudWFHRXBGTFhJeGdleXdYaVJUbVBrbFU1M3BjUzRpVXRUbmxfOWdlblZFMFdfQnJCcE9JZjdGZVBMemU2S1RpSko3eUNKc19aU19rTE1xUzNNQ3luakplSWFsbG1ZdjExTUoyck5jREE?oc=5",
+      "published": "Fri, 11 Dec 2026 18:47:01 GMT",
+      "summary": "Security Alert: U.S. Mission Saudi Arabia \u2013 December 11, 2026&nbsp;&nbsp;U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Over 853 flights delayed, 45 canceled amid widespread U.S. travel disruptions - AL.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaVVsVmNWeHBJLThJNjFJZzJ0bzJpTDBCNlF4MDZDdlR6M212eklXNWVXQ3JFWU5Zb3dQUGlSUm5TbmE4Zmd3cUJXSXBmZktqSksxYy1CU1paV1dEUG5MdDJJSUJpWHJXcFF6c1dDRzc5djNiQXlMMktLclNkcUpUekllTm80dnJ1V2lYb21vVHRHOEpWRlR5ZU0wMjd3YXZFU0I3Z2ZVNWNUcU5GOGplQ9IBxAFBVV95cUxOcTQ5Qy01a3h2UUx0TkN0aDV5R3hKdkZXUDJ2Ukd5aTJYaGRXNUlUYXRzbXhMQTJ2VlRwdEJ6WUFOT3VhUlhyZDZnZ0d3M19VdnUzMmZiQlpIbllDQXE1SFhMajlOYmVxTHRsRzlyU3VNTTc0bkhhQU9xNEZDVGFRRjB2eHFLbUk2R3hVUDUzQk5neVJPcVdHS2ZscEhJd0VweEpHYURuRDVfTl9PYkZJZ0ctNFFvOWhZdVptUlhWYnQyVnc3?oc=5",
+      "published": "Fri, 11 Dec 2026 15:30:00 GMT",
+      "summary": "Over 853 flights delayed, 45 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;AL.com",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Travel alert: What to expect at the Miami airport during the G20 summit - Miami Herald",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdnh2X3lYc2VKY1pDOUNxQ2MyWUFBeXhvQXhkS2hxZDVJdjRBT0gxSUlER2M1Z2syV094dTB3TnA1eDZiQkNMOGVvLWpzU2l6WjgxZFpNczNuZ0NFbTZmUGcwN0Q2ZGs0Mm1DWlRRQTjSAXBBVV95cUxNbWlxcVgzRlZCd3JDb1loa210LUFoaFMzT29FWHlkUzVNSEdrdVBRZmZweEVtQks1ZHhpSEVPZ1dYNjRtVm11dXdZY2h1QjZ4M1RFNG1ZQ2d4NDF2U1BIUXNFaldFZXRISENnc3U5S3g1?oc=5",
+      "published": "Thu, 10 Dec 2026 10:15:00 GMT",
+      "summary": "Travel alert: What to expect at the Miami airport during the G20 summit&nbsp;&nbsp;Miami Herald",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Major airline cuts 10 routes across 17 cities for 2027 - NJ.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGJROEl3cFRpRTg4RExEejA4RTBlU1RYSU5lMEpaRFZadzhjd2QzSVV6eDMzbjV0Qm5hdVI2cExYLWJXbG1hZUdBbG45NUR1aFNQRWpoaWNia2NfZFF5dlJDWjZuQVFXaF9aaHFuRzMzenIyRmFoTS03WTlPWnE3X0U2RnNKd3VubjdFMG9tUVpHMG5tMmfSAaoBQVVfeXFMTjlUTkpzS21JUG95NGs5QzY0YmNMQVhqNWFHQXN4X2FpS0JzcVpzelI1QTNmNlZOdkN3S284aGc4OEp1MDdsVGNlNVpCbXhlSzFoTnJuS2ZkMTZURlVaSW5LZFdJZlBRN3hiZ3hRT1lrY182R2dhT2lXUVk4aVZMUFhtekRpSDZQNUNPQlZ5eFp2QllKMVdtdndUTmZZTjk2b25wSGlsbjlvLXc?oc=5",
+      "published": "Tue, 08 Dec 2026 20:54:00 GMT",
+      "summary": "Major airline cuts 10 routes across 17 cities for 2027&nbsp;&nbsp;NJ.com",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "U.S. State Department Issues New Travel Advisory For One Of The Caribbean's Safest Islands - Travel Off Path",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVZIREtPSWZtQWVNLXJhbGJjR0tQWmZ3b05QeUlmdTgzNkc1SzNJUmdfNEJ5VVVWVnJVZnVqYmsyZWoxSGVUOHB4OXlqeGlaNzItWmwxM2RqOXgyeUo2Mk8tVEd6S1BuRkg0a1NUVDl0cHAtM1E5dmlzcVd5TmZkOW1HV0VoN21oeFMtRFhIbEdEQy0yam1yNXRVeDJod2NLOWdnbkYzRmlOVnRGY3lDdVVRQ0lrTVBaUm9Z?oc=5",
+      "published": "Fri, 11 Dec 2026 16:56:46 GMT",
+      "summary": "U.S. State Department Issues New Travel Advisory For One Of The Caribbean's Safest Islands&nbsp;&nbsp;Travel Off Path",
       "source": "Google News Travel"
     },
     {
@@ -84,38 +112,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Warnings of holiday travel disruptions amid possible government shutdown - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TY3k4N3VBU1hlM2FsSWt3Y0pBYWxIZ0ktaWZReURGRGNLM2w5bXVqNDY4aDFCNmNNRzBwVmwtazBMaFZsV2YtWlc1UnZEdDV1dzM1blFR?oc=5",
-      "published": "Wed, 09 Dec 2026 11:16:46 GMT",
-      "summary": "Warnings of holiday travel disruptions amid possible government shutdown&nbsp;&nbsp;Fox News",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Could Another Government Shutdown Happen? Here\u2019s What to Know, Plus 8 Ways to Prepare for Holiday Flight Delays - Travel + Leisure",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSm5Lc1Zjb3praHM2a1NQVlBMdklfTjR3Ry1aUjEwZGYtcXBfSVhvTkNBejByYVkzUk8zMURvSnE3d0lSc2NqUjd4b25KVzV1WTU5cFJJbEN1VEc2bXllZkdHQkI0VkJRNWx3NTM4VUh4ZktHLUNpUlg2S09ielhoTUxfVThDX3BFSzZhcFM5Mk1MNFdlbE5LMHh6ZGZGcHhqSmhsWGU1TVV1bDVxX2hidUJqRWUxUTBuVHl4enFOSXM3UGc?oc=5",
-      "published": "Thu, 10 Dec 2026 05:00:00 GMT",
-      "summary": "Could Another Government Shutdown Happen? Here\u2019s What to Know, Plus 8 Ways to Prepare for Holiday Flight Delays&nbsp;&nbsp;Travel + Leisure",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Southwest CEO sends timely warning about holiday travel season - TheStreet",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0QtMTM4WHhRYVU1Z2JzVnliSG5sYW52ZU9IRF9ES01lei1taXpXWjl6bzNoMnhpTmpSR3I3cExYS2phbWtxV3FrNUJhdGJTN1cyVkJvamNXRGxvOUdMWTVSa2tBX2dMcEpBbFFMVG1LdDIxaEF1OF9GSDVtN0M5eWpILUt3TGRBQU1ad3FQZHFRc3VrQlZYUFZPOA?oc=5",
-      "published": "Thu, 10 Dec 2026 12:30:23 GMT",
-      "summary": "Southwest CEO sends timely warning about holiday travel season&nbsp;&nbsp;TheStreet",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Holiday travel plans amid possible government shutdown - KBAK",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMnBvT0I2clF5Mm1Pb0JVV3Y4TUUwUFRrVGxjNHp6cFFUMTROY2cyLVNJMnZyWWZBX0xfeWltS3Ytc1p5QnBlYzRNUkJnc2pIVzI5Smp4NXNIRUVLVVBvd2xOOGdPU1hXQWpRWU13b1ltb0NydG5NaFluaDFoNXNsc2FPeDZieVp2TDRpYUZPT1JpWFBIbEg4?oc=5",
-      "published": "Fri, 11 Dec 2026 03:29:45 GMT",
-      "summary": "Holiday travel plans amid possible government shutdown&nbsp;&nbsp;KBAK",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Government shutdowns: The impact for forecasts, flights - The Weather Channel",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQWdaQUtvbmkxSXljenh1blhJdWpNR2ZsUUZ3YXhoek55a2FUTGlobkI2aE81X3c0SnVoeXRVVDNlV1c5aG1DdXUydm5vdUItOC1UeDgxbHc0LUlQcjNFT2duV1VDbzRpSlBINFd1UGliTG5uVUExWDBTTVVMcFI1WUhleExySFZqTFFpQVFCdGQ?oc=5",
-      "published": "Wed, 09 Dec 2026 03:02:43 GMT",
-      "summary": "Government shutdowns: The impact for forecasts, flights&nbsp;&nbsp;The Weather Channel",
+      "title": "Potential shutdown threatens holiday travel plans for Des Moines travelers - WHO13.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNzBycE5nU2taODJKU3p1dTFNZlFRS21xWWhybHRZeHdIXzh2aFFHbmxibnYxUVE0c2ZtWGotc1I4R1ZfbDU4cUxlNm93bndBdmh5bHA0UE91YTg3Um1hX0NMUWJ1c3BBeEIyYzkxNjQ4cjJXdXNFZzVwNTV4bXFjWERKbElHSHRDZGVjc2p2V0JHMjJZUkR1MVNLTF94UEd3MzNFblRXdVRIbnNs0gGyAUFVX3lxTE9hdkNVTUpxZy1FY3lQY29yN09pa3FINVFFTkFkYTZMM2NfZlRheVBabGkxUzhreWJiZFctazNpWjV3QTNFRWVSQUJVR082Q1ZjM0J5YkFuY1JyNVpVWFJodXVtaGlTaGZMR19XV3JkNkpZNVktZXhtWmczaTdYUS1WSnlmeWpnYlptVzRBQWQ3LTNYVVFEVTVQOVhqeW84SUdTUE9TbnZXMlZDT1hHTERsMEE?oc=5",
+      "published": "Thu, 10 Dec 2026 04:07:02 GMT",
+      "summary": "Potential shutdown threatens holiday travel plans for Des Moines travelers&nbsp;&nbsp;WHO13.com",
       "source": "Google News Travel"
     }
   ]
