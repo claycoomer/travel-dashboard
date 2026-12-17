@@ -1,11 +1,18 @@
 {
-  "last_updated": "2026-12-17T17:25:08.654360+00:00",
+  "last_updated": "2026-12-17T23:14:53.555691+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Travel\u2019s Next AI Disruption Will Start at the Front of the Plane",
+      "link": "https://skift.com/2026/12/17/travels-next-ai-disruption-will-start-at-the-front-of-the-plane/",
+      "published": "Thu, 17 Dec 2026 20:14:12 +0000",
+      "summary": "The last wave of tech disruption reached budget travelers first. This time, AI agents will begin with high earners.",
+      "source": "Skift"
+    },
     {
       "title": "Black Tomato\u2019s $40 Million Bet on Staying Independent",
       "link": "https://skift.com/2026/12/17/black-tomatos-40-million-bet-on-staying-independent/",
@@ -56,31 +63,17 @@
       "source": "Skift"
     },
     {
-      "title": "Morocco\u2019s 2030 World Cup Hotel Push Is Skipping the Middle",
-      "link": "https://skift.com/2026/12/16/moroccos-2030-world-cup-hotel-push-is-skipping-the-middle/",
-      "published": "Thu, 17 Dec 2026 03:26:00 +0000",
-      "summary": "Morocco is adding hotel beds for the 2030 World Cup mostly at the luxury end and in the big host cities. That leaves Fes and the Sahara short of mid-range rooms during the tournament, and owners in Casablanca and Rabat exposed once the fans leave.",
-      "source": "Skift"
+      "title": "South Florida storms dump several inches of rain, flooding Fort Lauderdale and Hollywood streets - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmp2UzZ4ZzRBZHNkTFIwbHhyWjc5dzVtd1hZY0hfRmVoOTV5UTkwQjdjaHlQVkRZenNGYnBBODVUYWtpZW03NDRSNVFfYTFGM1owVkpPa25WdEhlU1FOQzJnLTQ3VTUtckNqOThfYktjSTN2aEsxejhqM0Rhejc2MXdEQnZIQS1TU3J6U2dHTm9HSzFvRjIyMkVkMA?oc=5",
+      "published": "Thu, 17 Dec 2026 21:31:17 GMT",
+      "summary": "South Florida storms dump several inches of rain, flooding Fort Lauderdale and Hollywood streets&nbsp;&nbsp;CBS News",
+      "source": "Google News Travel"
     },
     {
       "title": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTl9SMEhhMTFOajZ6RXc3SEVXSVB5SDdNVmI5dGZmQ0ZyN2pldTg4TU1kbF9KR1RoeGJXcExRRUdNbFN3SGVyQXY4MlFsZUNTekxOQTVVTWJKOUV4X0JkQU9lZzdVLURScERzSTRETXV5X1VETjBsam9hUFItWmk2dUFmd2F5UVExZ2ZGRFdn?oc=5",
       "published": "Wed, 16 Dec 2026 16:03:47 GMT",
       "summary": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026&nbsp;&nbsp;U.S. Embassy & Consulates in Saudi Arabia (.gov)",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Over 1,129 flights delayed, 83 canceled amid widespread U.S. travel disruptions - PennLive.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSGYwZXBrdG8xdlpFQnJsNTh2SHdId0VmQVA3aklsbWMyUGNYNkpZWktPa2ZGeEtSeW9rU1ZkanJ3elVwSnpNcVBuMDBJZHNOUGdmU19FdHdBWHAzQXo2LVMtS3p6TTRMZll0TFY5eDliUlBremRFTkZhdUlybHBJZ3JkQ01FSS1GcE9MekdnbHY5cWU0ODZqc3hzMkxINEdNbjd5R2JOUUE3eWNURFM1SGYxZlpBaEtaa3fSAc4BQVVfeXFMTUdENi0zZHFxaGp5NkhlLWNtWmhGYmZYdU9xdEgxUjFnNHRQYTF0UDhONFdBU1dxdmFGOFZoaFZtQm9fQUo0cTZ2T3dmTjRZVUg0LXhaV1NoOXpqTHdRVUZJSVZTVTVqU0lPVzl1NHRmNi1KdHNIRTdUbUZjRXM1MkNvVHUyNDFvaTVVN0o1Xy1OQlpNb1BBWVJJOVlSWjlUeXpWZzg2cjVVTzloVzgwUjVIcVU0ekdjNVk5cHY1alJvTlI1dmhiMmVoaElHS1E?oc=5",
-      "published": "Thu, 17 Dec 2026 14:54:00 GMT",
-      "summary": "Over 1,129 flights delayed, 83 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;PennLive.com",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors' - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVWxTZTVZREsyYkJBQnROeWJodTE5VlNhcmVHX1ZkTlhrTkw3cGhJejg0N1JXeUNKZ2I2THFNV2RXWHRxa01xUkctTnYtcllGQ3Vic0xJYXNyb2VJbkFBSW9tZEhTNXVFWlhqeWUwX3JlVVM4cnhRNE5GaXhGdmpvbk5aTEVoMk82RXZnamdmWTJEc1oxWjRoZkdOc3IyREVPUG13WG1rbW1DNFVqZmfSAbMBQVVfeXFMTVk2dlpZaGtxd3BGdmY0SGxzbVMwSngtcGpqRU05NktDc1E3QnlWVVpRaFZGb1lwZnZpbUFrQ05QUlc2ellrLWNwLTJpeURTYjRmTGw0LUsyMk1jZk5TU0pJcVRFYWRyeWNnd19pcU9PcEZ1ODlSWkxad25UT2c2QTY0LWphTmdPR3NFOFVjRGVJQnFIZG9vRWJJeGFYV1JTM3NualpobGFPN0tzYzJXWXVYbWM?oc=5",
-      "published": "Wed, 16 Dec 2026 21:52:42 GMT",
-      "summary": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors'&nbsp;&nbsp;Fox News",
       "source": "Google News Travel"
     },
     {
@@ -91,6 +84,13 @@
       "source": "Google News Travel"
     },
     {
+      "title": "Over 1,129 flights delayed, 83 canceled amid widespread U.S. travel disruptions - NJ.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkxlQzJiTm1RckpPZGUwWnA5REhQcjllcVl1WnltVjBTSFcwVERLSXVOanlDQWFOd19tSllpSURfX25rQl9tUFd2ZndobF9seHQ1a2gtZDdlLXlrZVE0ZWVDZ3BYR3I5RnI5NGh5S3IzRS1hMzROcEpaWGZ1Um1ObWFUSHUyV2JWcTk1QmFCLU1GRnYtWURMSkNOaWZweFRMN0hadHM3VElqVzlWbkxvMmh30gHGAUFVX3lxTE1GbUZKa09tZEtRQWtWMk1MbEZwZmZueVMtbnAzSjdPX01IRk1jRDVIOFZ1bHpNb1NrVE83N2g1SXBMTW50ZWtQN2ctMlJQQks3TzFXS0JaejdPeF9zek1QbldjM1Q4SE1pbkU3WE5kLWdqRm9FaF9GX0hwQ3dBSHV5Y3RreHNyYnQ5VkpSMW9RenRjb1FvSno4UVllNGVQTElBbTJKRG55aWI0TTliTGFVZ1JrcXNGUzdOZDFpTlZGOURidVp5dw?oc=5",
+      "published": "Thu, 17 Dec 2026 14:54:00 GMT",
+      "summary": "Over 1,129 flights delayed, 83 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
+      "source": "Google News Travel"
+    },
+    {
       "title": "Why severe turbulence keeps rocking planes along the US East Coast - The Independent",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3pOTTJDc0F3QzhFd0VvUVpyUlFfWFhHaVhhbzBaTDBXa3FsNWdTa3loNkFWTW5FNm1faHZrTVdDT19ManBuamEzdGtwQjhxUlJBQUdfYm1OMFlmbnEtbnRhcUdYREh5WEdjb0M0ODZZelpjYklHU3ZpbmJfWUtGdG1aYTZVb2ZDNTRJYVkzMzZyMXoyMWt1XzAwb2NMRjF1VWlnU3Q5Vng?oc=5",
       "published": "Wed, 16 Dec 2026 21:18:00 GMT",
@@ -98,17 +98,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "FAA Halts Flights At 5 Northeast Airports Under Rare Circumstances As LaGuardia Airport Leads The Way In Canceled Flights - TheTravel",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYnBNUi1ESzRncU1BRDQyaENQUy1ZeXpsaG9XUlRtekNqQ2tyMWQ4cEd3TkIzUmMzcndzNndjN0dKb3N6eHVpWFQ1bHBPdmtTVDYwODJSSGg0WlM2Y2lEajhRTXdyMkg0SWwtOFktcldBbUk0TFd4TS13N3JPemlnQ2RZcnQxdWdjSHVTRS1SN0FhUlZnRzVmUkpjSWFhSHByOFQtRjYxZ0h4d1ZxaXdEOUUwcndJTkduYmQtYm9aX01QVUk?oc=5",
-      "published": "Wed, 16 Dec 2026 11:30:20 GMT",
-      "summary": "FAA Halts Flights At 5 Northeast Airports Under Rare Circumstances As LaGuardia Airport Leads The Way In Canceled Flights&nbsp;&nbsp;TheTravel",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Senators press airlines over complaints that passengers aren't getting refunds for canceled flights - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4TEVHdTNyRTk4aGU4NzBQTHh2amtINl90ZlJVbDhSbm1NNmhQcEJkenZPVEd5amFBY01Ob21NNkw2YnRvOTY1aUtqeHlJTmh5b09xX29yV2ZmaUtzbEdiUjJrRkJhUWFfcTdCS0IzMEl5dWdHMUpTcHl3?oc=5",
-      "published": "Tue, 15 Dec 2026 14:11:00 GMT",
-      "summary": "Senators press airlines over complaints that passengers aren't getting refunds for canceled flights&nbsp;&nbsp;CBS News",
+      "title": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors' - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVWxTZTVZREsyYkJBQnROeWJodTE5VlNhcmVHX1ZkTlhrTkw3cGhJejg0N1JXeUNKZ2I2THFNV2RXWHRxa01xUkctTnYtcllGQ3Vic0xJYXNyb2VJbkFBSW9tZEhTNXVFWlhqeWUwX3JlVVM4cnhRNE5GaXhGdmpvbk5aTEVoMk82RXZnamdmWTJEc1oxWjRoZkdOc3IyREVPUG13WG1rbW1DNFVqZmfSAbMBQVVfeXFMTVk2dlpZaGtxd3BGdmY0SGxzbVMwSngtcGpqRU05NktDc1E3QnlWVVpRaFZGb1lwZnZpbUFrQ05QUlc2ellrLWNwLTJpeURTYjRmTGw0LUsyMk1jZk5TU0pJcVRFYWRyeWNnd19pcU9PcEZ1ODlSWkxad25UT2c2QTY0LWphTmdPR3NFOFVjRGVJQnFIZG9vRWJJeGFYV1JTM3NualpobGFPN0tzYzJXWXVYbWM?oc=5",
+      "published": "Wed, 16 Dec 2026 21:52:42 GMT",
+      "summary": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors'&nbsp;&nbsp;Fox News",
       "source": "Google News Travel"
     },
     {
@@ -116,6 +109,13 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWtmaVFmNzVtQnVTb0NLVENjTkpQc211WGE0Mi03RjNDeTZnWk5HclktUFhqUEJMMGg0bXBlaGlDVy1WY0FIR1c2ZTVFdVFWTl9VamEwaUZIM01GTU1wTWVYX2xJVUVkTnBXNlBGNUtMdDNUNmFVdmtPREx3Nzk2SHZmZHdDTFNrZjM5QTAtd1BncVMxeXl5Z3hBS3RmLVMyVC1wc2Flcm9wUWpkZXZ3WHY4VXNzX25uX1ZUN2NFR2dZV0o3?oc=5",
       "published": "Wed, 16 Dec 2026 18:43:48 GMT",
       "summary": "Weather leads to hundreds of flights delayed as Christmas travel rush approaches&nbsp;&nbsp;AccuWeather",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Severe weather, flooding trigger ground stops at Miami and Fort Lauderdale airports - WPEC",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMGZvV1FTRng0ZTJBd1c3RFFRYWdTdTBwa0lYUjZkUTlKWU1EQkZlMkpGOFBqWXk0bnJJQ2FTV2dFMm13SjdpUjE4RTRPMDZXUEFRUkl3cE1QbzNIV3lFdlNXTElVZEdKN0VybmtPeDVMOEpRSXM5T0F5YmY2d2J0dlpzTGFaVElZbVNaTHVfb3JKZHpHYVpIaFAyQi1TcEhwcWRRM2lPVW9NMGk4OWJrVDA2UExzWWxWS1AwdFRRM3lvSVA4TkllYm42cVJCdFRlMFlEMjRrU1ZCLVZBVTc0ZmxfN2IzbGtIcUdxTkRDU1M4cWtETkptdzd1YlFiMkRZ?oc=5",
+      "published": "Thu, 17 Dec 2026 22:18:45 GMT",
+      "summary": "Severe weather, flooding trigger ground stops at Miami and Fort Lauderdale airports&nbsp;&nbsp;WPEC",
       "source": "Google News Travel"
     }
   ]
