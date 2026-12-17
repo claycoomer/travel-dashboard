@@ -1,11 +1,53 @@
 {
-  "last_updated": "2026-12-17T10:40:30.393989+00:00",
+  "last_updated": "2026-12-17T17:25:08.654360+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Black Tomato\u2019s $40 Million Bet on Staying Independent",
+      "link": "https://skift.com/2026/12/17/black-tomatos-40-million-bet-on-staying-independent/",
+      "published": "Thu, 17 Dec 2026 15:19:37 +0000",
+      "summary": "For specialist tour operators, the economics of ownership are inseparable from the people and expertise that make the business valuable.",
+      "source": "Skift"
+    },
+    {
+      "title": "The More AI Automates Work, the More Business Travel Matters",
+      "link": "https://skift.com/2026/12/17/ai-business-travel-human-oversight/",
+      "published": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "summary": "Engine\u2019s new research challenges conventional assumptions about AI\u2019s impact on business travel, from its ability to reduce costs to the growing value of in-person meetings. The findings point to new opportunities for businesses to make travel more efficient and purposeful.",
+      "source": "Skift"
+    },
+    {
+      "title": "Skift Megatrends NYC 2027: Now Streaming, Live on Stage",
+      "link": "https://skift.com/2026/12/17/announcing-skift-megatrends-nyc-2027/",
+      "published": "Thu, 17 Dec 2026 13:47:57 +0000",
+      "summary": "Megatrends 2027 are now streaming on Skiftflix. On January 19, Skift&apos;s research team and the executives behind the trends test them live in New York.",
+      "source": "Skift"
+    },
+    {
+      "title": "Airlines and Airports Warn Europe\u2019s Border Delays Are Far From Over",
+      "link": "https://skift.com/2026/12/17/airlines-and-airports-warn-europes-border-delays-are-far-from-over/",
+      "published": "Thu, 17 Dec 2026 13:00:10 +0000",
+      "summary": "Passport control is now at risk of becoming a constraint on airline growth. That\u2019s quite an achievement for a system supposedly designed to make travel more efficient.",
+      "source": "Skift"
+    },
+    {
+      "title": "Brand USA Gets First New Board Members Since 2025 Firings",
+      "link": "https://skift.com/2026/12/17/brand-usa-announce-new-board-members/",
+      "published": "Thu, 17 Dec 2026 13:00:00 +0000",
+      "summary": "Brand USA is restocking its board right as it makes its case for reauthorization to Congress.",
+      "source": "Skift"
+    },
+    {
+      "title": "Dallas Built the Last Era of Travel Tech. Can It Build the Next?",
+      "link": "https://skift.com/2026/12/17/dallas-built-the-last-era-of-travel-tech-can-it-build-the-next/",
+      "published": "Thu, 17 Dec 2026 12:30:00 +0000",
+      "summary": "The biggest contribution Dallas&apos;s travel giants could make to the next generation of startups is becoming their first customers.",
+      "source": "Skift"
+    },
     {
       "title": "Vail Resorts Wants to Make It Snow and Restarts Funding for Cloud Seeding",
       "link": "https://skift.com/2026/12/17/vail-resorts-wants-to-make-it-snow-and-restarts-funding-for-cloud-seeding/",
@@ -21,52 +63,17 @@
       "source": "Skift"
     },
     {
-      "title": "Royal Caribbean\u2019s Four-Ship Bet Is About More Than Cruising",
-      "link": "https://skift.com/2026/12/16/royal-caribbeans-four-ship-bet-is-about-more-than-cruising/",
-      "published": "Wed, 16 Dec 2026 20:36:31 +0000",
-      "summary": "Royal Caribbean is using its cruise business to capture a bigger share of its existing customers\u2019 total vacation spending.",
-      "source": "Skift"
-    },
-    {
-      "title": "United Taps Former American Airlines Exec Vasu Raja to Run MileagePlus",
-      "link": "https://skift.com/2026/12/16/united-taps-former-american-exec-vasu-raja-to-run-mileageplus/",
-      "published": "Wed, 16 Dec 2026 19:59:35 +0000",
-      "summary": "United is handing its most valuable asset to an executive known for challenging industry convention. Raja&apos;s job now is to bring that thinking to loyalty.",
-      "source": "Skift"
-    },
-    {
-      "title": "Prism\u2019s Motel 6 Is Growing Revenue Twice as Fast as Room Sales",
-      "link": "https://skift.com/2026/12/16/prisms-motel-6-is-growing-revenue-twice-as-fast-as-room-sales/",
-      "published": "Wed, 16 Dec 2026 19:48:30 +0000",
-      "summary": "Prism, the Oyo parent heading to an IPO, is reporting more from every dollar of Motel 6 and Studio 6 room sales than it did a year ago. But it isn&apos;t clear how.",
-      "source": "Skift"
-    },
-    {
-      "title": "Marriott Splits Tech and Revenue Job in Two as Drew Pinto Retires",
-      "link": "https://skift.com/2026/12/16/marriott-splits-tech-and-revenue-job-in-two-as-drew-pinto-retires/",
-      "published": "Wed, 16 Dec 2026 18:17:43 +0000",
-      "summary": "Drew Pinto said Marriott needed &quot;industrial strength AI.&quot; His successors inherit the harder assignment: proving it makes money.",
-      "source": "Skift"
-    },
-    {
-      "title": "American Airlines Adds a Lower Status Tier That Delta and United Don\u2019t Have",
-      "link": "https://skift.com/2026/12/16/american-airlines-adds-a-lower-status-tier-that-delta-and-united-dont-have/",
-      "published": "Wed, 16 Dec 2026 18:05:41 +0000",
-      "summary": "Delta and United have both made the bottom rung of elite status a spending hurdle, and American is going the other way by handing it to anyone with a Citi card. It&apos;s a bet that a big base of low-tier members will make the card more valuable.",
-      "source": "Skift"
-    },
-    {
-      "title": "Hilton Is Growing Lifestyle Fast, but Taking NoMad Slow",
-      "link": "https://skift.com/2026/12/16/hilton-is-growing-lifestyle-fast-but-taking-nomad-slow/",
-      "published": "Wed, 16 Dec 2026 16:07:05 +0000",
-      "summary": "Nine lifestyle brands, multiple ways to add them, and one luxury lifestyle brand still building its case. NoMad is either Hilton\u2019s most deliberate play or its most difficult one.",
-      "source": "Skift"
-    },
-    {
       "title": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTl9SMEhhMTFOajZ6RXc3SEVXSVB5SDdNVmI5dGZmQ0ZyN2pldTg4TU1kbF9KR1RoeGJXcExRRUdNbFN3SGVyQXY4MlFsZUNTekxOQTVVTWJKOUV4X0JkQU9lZzdVLURScERzSTRETXV5X1VETjBsam9hUFItWmk2dUFmd2F5UVExZ2ZGRFdn?oc=5",
       "published": "Wed, 16 Dec 2026 16:03:47 GMT",
       "summary": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026&nbsp;&nbsp;U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Over 1,129 flights delayed, 83 canceled amid widespread U.S. travel disruptions - PennLive.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSGYwZXBrdG8xdlpFQnJsNTh2SHdId0VmQVA3aklsbWMyUGNYNkpZWktPa2ZGeEtSeW9rU1ZkanJ3elVwSnpNcVBuMDBJZHNOUGdmU19FdHdBWHAzQXo2LVMtS3p6TTRMZll0TFY5eDliUlBremRFTkZhdUlybHBJZ3JkQ01FSS1GcE9MekdnbHY5cWU0ODZqc3hzMkxINEdNbjd5R2JOUUE3eWNURFM1SGYxZlpBaEtaa3fSAc4BQVVfeXFMTUdENi0zZHFxaGp5NkhlLWNtWmhGYmZYdU9xdEgxUjFnNHRQYTF0UDhONFdBU1dxdmFGOFZoaFZtQm9fQUo0cTZ2T3dmTjRZVUg0LXhaV1NoOXpqTHdRVUZJSVZTVTVqU0lPVzl1NHRmNi1KdHNIRTdUbUZjRXM1MkNvVHUyNDFvaTVVN0o1Xy1OQlpNb1BBWVJJOVlSWjlUeXpWZzg2cjVVTzloVzgwUjVIcVU0ekdjNVk5cHY1alJvTlI1dmhiMmVoaElHS1E?oc=5",
+      "published": "Thu, 17 Dec 2026 14:54:00 GMT",
+      "summary": "Over 1,129 flights delayed, 83 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;PennLive.com",
       "source": "Google News Travel"
     },
     {
@@ -91,24 +98,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Over 2,301 flights delayed, 146 canceled amid widespread U.S. travel disruptions - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTHpqNWpiUlQ1WVRNV0lIQ0tsandoQ2pfWXdqUEE4Q1UyRDRjOWZkcmNlbEdfeG93TWE5SnV1a0Z2aXNZQURaRFNWc1VUVGkybjVUX3RLQTVIVVplT3hZMjZEMFFUbVBvUExYaXBXV2kzeWltamJzcFc1YXN6aHB2M0otVUtTSGJibDdxVGo5RWJPN1ppUGRMd1RYS0tHOFNvU2dnLU5OcmM0enR3NXhJYjBxRdIBxwFBVV95cUxQNHNkZHR6cGoydTNWbm96ZC1ld2d6Z2FrbXhaMzVpNm1zeWswRFl6a0FqcHQ5UzRyZlhCak5BWk9tUS1NYnV3UXZGX2FiblBaVTB0Z1p6eHdkcDB5VjZNVDhST3gwYWp4YmtuMENHbjluVUJDRnVEYlBlWWdNWjA5aGtRSldNSS1GMHVnRDVIZEtOUFR0SGJ3LUh3d1A4QlhZdmVmbVFyeU9rc1NsU1NhaV9kUE5PaC10Tm5maW5uMlpKcFRyNmln?oc=5",
-      "published": "Mon, 14 Dec 2026 15:48:00 GMT",
-      "summary": "Over 2,301 flights delayed, 146 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "U.S. issues winter travel alert for Mexico: Here\u2019s what you need to know - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXZZTFRUYld1NHUtWTNQT3k2eTdtOWljUi1Sb0NaejVqR2dTR2xtUmkybDFnTlliUjVROGdBZkhCTHpVT1BZdkdBYWNNcXZFYWh1YnB4UHVuaWN3VWgzYm9yTWJyeGt4dUxCMEM3UUE5UWViSklUVWo0cVJzanNXNURpb2tjZ2JmZHZxWDRaRTgtU2FJc3RUV0pqRHJXcEg4ZHNBaFl3U1fSAbwBQVVfeXFMTl9hT3VoQV9MQzF0RXk2MWpXU1FxT01pNmhfYVpkMDlxOC1qMWFGbDMyWXNweFVrak9tOXhITmFKRHlkQkhHdWRtbGVJbDl1cEkwRGVNMGEzN2dnTFhlS01DdXk3aWg1YXJTSWhNZlRQM0hxNnZBUkNJdUNQU19QbXpXYXlxTDhJd0ZPTkttc1ZPdlo5OGVyc1NfWThnbDJJSkFZS3MxM09LZDYxT3hoVnpkYi1lVmxmdlJGUng?oc=5",
-      "published": "Wed, 16 Dec 2026 16:10:00 GMT",
-      "summary": "U.S. issues winter travel alert for Mexico: Here\u2019s what you need to know&nbsp;&nbsp;NJ.com",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "A massive storm has brought heavy rain, flooding and snow to parts of the country. Here's how to get a refund if your flight is canceled. - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObXRZV21oWUluVGd6cGhxa081LVJPdW1SUVBQY1d5TWpJdk9Xc3NZcVVqcjJNc2ZFaTJLMTFxQ09DWjhLcHdPVzRnam1CNF96TzZudF9feHFJNkw1cTNvYm1JQzdpUUV3SjJHQzNTV2FwcGFoOFd5V29hU1dIcnJQNnVmVVl0LW9zZnRqUTFRcGlFRm9XTW5mUDRYbnYtNHBDaDVMakVyd0Q3VThaV2VvMG9XejNsNURiaWc?oc=5",
-      "published": "Tue, 15 Dec 2026 15:44:27 GMT",
-      "summary": "A massive storm has brought heavy rain, flooding and snow to parts of the country. Here's how to get a refund if your flight is canceled.&nbsp;&nbsp;Yahoo",
+      "title": "FAA Halts Flights At 5 Northeast Airports Under Rare Circumstances As LaGuardia Airport Leads The Way In Canceled Flights - TheTravel",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYnBNUi1ESzRncU1BRDQyaENQUy1ZeXpsaG9XUlRtekNqQ2tyMWQ4cEd3TkIzUmMzcndzNndjN0dKb3N6eHVpWFQ1bHBPdmtTVDYwODJSSGg0WlM2Y2lEajhRTXdyMkg0SWwtOFktcldBbUk0TFd4TS13N3JPemlnQ2RZcnQxdWdjSHVTRS1SN0FhUlZnRzVmUkpjSWFhSHByOFQtRjYxZ0h4d1ZxaXdEOUUwcndJTkduYmQtYm9aX01QVUk?oc=5",
+      "published": "Wed, 16 Dec 2026 11:30:20 GMT",
+      "summary": "FAA Halts Flights At 5 Northeast Airports Under Rare Circumstances As LaGuardia Airport Leads The Way In Canceled Flights&nbsp;&nbsp;TheTravel",
       "source": "Google News Travel"
     },
     {
@@ -116,6 +109,13 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4TEVHdTNyRTk4aGU4NzBQTHh2amtINl90ZlJVbDhSbm1NNmhQcEJkenZPVEd5amFBY01Ob21NNkw2YnRvOTY1aUtqeHlJTmh5b09xX29yV2ZmaUtzbEdiUjJrRkJhUWFfcTdCS0IzMEl5dWdHMUpTcHl3?oc=5",
       "published": "Tue, 15 Dec 2026 14:11:00 GMT",
       "summary": "Senators press airlines over complaints that passengers aren't getting refunds for canceled flights&nbsp;&nbsp;CBS News",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Weather leads to hundreds of flights delayed as Christmas travel rush approaches - AccuWeather",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWtmaVFmNzVtQnVTb0NLVENjTkpQc211WGE0Mi03RjNDeTZnWk5HclktUFhqUEJMMGg0bXBlaGlDVy1WY0FIR1c2ZTVFdVFWTl9VamEwaUZIM01GTU1wTWVYX2xJVUVkTnBXNlBGNUtMdDNUNmFVdmtPREx3Nzk2SHZmZHdDTFNrZjM5QTAtd1BncVMxeXl5Z3hBS3RmLVMyVC1wc2Flcm9wUWpkZXZ3WHY4VXNzX25uX1ZUN2NFR2dZV0o3?oc=5",
+      "published": "Wed, 16 Dec 2026 18:43:48 GMT",
+      "summary": "Weather leads to hundreds of flights delayed as Christmas travel rush approaches&nbsp;&nbsp;AccuWeather",
       "source": "Google News Travel"
     }
   ]
