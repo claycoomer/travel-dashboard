@@ -1,11 +1,18 @@
 {
-  "last_updated": "2026-12-17T03:49:19.431694+00:00",
+  "last_updated": "2026-12-17T10:40:30.393989+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Vail Resorts Wants to Make It Snow and Restarts Funding for Cloud Seeding",
+      "link": "https://skift.com/2026/12/17/vail-resorts-wants-to-make-it-snow-and-restarts-funding-for-cloud-seeding/",
+      "published": "Thu, 17 Dec 2026 09:05:39 +0000",
+      "summary": "The evidence that cloud seeding produces extra snow is thin, but Vail Resorts is putting dollars behind it anyway. How much it\u2019s spending is likely small but the decision suggests weather mitigation may once again be a recurring cost for the company, even as it bases its guidance",
+      "source": "Skift"
+    },
     {
       "title": "Morocco\u2019s 2030 World Cup Hotel Push Is Skipping the Middle",
       "link": "https://skift.com/2026/12/16/moroccos-2030-world-cup-hotel-push-is-skipping-the-middle/",
@@ -56,11 +63,11 @@
       "source": "Skift"
     },
     {
-      "title": "The Gulf Needs to Rethink Its Obsession With Building",
-      "link": "https://skift.com/2026/12/16/the-gulf-needs-to-rethink-its-obsession-with-building/",
-      "published": "Wed, 16 Dec 2026 14:30:00 +0000",
-      "summary": "The Gulf needs to expand its definition of tourism development beyond physical construction to the cultural and human assets that grow more valuable over time.",
-      "source": "Skift"
+      "title": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTl9SMEhhMTFOajZ6RXc3SEVXSVB5SDdNVmI5dGZmQ0ZyN2pldTg4TU1kbF9KR1RoeGJXcExRRUdNbFN3SGVyQXY4MlFsZUNTekxOQTVVTWJKOUV4X0JkQU9lZzdVLURScERzSTRETXV5X1VETjBsam9hUFItWmk2dUFmd2F5UVExZ2ZGRFdn?oc=5",
+      "published": "Wed, 16 Dec 2026 16:03:47 GMT",
+      "summary": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026&nbsp;&nbsp;U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "source": "Google News Travel"
     },
     {
       "title": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors' - Fox News",
@@ -70,10 +77,31 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTl9SMEhhMTFOajZ6RXc3SEVXSVB5SDdNVmI5dGZmQ0ZyN2pldTg4TU1kbF9KR1RoeGJXcExRRUdNbFN3SGVyQXY4MlFsZUNTekxOQTVVTWJKOUV4X0JkQU9lZzdVLURScERzSTRETXV5X1VETjBsam9hUFItWmk2dUFmd2F5UVExZ2ZGRFdn?oc=5",
-      "published": "Wed, 16 Dec 2026 16:03:47 GMT",
-      "summary": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026&nbsp;&nbsp;U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "title": "At Least 5 Passenger Jets Declare Emergencies In Severe Turbulence Near Washington Dulles - Simple Flying",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTJJZmIybnh1UExjUTZwUTBuX2l0VktkWVR2T0FpYl9KSDlLN3VVNWgxckdvZWtCaG5ybDJueGpUM1NTWldWYkZWS1NRNDlvSUVPQTUyUnZHNEFYWHhnVFo4ZFNjbE11SmhJc0QwNFdNUUtKbkZNNm01dG0zYXVVbzhIZW01YXJOQ2J1S3dmVjQ4Y1NEOUhzNjlwOEU?oc=5",
+      "published": "Thu, 17 Dec 2026 05:13:10 GMT",
+      "summary": "At Least 5 Passenger Jets Declare Emergencies In Severe Turbulence Near Washington Dulles&nbsp;&nbsp;Simple Flying",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Why severe turbulence keeps rocking planes along the US East Coast - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3pOTTJDc0F3QzhFd0VvUVpyUlFfWFhHaVhhbzBaTDBXa3FsNWdTa3loNkFWTW5FNm1faHZrTVdDT19ManBuamEzdGtwQjhxUlJBQUdfYm1OMFlmbnEtbnRhcUdYREh5WEdjb0M0ODZZelpjYklHU3ZpbmJfWUtGdG1aYTZVb2ZDNTRJYVkzMzZyMXoyMWt1XzAwb2NMRjF1VWlnU3Q5Vng?oc=5",
+      "published": "Wed, 16 Dec 2026 21:18:00 GMT",
+      "summary": "Why severe turbulence keeps rocking planes along the US East Coast&nbsp;&nbsp;The Independent",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Over 2,301 flights delayed, 146 canceled amid widespread U.S. travel disruptions - NJ.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTHpqNWpiUlQ1WVRNV0lIQ0tsandoQ2pfWXdqUEE4Q1UyRDRjOWZkcmNlbEdfeG93TWE5SnV1a0Z2aXNZQURaRFNWc1VUVGkybjVUX3RLQTVIVVplT3hZMjZEMFFUbVBvUExYaXBXV2kzeWltamJzcFc1YXN6aHB2M0otVUtTSGJibDdxVGo5RWJPN1ppUGRMd1RYS0tHOFNvU2dnLU5OcmM0enR3NXhJYjBxRdIBxwFBVV95cUxQNHNkZHR6cGoydTNWbm96ZC1ld2d6Z2FrbXhaMzVpNm1zeWswRFl6a0FqcHQ5UzRyZlhCak5BWk9tUS1NYnV3UXZGX2FiblBaVTB0Z1p6eHdkcDB5VjZNVDhST3gwYWp4YmtuMENHbjluVUJDRnVEYlBlWWdNWjA5aGtRSldNSS1GMHVnRDVIZEtOUFR0SGJ3LUh3d1A4QlhZdmVmbVFyeU9rc1NsU1NhaV9kUE5PaC10Tm5maW5uMlpKcFRyNmln?oc=5",
+      "published": "Mon, 14 Dec 2026 15:48:00 GMT",
+      "summary": "Over 2,301 flights delayed, 146 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "U.S. issues winter travel alert for Mexico: Here\u2019s what you need to know - NJ.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXZZTFRUYld1NHUtWTNQT3k2eTdtOWljUi1Sb0NaejVqR2dTR2xtUmkybDFnTlliUjVROGdBZkhCTHpVT1BZdkdBYWNNcXZFYWh1YnB4UHVuaWN3VWgzYm9yTWJyeGt4dUxCMEM3UUE5UWViSklUVWo0cVJzanNXNURpb2tjZ2JmZHZxWDRaRTgtU2FJc3RUV0pqRHJXcEg4ZHNBaFl3U1fSAbwBQVVfeXFMTl9hT3VoQV9MQzF0RXk2MWpXU1FxT01pNmhfYVpkMDlxOC1qMWFGbDMyWXNweFVrak9tOXhITmFKRHlkQkhHdWRtbGVJbDl1cEkwRGVNMGEzN2dnTFhlS01DdXk3aWg1YXJTSWhNZlRQM0hxNnZBUkNJdUNQU19QbXpXYXlxTDhJd0ZPTkttc1ZPdlo5OGVyc1NfWThnbDJJSkFZS3MxM09LZDYxT3hoVnpkYi1lVmxmdlJGUng?oc=5",
+      "published": "Wed, 16 Dec 2026 16:10:00 GMT",
+      "summary": "U.S. issues winter travel alert for Mexico: Here\u2019s what you need to know&nbsp;&nbsp;NJ.com",
       "source": "Google News Travel"
     },
     {
@@ -88,34 +116,6 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4TEVHdTNyRTk4aGU4NzBQTHh2amtINl90ZlJVbDhSbm1NNmhQcEJkenZPVEd5amFBY01Ob21NNkw2YnRvOTY1aUtqeHlJTmh5b09xX29yV2ZmaUtzbEdiUjJrRkJhUWFfcTdCS0IzMEl5dWdHMUpTcHl3?oc=5",
       "published": "Tue, 15 Dec 2026 14:11:00 GMT",
       "summary": "Senators press airlines over complaints that passengers aren't getting refunds for canceled flights&nbsp;&nbsp;CBS News",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Weather leads to hundreds of flights delayed as Christmas travel rush approaches - AccuWeather",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWtmaVFmNzVtQnVTb0NLVENjTkpQc211WGE0Mi03RjNDeTZnWk5HclktUFhqUEJMMGg0bXBlaGlDVy1WY0FIR1c2ZTVFdVFWTl9VamEwaUZIM01GTU1wTWVYX2xJVUVkTnBXNlBGNUtMdDNUNmFVdmtPREx3Nzk2SHZmZHdDTFNrZjM5QTAtd1BncVMxeXl5Z3hBS3RmLVMyVC1wc2Flcm9wUWpkZXZ3WHY4VXNzX25uX1ZUN2NFR2dZV0o3?oc=5",
-      "published": "Wed, 16 Dec 2026 18:43:48 GMT",
-      "summary": "Weather leads to hundreds of flights delayed as Christmas travel rush approaches&nbsp;&nbsp;AccuWeatherOver 2,301 flights delayed, 146 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.comWhy severe turbulence keeps rocking planes along the US East Coast&nbsp;&nbsp;T",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "These are the worst US airports for delays and cancellations in 2026 - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJ0MU1QWHgxejV4U1ZLVFkwMGZGTlFibExYV2RWdWpKSDVfQURoczVqMTdfSTdCN0RGTFhGdTF5cjgxOHdkckxydGttQ24zM1IyWGFuSkxUQVVPQm53ci1vdnhieTFNVjFkdktxbDlhVUJPT2tBQVg4U1p6YWVPRkRmU2tRMEVnV3FpQjlrZHhDbEVhenJKNW1RT1ZaYXRwSG12VU10UHVTQ1BwWkE?oc=5",
-      "published": "Tue, 15 Dec 2026 14:24:00 GMT",
-      "summary": "These are the worst US airports for delays and cancellations in 2026&nbsp;&nbsp;USA Today",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Over 954 flights delayed, 86 canceled amid widespread U.S. travel disruptions - MLive.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORVBKa05UVUZWMDYzb0dMLUFFOXNOSEh3NWt1Ty10WHRFbEZOZHVUaXEyNTFVM01BS1JIZGNqVUVPZ0FQWnc5a1BTWFV0RV9UZ3pWQnN3X3Y5VHZGcEFVS3l6SDJtdVpMWEJNNlk2WDFkcXJyakhveHNyM2t5cjZKc2pfOW5paTEzcVJEWE5pUmZ0OTlQLS1mUm1yRjdtWG1QY2g1ZTljMHlWT0RLLWtJQ2NmT0w?oc=5",
-      "published": "Wed, 16 Dec 2026 15:27:00 GMT",
-      "summary": "Over 954 flights delayed, 86 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;MLive.com",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Flying Monday? Trump International Airport issues warning ahead of G20 Summit - WPEC",
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPUGtjR1diWWlxS2Q0aVNjSHhuV1hkdmZZejZINGZ4UlcxNHh1NktGQzdPcVkxTUxOay12dDBianBTNXpzNFlYNFVwUFZYckVFTnpnclRHZVNIR2Q1aEEtSWMtLVpqclIwVGZ3TGNrZktOZjFaZ2poVmpRWWFUNE1QQWc3UVR6RXZDcHpLeG5QTDM4RGhveWdyUHdqZ1Y0Z0ZvbnFWUlVScVE2NjdUU3F5bkhwX2ZfTkVTZlhsUEo1Ml83T0lybGVhXzJsa2pNdW9LOEliY1pHSm5jbkZXZ1lxTmd2NEJ2ZU91bWNfd3I0S0pRazRJclZNM2ZuZzZpNDRuRUpJMGk3ekpGYmozeFBTSnpzb2FBRWRaTEhlZHlOT0xUUTl3cW10ci15cVJLRXFrZnFIX1J3TUs4NXJvTzFOWWpUa0M0ck0?oc=5",
-      "published": "Mon, 14 Dec 2026 00:26:00 GMT",
-      "summary": "Flying Monday? Trump International Airport issues warning ahead of G20 Summit&nbsp;&nbsp;WPEC",
       "source": "Google News Travel"
     }
   ]
