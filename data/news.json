@@ -1,11 +1,18 @@
 {
-  "last_updated": "2026-12-17T23:14:53.555691+00:00",
+  "last_updated": "2026-12-18T03:03:27.269210+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "U.S. Overseas Arrivals Drop 7%, Widening the Gap to 100 Million Visitors",
+      "link": "https://skift.com/2026/12/17/us-overseas-arrivals-drop-7-widening-the-gap-to-100-million-visitors/",
+      "published": "Thu, 17 Dec 2026 23:36:05 +0000",
+      "summary": "After gains earlier this year, a pullback from South America is leaving the U.S. with fewer markets that can help offset the declines.",
+      "source": "Skift"
+    },
     {
       "title": "Travel\u2019s Next AI Disruption Will Start at the Front of the Plane",
       "link": "https://skift.com/2026/12/17/travels-next-ai-disruption-will-start-at-the-front-of-the-plane/",
@@ -56,17 +63,10 @@
       "source": "Skift"
     },
     {
-      "title": "Vail Resorts Wants to Make It Snow and Restarts Funding for Cloud Seeding",
-      "link": "https://skift.com/2026/12/17/vail-resorts-wants-to-make-it-snow-and-restarts-funding-for-cloud-seeding/",
-      "published": "Thu, 17 Dec 2026 09:05:39 +0000",
-      "summary": "The evidence that cloud seeding produces extra snow is thin, but Vail Resorts is putting dollars behind it anyway. How much it\u2019s spending is likely small but the decision suggests weather mitigation may once again be a recurring cost for the company, even as it bases its guidance",
-      "source": "Skift"
-    },
-    {
-      "title": "South Florida storms dump several inches of rain, flooding Fort Lauderdale and Hollywood streets - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmp2UzZ4ZzRBZHNkTFIwbHhyWjc5dzVtd1hZY0hfRmVoOTV5UTkwQjdjaHlQVkRZenNGYnBBODVUYWtpZW03NDRSNVFfYTFGM1owVkpPa25WdEhlU1FOQzJnLTQ3VTUtckNqOThfYktjSTN2aEsxejhqM0Rhejc2MXdEQnZIQS1TU3J6U2dHTm9HSzFvRjIyMkVkMA?oc=5",
-      "published": "Thu, 17 Dec 2026 21:31:17 GMT",
-      "summary": "South Florida storms dump several inches of rain, flooding Fort Lauderdale and Hollywood streets&nbsp;&nbsp;CBS News",
+      "title": "East Coast turbulence disrupted flights this week, with more rough air possible for Christmas - FOX Weather",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkVtbkRoN2hPbUE2YTd0VVNMZG8zUktHcjVLYXo3RUNpWEh1NEFJZlZQSnBjQ1EzN1lwa3JpbUROdWl1aFdIYjAxTHpZa2JNLUh2MVoxNU1uWldubVR4UVRJZFpDWHFvNTBQTVBiNlBRYjlDOURYNTFMek9XRndBMGR3WW5aTzZncXBZR18wYzBPMllQUDFKWVN1Q2NrUHpHUlHSAacBQVVfeXFMTmFtU0Nxcy1uSzBlWmJXSEdNcVcwZTBGdkJkeVZrRmw1MmcxSHNkay0xbW5NOXNCM3JjNkl5aHczYm9ld3QwRHFVVTZ5U2hhVTFPSTQ4UmNQVVQ2UmR4OTJsa1gtVDE1SHJRb3FIODF5ZFRaSWl3MUVsRGpxcU9OQUxWalJpLU9Idlh1Y3BMR29fM0ZTUHZ3aGtSdUpienRQcE13R0VRRE0?oc=5",
+      "published": "Thu, 17 Dec 2026 22:40:00 GMT",
+      "summary": "East Coast turbulence disrupted flights this week, with more rough air possible for Christmas&nbsp;&nbsp;FOX WeatherWhy severe turbulence keeps rocking planes along the US East Coast&nbsp;&nbsp;The IndependentAt Least 5 Passenger Jets Declare Emergencies In Severe Turbulence Near",
       "source": "Google News Travel"
     },
     {
@@ -77,13 +77,6 @@
       "source": "Google News Travel"
     },
     {
-      "title": "At Least 5 Passenger Jets Declare Emergencies In Severe Turbulence Near Washington Dulles - Simple Flying",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTJJZmIybnh1UExjUTZwUTBuX2l0VktkWVR2T0FpYl9KSDlLN3VVNWgxckdvZWtCaG5ybDJueGpUM1NTWldWYkZWS1NRNDlvSUVPQTUyUnZHNEFYWHhnVFo4ZFNjbE11SmhJc0QwNFdNUUtKbkZNNm01dG0zYXVVbzhIZW01YXJOQ2J1S3dmVjQ4Y1NEOUhzNjlwOEU?oc=5",
-      "published": "Thu, 17 Dec 2026 05:13:10 GMT",
-      "summary": "At Least 5 Passenger Jets Declare Emergencies In Severe Turbulence Near Washington Dulles&nbsp;&nbsp;Simple Flying",
-      "source": "Google News Travel"
-    },
-    {
       "title": "Over 1,129 flights delayed, 83 canceled amid widespread U.S. travel disruptions - NJ.com",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkxlQzJiTm1RckpPZGUwWnA5REhQcjllcVl1WnltVjBTSFcwVERLSXVOanlDQWFOd19tSllpSURfX25rQl9tUFd2ZndobF9seHQ1a2gtZDdlLXlrZVE0ZWVDZ3BYR3I5RnI5NGh5S3IzRS1hMzROcEpaWGZ1Um1ObWFUSHUyV2JWcTk1QmFCLU1GRnYtWURMSkNOaWZweFRMN0hadHM3VElqVzlWbkxvMmh30gHGAUFVX3lxTE1GbUZKa09tZEtRQWtWMk1MbEZwZmZueVMtbnAzSjdPX01IRk1jRDVIOFZ1bHpNb1NrVE83N2g1SXBMTW50ZWtQN2ctMlJQQks3TzFXS0JaejdPeF9zek1QbldjM1Q4SE1pbkU3WE5kLWdqRm9FaF9GX0hwQ3dBSHV5Y3RreHNyYnQ5VkpSMW9RenRjb1FvSno4UVllNGVQTElBbTJKRG55aWI0TTliTGFVZ1JrcXNGUzdOZDFpTlZGOURidVp5dw?oc=5",
       "published": "Thu, 17 Dec 2026 14:54:00 GMT",
@@ -91,17 +84,17 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Why severe turbulence keeps rocking planes along the US East Coast - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3pOTTJDc0F3QzhFd0VvUVpyUlFfWFhHaVhhbzBaTDBXa3FsNWdTa3loNkFWTW5FNm1faHZrTVdDT19ManBuamEzdGtwQjhxUlJBQUdfYm1OMFlmbnEtbnRhcUdYREh5WEdjb0M0ODZZelpjYklHU3ZpbmJfWUtGdG1aYTZVb2ZDNTRJYVkzMzZyMXoyMWt1XzAwb2NMRjF1VWlnU3Q5Vng?oc=5",
-      "published": "Wed, 16 Dec 2026 21:18:00 GMT",
-      "summary": "Why severe turbulence keeps rocking planes along the US East Coast&nbsp;&nbsp;The Independent",
-      "source": "Google News Travel"
-    },
-    {
       "title": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors' - Fox News",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVWxTZTVZREsyYkJBQnROeWJodTE5VlNhcmVHX1ZkTlhrTkw3cGhJejg0N1JXeUNKZ2I2THFNV2RXWHRxa01xUkctTnYtcllGQ3Vic0xJYXNyb2VJbkFBSW9tZEhTNXVFWlhqeWUwX3JlVVM4cnhRNE5GaXhGdmpvbk5aTEVoMk82RXZnamdmWTJEc1oxWjRoZkdOc3IyREVPUG13WG1rbW1DNFVqZmfSAbMBQVVfeXFMTVk2dlpZaGtxd3BGdmY0SGxzbVMwSngtcGpqRU05NktDc1E3QnlWVVpRaFZGb1lwZnZpbUFrQ05QUlc2ellrLWNwLTJpeURTYjRmTGw0LUsyMk1jZk5TU0pJcVRFYWRyeWNnd19pcU9PcEZ1ODlSWkxad25UT2c2QTY0LWphTmdPR3NFOFVjRGVJQnFIZG9vRWJJeGFYV1JTM3NualpobGFPN0tzYzJXWXVYbWM?oc=5",
       "published": "Wed, 16 Dec 2026 21:52:42 GMT",
       "summary": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors'&nbsp;&nbsp;Fox News",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Senators press airlines over complaints that passengers aren't getting refunds for canceled flights - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4TEVHdTNyRTk4aGU4NzBQTHh2amtINl90ZlJVbDhSbm1NNmhQcEJkenZPVEd5amFBY01Ob21NNkw2YnRvOTY1aUtqeHlJTmh5b09xX29yV2ZmaUtzbEdiUjJrRkJhUWFfcTdCS0IzMEl5dWdHMUpTcHl3?oc=5",
+      "published": "Tue, 15 Dec 2026 14:11:00 GMT",
+      "summary": "Senators press airlines over complaints that passengers aren't getting refunds for canceled flights&nbsp;&nbsp;CBS News",
       "source": "Google News Travel"
     },
     {
@@ -114,8 +107,15 @@
     {
       "title": "Severe weather, flooding trigger ground stops at Miami and Fort Lauderdale airports - WPEC",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMGZvV1FTRng0ZTJBd1c3RFFRYWdTdTBwa0lYUjZkUTlKWU1EQkZlMkpGOFBqWXk0bnJJQ2FTV2dFMm13SjdpUjE4RTRPMDZXUEFRUkl3cE1QbzNIV3lFdlNXTElVZEdKN0VybmtPeDVMOEpRSXM5T0F5YmY2d2J0dlpzTGFaVElZbVNaTHVfb3JKZHpHYVpIaFAyQi1TcEhwcWRRM2lPVW9NMGk4OWJrVDA2UExzWWxWS1AwdFRRM3lvSVA4TkllYm42cVJCdFRlMFlEMjRrU1ZCLVZBVTc0ZmxfN2IzbGtIcUdxTkRDU1M4cWtETkptdzd1YlFiMkRZ?oc=5",
-      "published": "Thu, 17 Dec 2026 22:18:45 GMT",
+      "published": "Thu, 17 Dec 2026 22:19:34 GMT",
       "summary": "Severe weather, flooding trigger ground stops at Miami and Fort Lauderdale airports&nbsp;&nbsp;WPEC",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Severe turbulence struck multiple planes near Dulles Airport Tuesday. What caused it? - Capital Weather",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWlGamgtcWp4TVJMWjY2c0dNd1Z3ck5ROHBhWE1TVm5ISDRpWGt3NzhhNmxEd1FUQmNMNGNNY2NTTGVTQnNJQ1NDV0tVSVNOSk5sY3p4Nl9zRGFBYlB0TE1iUTc1cHdjUXRvV2hueTNuUW9sRDdJLUNpUzdGQ2tIaGJQUUVSQWtibnFsTzlSaEt0QlJacHVoQUlUd1RLdTZ0V2pKaExOVHBEUi1WQzRRLTVUTkRLUQ?oc=5",
+      "published": "Thu, 17 Dec 2026 09:34:04 GMT",
+      "summary": "Severe turbulence struck multiple planes near Dulles Airport Tuesday. What caused it?&nbsp;&nbsp;Capital Weather",
       "source": "Google News Travel"
     }
   ]
