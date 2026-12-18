@@ -1,11 +1,32 @@
 {
-  "last_updated": "2026-12-18T10:10:37.600419+00:00",
+  "last_updated": "2026-12-18T17:02:40.261701+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Beyond the Last Click: Rethinking Travel Marketing ROI With Incrementality",
+      "link": "https://skift.com/2026/12/18/travel-marketing-measurement-incrementality/",
+      "published": "Fri, 18 Dec 2026 14:00:00 +0000",
+      "summary": "The marketing channels that get credit for travel bookings aren\u2019t necessarily the ones that drive them. Understanding which investments generate additional bookings can help travel brands determine where their next marketing dollar will create the most value.",
+      "source": "Skift"
+    },
+    {
+      "title": "No World Cup, No Taylor Swift: What a Thin 2027 Mega-Events Lineup Means for U.S. Tourism",
+      "link": "https://skift.com/2026/12/18/megaevents-calendar-2027-us-inbound-tourism/",
+      "published": "Fri, 18 Dec 2026 13:00:00 +0000",
+      "summary": "With no World Cup, no solar eclipse, and no Eras Tour, the United States\u2019 mega-events lineup is looking light in 2027. But when it comes to attracting overseas travelers, forecasters say an events calendar matters less than policy.",
+      "source": "Skift"
+    },
+    {
+      "title": "Rwanda\u2019s Next Tourism Test: Turning a Gorilla Trek Into a Weeklong Stay",
+      "link": "https://skift.com/2026/12/18/rwandas-next-tourism-test-turning-a-gorilla-trek-into-a-weeklong-stay/",
+      "published": "Fri, 18 Dec 2026 12:30:00 +0000",
+      "summary": "Gorilla trekking remains Rwanda\u2019s great draw. A more interesting Kigali, major infrastructure bets, and restored landscapes are giving travelers reasons to build a fuller trip around it. The real test is making those extra nights work for conservation and communities, too.",
+      "source": "Skift"
+    },
     {
       "title": "U.S. Overseas Arrivals Drop 7%, Widening the Gap to 100 Million Visitors",
       "link": "https://skift.com/2026/12/17/us-overseas-arrivals-drop-7-widening-the-gap-to-100-million-visitors/",
@@ -42,31 +63,10 @@
       "source": "Skift"
     },
     {
-      "title": "Airlines and Airports Warn Europe\u2019s Border Delays Are Far From Over",
-      "link": "https://skift.com/2026/12/17/airlines-and-airports-warn-europes-border-delays-are-far-from-over/",
-      "published": "Thu, 17 Dec 2026 13:00:10 +0000",
-      "summary": "Passport control is now at risk of becoming a constraint on airline growth. That\u2019s quite an achievement for a system supposedly designed to make travel more efficient.",
-      "source": "Skift"
-    },
-    {
-      "title": "Brand USA Gets First New Board Members Since 2025 Firings",
-      "link": "https://skift.com/2026/12/17/brand-usa-announce-new-board-members/",
-      "published": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "summary": "Brand USA is restocking its board right as it makes its case for reauthorization to Congress.",
-      "source": "Skift"
-    },
-    {
-      "title": "Dallas Built the Last Era of Travel Tech. Can It Build the Next?",
-      "link": "https://skift.com/2026/12/17/dallas-built-the-last-era-of-travel-tech-can-it-build-the-next/",
-      "published": "Thu, 17 Dec 2026 12:30:00 +0000",
-      "summary": "The biggest contribution Dallas&apos;s travel giants could make to the next generation of startups is becoming their first customers.",
-      "source": "Skift"
-    },
-    {
-      "title": "East Coast turbulence disrupted flights this week, with more rough air possible for Christmas - FOX Weather",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkVtbkRoN2hPbUE2YTd0VVNMZG8zUktHcjVLYXo3RUNpWEh1NEFJZlZQSnBjQ1EzN1lwa3JpbUROdWl1aFdIYjAxTHpZa2JNLUh2MVoxNU1uWldubVR4UVRJZFpDWHFvNTBQTVBiNlBRYjlDOURYNTFMek9XRndBMGR3WW5aTzZncXBZR18wYzBPMllQUDFKWVN1Q2NrUHpHUlHSAacBQVVfeXFMTmFtU0Nxcy1uSzBlWmJXSEdNcVcwZTBGdkJkeVZrRmw1MmcxSHNkay0xbW5NOXNCM3JjNkl5aHczYm9ld3QwRHFVVTZ5U2hhVTFPSTQ4UmNQVVQ2UmR4OTJsa1gtVDE1SHJRb3FIODF5ZFRaSWl3MUVsRGpxcU9OQUxWalJpLU9Idlh1Y3BMR29fM0ZTUHZ3aGtSdUpienRQcE13R0VRRE0?oc=5",
-      "published": "Thu, 17 Dec 2026 22:40:00 GMT",
-      "summary": "East Coast turbulence disrupted flights this week, with more rough air possible for Christmas&nbsp;&nbsp;FOX Weather",
+      "title": "Flight delayed or canceled? These U.S. airports ranked worst this year. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYUpoTDQxUjVWbXNvdmI5ZHpXZEtLNG5HTndyaGNQVWdmeUVxZDR0ZUZXODNyVXhrcXdrYUdZMlU2TU9WcmQ3X2FDTVlnTGV2d1NsTVMtc3pzeHZaSWJ6OVRvRzR6V1BicjNKYjRBenhOUmoxSVZ3YXFQVmxzdlVLOUQxS3lvTjFZRVVORFJSc01IbklCMXRPQjVHVm54MjZvS0U5MFp5WjFlTXFPWVRydTZEbXA0U3JiYzIyNnJ1eG16dUFRMXZMdHZvdE9aQWpvNDVGQ2YyY3d3N1pHSDZB?oc=5",
+      "published": "Fri, 18 Dec 2026 15:12:06 GMT",
+      "summary": "Flight delayed or canceled? These U.S. airports ranked worst this year.&nbsp;&nbsp;Yahoo Finance",
       "source": "Google News Travel"
     },
     {
@@ -77,10 +77,31 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTl9SMEhhMTFOajZ6RXc3SEVXSVB5SDdNVmI5dGZmQ0ZyN2pldTg4TU1kbF9KR1RoeGJXcExRRUdNbFN3SGVyQXY4MlFsZUNTekxOQTVVTWJKOUV4X0JkQU9lZzdVLURScERzSTRETXV5X1VETjBsam9hUFItWmk2dUFmd2F5UVExZ2ZGRFdn?oc=5",
-      "published": "Wed, 16 Dec 2026 16:03:47 GMT",
-      "summary": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026&nbsp;&nbsp;U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "title": "East Coast turbulence disrupted flights this week, with more rough air possible for Christmas - FOX Weather",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkVtbkRoN2hPbUE2YTd0VVNMZG8zUktHcjVLYXo3RUNpWEh1NEFJZlZQSnBjQ1EzN1lwa3JpbUROdWl1aFdIYjAxTHpZa2JNLUh2MVoxNU1uWldubVR4UVRJZFpDWHFvNTBQTVBiNlBRYjlDOURYNTFMek9XRndBMGR3WW5aTzZncXBZR18wYzBPMllQUDFKWVN1Q2NrUHpHUlHSAacBQVVfeXFMTmFtU0Nxcy1uSzBlWmJXSEdNcVcwZTBGdkJkeVZrRmw1MmcxSHNkay0xbW5NOXNCM3JjNkl5aHczYm9ld3QwRHFVVTZ5U2hhVTFPSTQ4UmNQVVQ2UmR4OTJsa1gtVDE1SHJRb3FIODF5ZFRaSWl3MUVsRGpxcU9OQUxWalJpLU9Idlh1Y3BMR29fM0ZTUHZ3aGtSdUpienRQcE13R0VRRE0?oc=5",
+      "published": "Thu, 17 Dec 2026 22:40:00 GMT",
+      "summary": "East Coast turbulence disrupted flights this week, with more rough air possible for Christmas&nbsp;&nbsp;FOX Weather",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "FAA remains low on meteorologists as holiday travel begins, watchdog report shows - kare11.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaElOa2REYXZIeGF1bzA1QjhMNlNPM3NReWxKMmNtNDRoMWlLcEM4YXdCTjRDVnpnS0RhWHE1RC1KbDJfbjk3anFheXc3U0JLYVlKQlNMSFN2R0FSXzRXTzlXMExJWmdtVWhvcUZ1c0ViejZNVVF4NmJNX0FrLVJRWmJFaXROdGZ4NWtGY2VGYnBmTnowZ09IUmVDTWNEZ0hmVHR5azdfU3BSTy1HczBNYThsUHY5cnFhR0dCQ1hkeTdqMGg2Tnk5VHdOU1o0QQ?oc=5",
+      "published": "Fri, 18 Dec 2026 16:00:10 GMT",
+      "summary": "FAA remains low on meteorologists as holiday travel begins, watchdog report shows&nbsp;&nbsp;kare11.com",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Dangerous storms snarl holiday travel rush - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wSTlJakVfeXYwQ3UwaUhZLTZzWTZ5TW5aUklISjdpendOU2RFTi10SGQ3T2RxWS04bEpEVWdjZ3BqSWQzengwRm83N3hfbmhqVmo2UmdVcVN0QUFmR3FoY1E5czkyQk9JblVjNVRGNzlrTGVvSUlYOUVXUDJSQQ?oc=5",
+      "published": "Fri, 18 Dec 2026 12:03:00 GMT",
+      "summary": "Dangerous storms snarl holiday travel rush&nbsp;&nbsp;CBS News",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Flying for the holidays? Monitor delays and cancellations here - WMTW",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81OXZ4c1ozRk5zZ1NQclU1TEtobFNoZmZyWHJwdmo3WW1VSERfalYtVGl2SWx5V1NkaC1qWWJ4SnhXWklocGUxUzdvNnRTRGE1Rmc4ci0yNmxaVExiMmxmbTE3U2VzNndSV3gtTGxoQVJUT2lRcWFuS0tNeEE?oc=5",
+      "published": "Fri, 18 Dec 2026 11:00:00 GMT",
+      "summary": "Flying for the holidays? Monitor delays and cancellations here&nbsp;&nbsp;WMTW",
       "source": "Google News Travel"
     },
     {
@@ -91,31 +112,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors' - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVWxTZTVZREsyYkJBQnROeWJodTE5VlNhcmVHX1ZkTlhrTkw3cGhJejg0N1JXeUNKZ2I2THFNV2RXWHRxa01xUkctTnYtcllGQ3Vic0xJYXNyb2VJbkFBSW9tZEhTNXVFWlhqeWUwX3JlVVM4cnhRNE5GaXhGdmpvbk5aTEVoMk82RXZnamdmWTJEc1oxWjRoZkdOc3IyREVPUG13WG1rbW1DNFVqZmfSAbMBQVVfeXFMTVk2dlpZaGtxd3BGdmY0SGxzbVMwSngtcGpqRU05NktDc1E3QnlWVVpRaFZGb1lwZnZpbUFrQ05QUlc2ellrLWNwLTJpeURTYjRmTGw0LUsyMk1jZk5TU0pJcVRFYWRyeWNnd19pcU9PcEZ1ODlSWkxad25UT2c2QTY0LWphTmdPR3NFOFVjRGVJQnFIZG9vRWJJeGFYV1JTM3NualpobGFPN0tzYzJXWXVYbWM?oc=5",
-      "published": "Wed, 16 Dec 2026 21:52:42 GMT",
-      "summary": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors'&nbsp;&nbsp;Fox News",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Weather leads to hundreds of flights delayed as Christmas travel rush approaches - AccuWeather",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWtmaVFmNzVtQnVTb0NLVENjTkpQc211WGE0Mi03RjNDeTZnWk5HclktUFhqUEJMMGg0bXBlaGlDVy1WY0FIR1c2ZTVFdVFWTl9VamEwaUZIM01GTU1wTWVYX2xJVUVkTnBXNlBGNUtMdDNUNmFVdmtPREx3Nzk2SHZmZHdDTFNrZjM5QTAtd1BncVMxeXl5Z3hBS3RmLVMyVC1wc2Flcm9wUWpkZXZ3WHY4VXNzX25uX1ZUN2NFR2dZV0o3?oc=5",
-      "published": "Wed, 16 Dec 2026 18:43:48 GMT",
-      "summary": "Weather leads to hundreds of flights delayed as Christmas travel rush approaches&nbsp;&nbsp;AccuWeather",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Why severe turbulence keeps rocking planes along the US East Coast - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3pOTTJDc0F3QzhFd0VvUVpyUlFfWFhHaVhhbzBaTDBXa3FsNWdTa3loNkFWTW5FNm1faHZrTVdDT19ManBuamEzdGtwQjhxUlJBQUdfYm1OMFlmbnEtbnRhcUdYREh5WEdjb0M0ODZZelpjYklHU3ZpbmJfWUtGdG1aYTZVb2ZDNTRJYVkzMzZyMXoyMWt1XzAwb2NMRjF1VWlnU3Q5Vng?oc=5",
-      "published": "Wed, 16 Dec 2026 21:18:00 GMT",
-      "summary": "Why severe turbulence keeps rocking planes along the US East Coast&nbsp;&nbsp;The Independent",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "FAA flight safety concerns emerge ahead of holiday travel rush - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkFlTnpLUzN5WW1BNmVLNnFDZTZtdVFlNUtFTlk1UllXMnJtZDh0X1lhNUxtcTJUQ0ZPdVQ2YzFlVnJUNTJVbjcwZk1rcEhjWTA1Q19UN0paQ21NYkRDRzR0QndpNjJqa2RJdXpnSXhsZFpvb2JkdGUwVVVENm8yUGFlV05qS3NucjYxYkxhR3c?oc=5",
-      "published": "Fri, 18 Dec 2026 04:46:00 GMT",
-      "summary": "FAA flight safety concerns emerge ahead of holiday travel rush&nbsp;&nbsp;Yahoo",
+      "title": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTl9SMEhhMTFOajZ6RXc3SEVXSVB5SDdNVmI5dGZmQ0ZyN2pldTg4TU1kbF9KR1RoeGJXcExRRUdNbFN3SGVyQXY4MlFsZUNTekxOQTVVTWJKOUV4X0JkQU9lZzdVLURScERzSTRETXV5X1VETjBsam9hUFItWmk2dUFmd2F5UVExZ2ZGRFdn?oc=5",
+      "published": "Wed, 16 Dec 2026 16:03:47 GMT",
+      "summary": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 16, 2026&nbsp;&nbsp;U.S. Embassy & Consulates in Saudi Arabia (.gov)",
       "source": "Google News Travel"
     }
   ]
