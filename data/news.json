@@ -1,11 +1,39 @@
 {
-  "last_updated": "2026-12-21T11:19:41.037617+00:00",
+  "last_updated": "2026-12-21T20:32:17.197501+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Airbnb Is Looking to Strike Deals With Ticket Marketplaces",
+      "link": "https://skift.com/2026/12/21/airbnb-is-looking-to-strike-deals-with-ticket-marketplaces/",
+      "published": "Mon, 21 Dec 2026 17:47:19 +0000",
+      "summary": "Airbnb wants to get to travelers before they start looking for somewhere to stay. Ticketing could give it a considerable head start.",
+      "source": "Skift"
+    },
+    {
+      "title": "The End of Snow",
+      "link": "https://skift.com/2026/12/21/the-end-of-snow/",
+      "published": "Mon, 21 Dec 2026 15:34:36 +0000",
+      "summary": "Travel businesses that depend on snow face a less predictable winter as climate change makes it harder to count on, and the main fix, snowmaking, is costly and carries climate costs of its own.",
+      "source": "Skift"
+    },
+    {
+      "title": "Riyadh Air Retains Its 2030 Goal With 15 Destinations and a Damaged Hub",
+      "link": "https://skift.com/2026/12/21/riyadh-air-retains-its-2030-goal-with-15-destinations-and-a-damaged-hub/",
+      "published": "Mon, 21 Dec 2026 12:41:58 +0000",
+      "summary": "Riyadh Air needs more planes and a working hub to grow from 15 destinations to 100 by 2030. State backing can&apos;t speed up aircraft deliveries or bring foreign airlines back to Riyadh, so the target now looks more like an ambition than a plan.",
+      "source": "Skift"
+    },
+    {
+      "title": "Inside Jet2 and the New Economics of Package Holidays",
+      "link": "https://skift.com/2026/12/21/inside-jet2-and-the-new-economics-of-package-holidays/",
+      "published": "Mon, 21 Dec 2026 12:30:00 +0000",
+      "summary": "The next battle in package holidays is over which parts of the trip are worth controlling: flights, hotels, distribution or the customer relationship.",
+      "source": "Skift"
+    },
     {
       "title": "Vendor Data Breaches Are Piling Up Across Travel",
       "link": "https://skift.com/2026/12/21/vendor-data-breaches-are-piling-up-across-travel/",
@@ -35,45 +63,31 @@
       "source": "Skift"
     },
     {
-      "title": "No World Cup, No Taylor Swift: What a Thin 2027 Mega-Events Lineup Means for U.S. Tourism",
-      "link": "https://skift.com/2026/12/18/megaevents-calendar-2027-us-inbound-tourism/",
-      "published": "Fri, 18 Dec 2026 13:00:00 +0000",
-      "summary": "With no World Cup, no solar eclipse, and no Eras Tour, the United States\u2019 mega-events lineup is looking light in 2027. But when it comes to attracting overseas travelers, forecasters say an events calendar matters less than policy.",
-      "source": "Skift"
-    },
-    {
-      "title": "Rwanda\u2019s Next Tourism Test: Turning a Gorilla Trek Into a Weeklong Stay",
-      "link": "https://skift.com/2026/12/18/rwandas-next-tourism-test-turning-a-gorilla-trek-into-a-weeklong-stay/",
-      "published": "Fri, 18 Dec 2026 12:30:00 +0000",
-      "summary": "Gorilla trekking remains Rwanda\u2019s great draw. A more interesting Kigali, major infrastructure bets, and restored landscapes are giving travelers reasons to build a fuller trip around it. The real test is making those extra nights work for conservation and communities, too.",
-      "source": "Skift"
-    },
-    {
-      "title": "U.S. Overseas Arrivals Drop 7%, Widening the Gap to 100 Million Visitors",
-      "link": "https://skift.com/2026/12/17/us-overseas-arrivals-drop-7-widening-the-gap-to-100-million-visitors/",
-      "published": "Thu, 17 Dec 2026 23:36:05 +0000",
-      "summary": "After gains earlier this year, a pullback from South America is leaving the U.S. with fewer markets that can help offset the declines.",
-      "source": "Skift"
-    },
-    {
-      "title": "Travel\u2019s Next AI Disruption Will Start at the Front of the Plane",
-      "link": "https://skift.com/2026/12/17/travels-next-ai-disruption-will-start-at-the-front-of-the-plane/",
-      "published": "Thu, 17 Dec 2026 20:14:12 +0000",
-      "summary": "The last wave of tech disruption reached budget travelers first. This time, AI agents will begin with high earners.",
-      "source": "Skift"
-    },
-    {
-      "title": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes - CNN",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5",
-      "published": "Sun, 20 Dec 2026 18:01:00 GMT",
-      "summary": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes&nbsp;&nbsp;CNN",
+      "title": "Will winter storms affect holiday travel? Cancellations low out of Sacramento, Bay Area - Sacramento Bee",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RbEtYQklJYTMwTmFnZWVleWVuM19sOUVTUEVqX0RLdXVQRllIdjk4dnloUHBqU2x2Mm1JaVlQcWdza3FMeUZUS0RfeXpLV2Fvb2E1YTRjeUFJcFc3Z0xYXzVQS0NYRExpZDdqN19ZRkV6WXV3a1gyMnlB0gF6QVVfeXFMTTRZMk1qalhvUmZCS3lCdDJ3US1Fdzh2WnhCc01fTGZQbU0zN3pXTzIzUXhvNXNHVVZ5bUFEMXRIQnJSbHVUSk5CWjJsamJtVzBkUHpZeGtCVG1vUlZqZW5Md1ljcG81Y0xVVTE0cmVDQnFhUWFIeXJLc0E?oc=5",
+      "published": "Mon, 21 Dec 2026 19:43:17 GMT",
+      "summary": "Will winter storms affect holiday travel? Cancellations low out of Sacramento, Bay Area&nbsp;&nbsp;Sacramento Bee",
       "source": "Google News Travel"
     },
     {
-      "title": "US braces for storm that could bring Christmas travel disruption - BBC",
+      "title": "Sprawling storm systems across the U.S. could disrupt millions of Christmas holiday travel plans. See the forecast for where you are headed. https://nytimes.visitlink.me/IXrq2A - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVkpfSndXQmlSZ2VsQ3l1WGQ5c0djbjhKT2x3MGZUR0V3UXJ2RHNEdjJmZnJUV0Q2b09VQS1mOWhQR05Kdm5zU2twMy0waFBUNTFVTnJPVDM2WjlmOWJfZTE3MGhMN2dzLUhicW00eUtLa3VKdzg4bVR5aG1mcmp0XzVmMVJHc0dZN2tmWDcxaXhTbU1PQnllcGMweUxRVE45T2FpSnFLS25aSG9uOFFhN2dJTjFOeWo2YVhmWDRxNV9icTVJSzY0SUt0cHZyc0hCM2JGQQ?oc=5",
+      "published": "Mon, 21 Dec 2026 19:55:03 GMT",
+      "summary": "Sprawling storm systems across the U.S. could disrupt millions of Christmas holiday travel plans. See the forecast for where you are headed. https://nytimes.visitlink.me/IXrq2A&nbsp;&nbsp;Facebook",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel - BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
-      "published": "Mon, 21 Dec 2026 02:09:25 GMT",
-      "summary": "US braces for storm that could bring Christmas travel disruption&nbsp;&nbsp;BBCChristmas Week Storm: Worst Days and Places to Fly or Drive&nbsp;&nbsp;NewsweekHuge storm threatening Christmas travel on US East Coast: What to know&nbsp;&nbsp;Al Jazeera",
+      "published": "Mon, 21 Dec 2026 16:45:04 GMT",
+      "summary": "Thousands without power in northwest US as winter storm threatens Christmas travel&nbsp;&nbsp;BBCCross-country storm threatens holiday travel ahead of Christmas. Maps show latest forecast.&nbsp;&nbsp;CBS NewsChristmas Week Storm: Worst Days and Places to Fly or Drive&nbsp;&nbsp;N",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0o0dDhTV1NyVGdQYnoybmtPckoxNWxocGN2UTUtNG4xZ1Z0R21weDZVYjdMVlFFR0tPb2RiRjNRanRIMTlnZnBvYXNXU3ByYncyVzJ5bmFfejU1aDd1ZXNWbHVwZGRQcVJSS2ZsRnVxdWppN0FlMDRsSWN4ZEZOU0gxNkpxTXZ5MGwtMVhPMkJVMTVRZ0xZeEV0S3VBZ0ZIempJQ1gwS0xHVHJoLWtIdkpwNU5tYndS?oc=5",
+      "published": "Mon, 21 Dec 2026 18:42:27 GMT",
+      "summary": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day&nbsp;&nbsp;Yahoo",
       "source": "Google News Travel"
     },
     {
@@ -84,38 +98,24 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0o0dDhTV1NyVGdQYnoybmtPckoxNWxocGN2UTUtNG4xZ1Z0R21weDZVYjdMVlFFR0tPb2RiRjNRanRIMTlnZnBvYXNXU3ByYncyVzJ5bmFfejU1aDd1ZXNWbHVwZGRQcVJSS2ZsRnVxdWppN0FlMDRsSWN4ZEZOU0gxNkpxTXZ5MGwtMVhPMkJVMTVRZ0xZeEV0S3VBZ0ZIempJQ1gwS0xHVHJoLWtIdkpwNU5tYndS?oc=5",
-      "published": "Sun, 20 Dec 2026 17:34:30 GMT",
-      "summary": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day&nbsp;&nbsp;Yahoo",
+      "title": "Snow strands passengers at Seattle\u2019s airport as Christmas week storm begins cross-country trek - CNN",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5",
+      "published": "Sun, 20 Dec 2026 18:01:00 GMT",
+      "summary": "Snow strands passengers at Seattle\u2019s airport as Christmas week storm begins cross-country trek&nbsp;&nbsp;CNN",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Storm in Seattle Leaves Travelers Stranded and 300,000 Without Power - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOW5JY3lpRnZEZEVDTHhHT0hTMHNZUVVDZFJGOW5LeWZ5UDZ4TjVJZ1MxU2pfaGlLblBYR3ZjYS15VWpsb2NOcDVMcG5wbi1NbzU1M3NTOVRyRG81UkZSYlNNallMZmpwSHpYV0JXUXFvSGdqaUJfY3FZSHdhcVZXalFXendKbGhWai03a2tpTHZMXy1sVnFJ?oc=5",
+      "published": "Mon, 21 Dec 2026 19:12:30 GMT",
+      "summary": "Storm in Seattle Leaves Travelers Stranded and 300,000 Without Power&nbsp;&nbsp;The New York Times",
       "source": "Google News Travel"
     },
     {
       "title": "FAA issues ground stop for arrivals at Sea-Tac Airport for snow and ice - KIRO 7 News Seattle",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZVQzVlFaQkFlSEFQV2J2YVJPMF84UWdOeDlCdUh1eERrOHljaDd6dktzTjBzRWZIZnFZdng0R2wyRkdGTmNHZUR4bGd0VWR3UVlvM0YweUI2SFRFbndTclgyYTNzSXNZVDFlOEdnTzhVdl9NeTdwWDhITkdVYWJnd0xGODRvV3hXZUVyV3l0MThWODVKTm1hbE5xdXI0ZXFheWk5UDZhNHR5Z2M3Z0tPbkRR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZVQzVlFaQkFlSEFQV2J2YVJPMF84UWdOeDlCdUh1eERrOHljaDd6dktzTjBzRWZIZnFZdng0R2wyRkdGTmNHZUR4bGd0VWR3UVlvM0YweUI2SFRFbndTclgyYTNzSXNZVDFlOEdnTzhVdl9NeTdwWDhITkdVYWJnd0xGODRvV3hXZUVyV3l0MThWODVKTm1hbE5xdXI0ZXFheWk5UDZhNHR5Z2M3Z0tPbkRR0gHGAUFVX3lxTFBLZjkxLTBvai1vdi1tY0NEOTJKYjlDTEplNm1rdTUzSm9LVldfWk90S2pNQWZLenpJUGgzZFJSNVViMTJKS2RKdTBleTVCUWc3VGxDYkpCcHJsQ3RsRmFwRThZWHVubnpmUzRvOXM1SGFRVkNDZGJqN2dJdmFLT200bl83R1ZmTnlKRVJQX25vTjRvNTZUVV9MVE5UUnllc05ZRy1YbXd4TFlCT3lrZ3E2aERUbjVpN1pZNEJ3djY0VmJMeGM1dw?oc=5",
       "published": "Mon, 21 Dec 2026 00:02:00 GMT",
       "summary": "FAA issues ground stop for arrivals at Sea-Tac Airport for snow and ice&nbsp;&nbsp;KIRO 7 News Seattle",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S. - PBS",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5mUEVjWHRwNUtoNFhvb3lSY3AxUFNYQ3FRTDRBNm4wdzg4QmRCcXU3V3ltdHJNanU5b0lyckMyUlYzX3VtYnMxeHBQRllhRmJoTFRwMHZRRmpjSDc1bEFyMXR2WmJZVWFPNFhwVi1oN1kxNGJHbUs2LVFnMk43WmxtR2pSNlktcmg5U1Y2YW5VMTY2SzNkRXFGUUViV281SHZaSmg3ekhkbFRlelVjNFdJUGUyTlFnYTBfOA?oc=5",
-      "published": "Sat, 19 Dec 2026 19:06:56 GMT",
-      "summary": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.&nbsp;&nbsp;PBS",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Trump\u2019s Transportation Secretary Sean P. Duffy Highlights Busiest Holiday Air Travel Season in 20 Years - Federal Aviation Administration (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQREk5eFRXdE5DSGFGUXpGSDBNUEQzeXN4V25jZS1PNUFjbHdhLTRvRlZfLXhxQ2NXUVlfWVVEelRxZ3lmS3Vvb0ZJYzVHc1NIODgtUEF5NTZub2xpV3ZCdzRxREJzb19Sai1iZ0czMWhoZjNKOVJBSXQ0bFkwVEY0bE1lRm9EeXhLMUFFM1E0SUNoZWpieXZlU1NTMW1KakYwcVJ5REZlR29ETllQUmtub1BHaVRSLXhYN2c?oc=5",
-      "published": "Fri, 18 Dec 2026 20:07:31 GMT",
-      "summary": "Trump\u2019s Transportation Secretary Sean P. Duffy Highlights Busiest Holiday Air Travel Season in 20 Years&nbsp;&nbsp;Federal Aviation Administration (.gov)",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Hundreds stranded on Sea-Tac tarmac as snowstorm catches WA off guard - The Seattle Times",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDFpVGNna192d2U3WUZCU1BaT1BGdVNlWU5ld2RWY0ZrWTh5SGtFd3RlX3ZPWEN3Wk5rYS1ndXN4RUFQa0FibnhvcEZ5aEhvQ3o1SEN3S1hjTi1xT0lrcS1Xd1N3bFRYY0x1bEJ2ckFOTm1zMXBIRWctTlFiVFhLV1RkWTdqYnA2N0FEdEdiRGNaZVZCdHNfdlJxU1luLTVqSUtFXzBnd2MyYnRFZ25FSE9ZUHY1Y1dmb0V1Ug?oc=5",
-      "published": "Mon, 21 Dec 2026 05:02:29 GMT",
-      "summary": "Hundreds stranded on Sea-Tac tarmac as snowstorm catches WA off guard&nbsp;&nbsp;The Seattle Times",
       "source": "Google News Travel"
     }
   ]
