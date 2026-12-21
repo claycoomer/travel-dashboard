@@ -1,11 +1,18 @@
 {
-  "last_updated": "2026-12-21T02:59:25.531315+00:00",
+  "last_updated": "2026-12-21T11:19:41.037617+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Vendor Data Breaches Are Piling Up Across Travel",
+      "link": "https://skift.com/2026/12/21/vendor-data-breaches-are-piling-up-across-travel/",
+      "published": "Mon, 21 Dec 2026 11:00:00 +0000",
+      "summary": "Travel data is becoming a prized commodity for hackers, as scammers, bots, and black hats make a meal out of stolen IDs and booking info. Meanwhile, AI is setting up an all-you-can-eat buffet.",
+      "source": "Skift"
+    },
     {
       "title": "Carnival\u2019s 2027 Capex Target Jumps 60%, With Most Going Beyond New Ships",
       "link": "https://skift.com/2026/12/18/carnivals-capex-target-goes-beyond-new-ships/",
@@ -56,31 +63,45 @@
       "source": "Skift"
     },
     {
-      "title": "Black Tomato\u2019s $40 Million Bet on Staying Independent",
-      "link": "https://skift.com/2026/12/17/black-tomatos-40-million-bet-on-staying-independent/",
-      "published": "Thu, 17 Dec 2026 15:19:37 +0000",
-      "summary": "For specialist tour operators, the economics of ownership are inseparable from the people and expertise that make the business valuable.",
-      "source": "Skift"
-    },
-    {
-      "title": "WA weather: Snow smacks Seattle; hundreds of Sea-Tac flights canceled - The Seattle Times",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTTJUaDRaNHZNLUVXazZTMnRtVWREbVNJTHJweXRDS1p6RmxsbjJGMi1oMGxEV3RPS3pSYkRCa0lMczRBb2V5ajZDM3FaNmhKTU40LUVlRHNNOE13M2lfcXdLclBScUFDeC03QzFtUWNQWFIzTThpdWx3WkZueFlrMGFMMHFnM2EtYzJTdEZEaXZFWkZNdGFqZjhDZw?oc=5",
-      "published": "Mon, 21 Dec 2026 01:24:14 GMT",
-      "summary": "WA weather: Snow smacks Seattle; hundreds of Sea-Tac flights canceled&nbsp;&nbsp;The Seattle Times",
+      "title": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes - CNN",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5",
+      "published": "Sun, 20 Dec 2026 18:01:00 GMT",
+      "summary": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes&nbsp;&nbsp;CNN",
       "source": "Google News Travel"
     },
     {
-      "title": "Huge storm threatening Christmas travel on US East Coast: What to know - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdNbVRZTm9hSllsYW5uYUg2TXN6Q1pFZU4zM3pUZURpLXJMVTBOVHJrMGd4dFNUTnZJWHZhZi1yMDl3UTJ6bmVqTkU5XzdRT1UtR1FYVm5VVGdIQjJoUDdYN29RbnZRbmhFdGRvU1RwM0VPVDBWSlZYMXdROU9zaDRFazIycFB6SUE3ZkhfRjZ5dVY0OFdHOFhIa0RXN09ObWFKWTlJaUhiWm_SAbABQVVfeXFMTk5xVjZnNGtQOUMwT1ZoUFREeHROc3E4QzNTajJUOXRseFJzYjVKSzBkSldCdlFOZDhjZXB1dlVtMmNGMWpfMVpOZ1ZIVkdFUzduTU02TDJJTTZvWlFITVc3N2V3RzEyT3ZEZjN5NTV6UVBkQ2lEam52TlpKYUJxVGY3QjlCdmNMcFFqU1JsOW84R1h5TGhTT2Q0NXlDU1dyelBUeDVhU0RkLTVDUzEtbm0?oc=5",
-      "published": "Sun, 20 Dec 2026 12:14:12 GMT",
-      "summary": "Huge storm threatening Christmas travel on US East Coast: What to know&nbsp;&nbsp;Al JazeeraChristmas Week Storm: Worst Days and Places to Fly or Drive&nbsp;&nbsp;NewsweekSweeping storms in eastern U.S. threaten holiday travel plans this week&nbsp;&nbsp;LiveNOW from FOX",
+      "title": "US braces for storm that could bring Christmas travel disruption - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+      "published": "Mon, 21 Dec 2026 02:09:25 GMT",
+      "summary": "US braces for storm that could bring Christmas travel disruption&nbsp;&nbsp;BBCChristmas Week Storm: Worst Days and Places to Fly or Drive&nbsp;&nbsp;NewsweekHuge storm threatening Christmas travel on US East Coast: What to know&nbsp;&nbsp;Al Jazeera",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Cross-country storm expected to affect holiday travel for millions this week - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWU12MWZTZFduN2NCcnRDSlhLUno5VzBCZmtsWEVvYklVRDJ3VlFBQnBaeVlKTTVNTnVXaHU4YThHSHRJU09HTUpuSkM1Z2tNSjg3b2ExT01Ca2pTQUR0MndFYTBkTHNqYnhZSkUxSGo1c01QdkFNTmpoRTlEcFA0XzNNbm5pdnVXbngzT3kzVzBieWlRbFpHZm1wd0NIU0N4dWlz0gGoAUFVX3lxTE4xaWdBSERFcTFaQWktSXhVbjQwQ0habXJCbHNiY01XRHJSMVVyU1J5QjZHcnl1b0NXdlpzaGU3UGN4OTFDc29rSzJMbHpWU01HMHlLYjA2ODRaWlllQ1V2NXNGZUZjYjZzZXZFMkFHR3pIVFR1WG5QZEozdzU2OUFTekRucHpodXZVTGtQZDdMdWJKQ0dfU3MwT29zQm1xNUFWYS1CS2x4eQ?oc=5",
+      "published": "Mon, 21 Dec 2026 08:36:47 GMT",
+      "summary": "Cross-country storm expected to affect holiday travel for millions this week&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0o0dDhTV1NyVGdQYnoybmtPckoxNWxocGN2UTUtNG4xZ1Z0R21weDZVYjdMVlFFR0tPb2RiRjNRanRIMTlnZnBvYXNXU3ByYncyVzJ5bmFfejU1aDd1ZXNWbHVwZGRQcVJSS2ZsRnVxdWppN0FlMDRsSWN4ZEZOU0gxNkpxTXZ5MGwtMVhPMkJVMTVRZ0xZeEV0S3VBZ0ZIempJQ1gwS0xHVHJoLWtIdkpwNU5tYndS?oc=5",
+      "published": "Sun, 20 Dec 2026 17:34:30 GMT",
+      "summary": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day&nbsp;&nbsp;Yahoo",
       "source": "Google News Travel"
     },
     {
       "title": "FAA issues ground stop for arrivals at Sea-Tac Airport for snow and ice - KIRO 7 News Seattle",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZVQzVlFaQkFlSEFQV2J2YVJPMF84UWdOeDlCdUh1eERrOHljaDd6dktzTjBzRWZIZnFZdng0R2wyRkdGTmNHZUR4bGd0VWR3UVlvM0YweUI2SFRFbndTclgyYTNzSXNZVDFlOEdnTzhVdl9NeTdwWDhITkdVYWJnd0xGODRvV3hXZUVyV3l0MThWODVKTm1hbE5xdXI0ZXFheWk5UDZhNHR5Z2M3Z0tPbkRR0gHGAUFVX3lxTFBLZjkxLTBvai1vdi1tY0NEOTJKYjlDTEplNm1rdTUzSm9LVldfWk90S2pNQWZLenpJUGgzZFJSNVViMTJKS2RKdTBleTVCUWc3VGxDYkpCcHJsQ3RsRmFwRThZWHVubnpmUzRvOXM1SGFRVkNDZGJqN2dJdmFLT200bl83R1ZmTnlKRVJQX25vTjRvNTZUVV9MVE5UUnllc05ZRy1YbXd4TFlCT3lrZ3E2aERUbjVpN1pZNEJ3djY0VmJMeGM1dw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZVQzVlFaQkFlSEFQV2J2YVJPMF84UWdOeDlCdUh1eERrOHljaDd6dktzTjBzRWZIZnFZdng0R2wyRkdGTmNHZUR4bGd0VWR3UVlvM0YweUI2SFRFbndTclgyYTNzSXNZVDFlOEdnTzhVdl9NeTdwWDhITkdVYWJnd0xGODRvV3hXZUVyV3l0MThWODVKTm1hbE5xdXI0ZXFheWk5UDZhNHR5Z2M3Z0tPbkRR?oc=5",
       "published": "Mon, 21 Dec 2026 00:02:00 GMT",
       "summary": "FAA issues ground stop for arrivals at Sea-Tac Airport for snow and ice&nbsp;&nbsp;KIRO 7 News Seattle",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S. - PBS",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5mUEVjWHRwNUtoNFhvb3lSY3AxUFNYQ3FRTDRBNm4wdzg4QmRCcXU3V3ltdHJNanU5b0lyckMyUlYzX3VtYnMxeHBQRllhRmJoTFRwMHZRRmpjSDc1bEFyMXR2WmJZVWFPNFhwVi1oN1kxNGJHbUs2LVFnMk43WmxtR2pSNlktcmg5U1Y2YW5VMTY2SzNkRXFGUUViV281SHZaSmg3ekhkbFRlelVjNFdJUGUyTlFnYTBfOA?oc=5",
+      "published": "Sat, 19 Dec 2026 19:06:56 GMT",
+      "summary": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.&nbsp;&nbsp;PBS",
       "source": "Google News Travel"
     },
     {
@@ -91,31 +112,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Flight delayed or canceled? These U.S. airports ranked worst this year. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYUpoTDQxUjVWbXNvdmI5ZHpXZEtLNG5HTndyaGNQVWdmeUVxZDR0ZUZXODNyVXhrcXdrYUdZMlU2TU9WcmQ3X2FDTVlnTGV2d1NsTVMtc3pzeHZaSWJ6OVRvRzR6V1BicjNKYjRBenhOUmoxSVZ3YXFQVmxzdlVLOUQxS3lvTjFZRVVORFJSc01IbklCMXRPQjVHVm54MjZvS0U5MFp5WjFlTXFPWVRydTZEbXA0U3JiYzIyNnJ1eG16dUFRMXZMdHZvdE9aQWpvNDVGQ2YyY3d3N1pHSDZB?oc=5",
-      "published": "Fri, 18 Dec 2026 15:12:06 GMT",
-      "summary": "Flight delayed or canceled? These U.S. airports ranked worst this year.&nbsp;&nbsp;Yahoo Finance",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Over 1,386 flights delayed, 96 canceled amid widespread U.S. travel disruptions - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZsRVVYM0dTMUZINUtISVJwS0dCSExCLURkZllDT3JFbmxBU0tUb3ZxM2JuSG1MQXp4Wm1FNnN5RGtEMDh4blZOVzJpcUVsRVUyYktlVHVxZHBkLXpJbG5MakJVQTNpVlRheW1iX0p3YjdzYktmS2pZMzBsZEhyTGtjOWRrZmJxOGFCVDItaTdWS2pIUkJPZ1pvMnJ2T3ZnS2JDQnVUNXJRQWwyeGw1Q0pR0gHGAUFVX3lxTE53UlBGaTNJb25Bdk56cko1QVRUejRQMlB2QW14RHVWWDJNMzNmalB6MldCRkxYWXBYMXZVd0tNQmpLZVNTY1NSRzQwa2VJNjBjaEJqUUpYWGdKZlRsRXdJNjQzWmxQTFFaS1ktMUJmQllZOWFtTWlkTlZjbmRfb2R6UEM4bkU1YWhZVVlMdHR0dWUxZGlBN0V1S05oeUhFQ2p2LWhCRlBCbDZRT1JrZ2tJY2J2bG9LTk9nMjdUVXZwS3FXLWlSZw?oc=5",
-      "published": "Fri, 18 Dec 2026 15:17:00 GMT",
-      "summary": "Over 1,386 flights delayed, 96 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Flying for the holidays? Monitor delays and cancellations here - KCCI",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00cUVqSmRPXzFTTU9ucGkyeW1vVTB6OXVsVkpGQVF1b2ltX1ZERC1fZ1pIelRwN0MyZ2wzbU5oalktQVhLTk5lb2hXZHNpaUdieExKQ0tfWEY5UHBsbF8xZ1RQN25SMzRTcGhtRXlkaVFpdmtBMGN0dlRkMFU?oc=5",
-      "published": "Fri, 18 Dec 2026 11:00:00 GMT",
-      "summary": "Flying for the holidays? Monitor delays and cancellations here&nbsp;&nbsp;KCCI",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Airports bracing for busiest travel season in 20 years - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV3I3MzFCYXFUb2d5NEFCRGc5ZjF5X2h3VnluWmxvXzFrOHRYV0M2Tnl2Mlc2cXlEZC1aVl8yYU1mclYtWHhVTWEtT2VZdzdPZmJBczdLMzItMkNxMlI5RXV2bzFIeW5xYlBwX3FJMUloYktCeWNTOF94cjFhSko2WjBVSjh0Q1dwY2VlNDk3aVZNNEk3V3c?oc=5",
-      "published": "Mon, 21 Dec 2026 00:10:00 GMT",
-      "summary": "Airports bracing for busiest travel season in 20 years&nbsp;&nbsp;CBS News",
+      "title": "Hundreds stranded on Sea-Tac tarmac as snowstorm catches WA off guard - The Seattle Times",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDFpVGNna192d2U3WUZCU1BaT1BGdVNlWU5ld2RWY0ZrWTh5SGtFd3RlX3ZPWEN3Wk5rYS1ndXN4RUFQa0FibnhvcEZ5aEhvQ3o1SEN3S1hjTi1xT0lrcS1Xd1N3bFRYY0x1bEJ2ckFOTm1zMXBIRWctTlFiVFhLV1RkWTdqYnA2N0FEdEdiRGNaZVZCdHNfdlJxU1luLTVqSUtFXzBnd2MyYnRFZ25FSE9ZUHY1Y1dmb0V1Ug?oc=5",
+      "published": "Mon, 21 Dec 2026 05:02:29 GMT",
+      "summary": "Hundreds stranded on Sea-Tac tarmac as snowstorm catches WA off guard&nbsp;&nbsp;The Seattle Times",
       "source": "Google News Travel"
     }
   ]
