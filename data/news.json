@@ -1,11 +1,25 @@
 {
-  "last_updated": "2026-12-22T04:45:08.854333+00:00",
+  "last_updated": "2026-12-22T15:23:28.227239+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Slower Hotel Supply Can\u2019t Fix the UAE\u2019s Demand Problem",
+      "link": "https://skift.com/2026/12/22/slower-hotel-supply-cant-fix-the-uaes-demand-problem/",
+      "published": "Tue, 22 Dec 2026 13:29:25 +0000",
+      "summary": "A thin year for openings has spared UAE hotels some new competition, but it can&apos;t bring back the airlines and long-haul visitors they lost. Dubai still has about 28,000 rooms in its pipeline, and if they open before demand returns, the pressure on rates will get worse.",
+      "source": "Skift"
+    },
+    {
+      "title": "Gulf Airlines Are Chasing Africa\u2019s Outbound Travelers",
+      "link": "https://skift.com/2026/12/22/gulf-airlines-are-chasing-africas-outbound-travelers/",
+      "published": "Tue, 22 Dec 2026 13:22:56 +0000",
+      "summary": "Gulf carriers have built networks around travelers from five of Africa&apos;s biggest markets, who now spend about $19 billion a year abroad. Hotel developers and most airlines haven&apos;t followed: only one of 168 brands signed in Africa is economy, and fewer than one in five i",
+      "source": "Skift"
+    },
     {
       "title": "Airbnb Is Looking to Strike Deals With Ticket Marketplaces",
       "link": "https://skift.com/2026/12/21/airbnb-is-looking-to-strike-deals-with-ticket-marketplaces/",
@@ -49,73 +63,59 @@
       "source": "Skift"
     },
     {
-      "title": "Beyond the Last Click: Rethinking Travel Marketing ROI With Incrementality",
-      "link": "https://skift.com/2026/12/18/travel-marketing-measurement-incrementality/",
-      "published": "Fri, 18 Dec 2026 14:00:00 +0000",
-      "summary": "The marketing channels that get credit for travel bookings aren\u2019t necessarily the ones that drive them. Understanding which investments generate additional bookings can help travel brands determine where their next marketing dollar will create the most value.",
-      "source": "Skift"
-    },
-    {
-      "title": "The 2027 Travel Megatrends: AI, Affordability and What\u2019s Next",
-      "link": "https://skift.com/2026/12/18/the-2027-travel-megatrends-ai-affordability-and-whats-next/",
-      "published": "Fri, 18 Dec 2026 13:15:00 +0000",
-      "summary": "Sarah Kopit is joined by Skift Managing Editor Lex Harris to break down the travel trends shaping 2027, from AI and the growing importance of trust to rising travel costs, creator-led content, and the changing economics of airlines and hotels.",
-      "source": "Skift"
-    },
-    {
-      "title": "Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOW5JY3lpRnZEZEVDTHhHT0hTMHNZUVVDZFJGOW5LeWZ5UDZ4TjVJZ1MxU2pfaGlLblBYR3ZjYS15VWpsb2NOcDVMcG5wbi1NbzU1M3NTOVRyRG81UkZSYlNNallMZmpwSHpYV0JXUXFvSGdqaUJfY3FZSHdhcVZXalFXendKbGhWai03a2tpTHZMXy1sVnFJ?oc=5",
-      "published": "Mon, 21 Dec 2026 21:14:39 GMT",
-      "summary": "Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power&nbsp;&nbsp;The New York Times",
+      "title": "Strong winter storm threatens Christmas travel for millions - CNN",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVDNURWdDWmJaaThuWlotZ3E3ZjBXMUdXeFFUOFU1X3lyZGpZZ1VlNWFqYWxaSHFFRUJxVWZJZ0J6ZkRZVXBTRUQ1eWFNYWZ4N2t1NUh6aE5VYjd3cWYxMktTWVkzUHkwNWRnRjlZZVdxUnFuXzdleGJXMC1UNUJmUmxEdmhGTHFvbFE?oc=5",
+      "published": "Tue, 22 Dec 2026 14:16:00 GMT",
+      "summary": "Strong winter storm threatens Christmas travel for millions&nbsp;&nbsp;CNN",
       "source": "Google News Travel"
     },
     {
-      "title": "Cross-country storm threatens holiday travel ahead of Christmas. Maps show latest forecast. - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bUZieVhwRVJwRmJseGRHLTFDSXlvNW5pVnRoS3RaUndEUFdWcjR0ZEIwRVZSUWp6Rmh6Qjdib3RraFRHNWx1TXpxT3p1NHlucE8yVTJYOWxMLUhtbXo0RHkxNEp5WE5YNUJ4RmozLWNJdUZjSkdTSmxybw?oc=5",
-      "published": "Tue, 22 Dec 2026 03:06:50 GMT",
-      "summary": "Cross-country storm threatens holiday travel ahead of Christmas. Maps show latest forecast.&nbsp;&nbsp;CBS NewsChristmas Week Storm: Worst Days and Places to Fly or Drive&nbsp;&nbsp;NewsweekHuge storm threatening Christmas travel on US East Coast: What to know&nbsp;&nbsp;Al Jazee",
+      "title": "Thousands of flight delays, cancellations expected as Christmas storm hits eastern US hubs - AccuWeather",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNkVBUHlyS0dmcXF5YUxGMXlYdDN2dGNGN2VmVEg5dGg1aXVFVW41djV5MjByY3EweVhDYWRRQWtBcjFzXzYwUVd4VE93VHZBUjVqNWZSNDliU19BazdBb1JHNVNfbTgxS0VBWmNybldaQ0s0VkdfLUV6OHVmLWFaa05CU2tYd0ZMQTNiZm9ucWt6dk5OWUljd2VRYnFmVmh4YVIxQi12UkNrTEFjQ1h1MlZSbEpTblRSczZGSnJFaFhQcnpoc2Y0Ty1yR0hyWmhZ?oc=5",
+      "published": "Tue, 22 Dec 2026 11:49:47 GMT",
+      "summary": "Thousands of flight delays, cancellations expected as Christmas storm hits eastern US hubs&nbsp;&nbsp;AccuWeather",
       "source": "Google News Travel"
     },
     {
-      "title": "Western WA digs out of snowstorm as flight cancellations, power outages persist - The Seattle Times",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnVmVmZmQVdjNHpUSnAxTXhoX2k2ZURQRmRyMmpEaXFwNE1KTThrYWtoaUdCLU9uOWxxT3I0TXhNM1BjMW43OGllUlNIeG9TZmRMeFFhU2JRc0Vfd3RGZUJKcHJnVW9Jd3dOVkZ1b21qV0hORkNuelZJSkQ5bWJMWVpzM29FQjIwajZLR09KSTE1Xzd5bzlpelc3V2M4U0VpWkppLQ?oc=5",
-      "published": "Mon, 21 Dec 2026 14:01:56 GMT",
-      "summary": "Western WA digs out of snowstorm as flight cancellations, power outages persist&nbsp;&nbsp;The Seattle Times",
+      "title": "Christmas Week Storm: Worst Days and Places to Fly or Drive - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON0pRdllmSW5NOV9oeVZybVYzV0QwNnRxdlZHUkhFd1FObmxHMWtCNERzM3FwQ0w0ZURhNkNmSHZjdFZraTVXYW04R2NzNWw3b0dka0Fjb0tFRk93TmhBaWlnWlFKZnJNdzlzU3UwcGNJWVdVYWwwaW9GeVNMVEZ5UkgyUVJjOERLNklGVTlzYU5DY3B2MVVB?oc=5",
+      "published": "Sun, 20 Dec 2026 23:05:00 GMT",
+      "summary": "Christmas Week Storm: Worst Days and Places to Fly or Drive&nbsp;&nbsp;Newsweek",
       "source": "Google News Travel"
     },
     {
-      "title": "Cross-country storm expected to affect holiday travel for millions this week - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWU12MWZTZFduN2NCcnRDSlhLUno5VzBCZmtsWEVvYklVRDJ3VlFBQnBaeVlKTTVNTnVXaHU4YThHSHRJU09HTUpuSkM1Z2tNSjg3b2ExT01Ca2pTQUR0MndFYTBkTHNqYnhZSkUxSGo1c01QdkFNTmpoRTlEcFA0XzNNbm5pdnVXbngzT3kzVzBieWlRbFpHZm1wd0NIU0N4dWlz0gGoAUFVX3lxTE4xaWdBSERFcTFaQWktSXhVbjQwQ0habXJCbHNiY01XRHJSMVVyU1J5QjZHcnl1b0NXdlpzaGU3UGN4OTFDc29rSzJMbHpWU01HMHlLYjA2ODRaWlllQ1V2NXNGZUZjYjZzZXZFMkFHR3pIVFR1WG5QZEozdzU2OUFTekRucHpodXZVTGtQZDdMdWJKQ0dfU3MwT29zQm1xNUFWYS1CS2x4eQ?oc=5",
-      "published": "Mon, 21 Dec 2026 08:36:47 GMT",
-      "summary": "Cross-country storm expected to affect holiday travel for millions this week&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
+      "title": "Huge storm threatening Christmas travel on US East Coast: What to know - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdNbVRZTm9hSllsYW5uYUg2TXN6Q1pFZU4zM3pUZURpLXJMVTBOVHJrMGd4dFNUTnZJWHZhZi1yMDl3UTJ6bmVqTkU5XzdRT1UtR1FYVm5VVGdIQjJoUDdYN29RbnZRbmhFdGRvU1RwM0VPVDBWSlZYMXdROU9zaDRFazIycFB6SUE3ZkhfRjZ5dVY0OFdHOFhIa0RXN09ObWFKWTlJaUhiWm_SAbABQVVfeXFMTk5xVjZnNGtQOUMwT1ZoUFREeHROc3E4QzNTajJUOXRseFJzYjVKSzBkSldCdlFOZDhjZXB1dlVtMmNGMWpfMVpOZ1ZIVkdFUzduTU02TDJJTTZvWlFITVc3N2V3RzEyT3ZEZjN5NTV6UVBkQ2lEam52TlpKYUJxVGY3QjlCdmNMcFFqU1JsOW84R1h5TGhTT2Q0NXlDU1dyelBUeDVhU0RkLTVDUzEtbm0?oc=5",
+      "published": "Sun, 20 Dec 2026 12:14:12 GMT",
+      "summary": "Huge storm threatening Christmas travel on US East Coast: What to know&nbsp;&nbsp;Al Jazeera",
       "source": "Google News Travel"
     },
     {
-      "title": "Five things to know about the powerful Christmas week storm - FOX Weather",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYm9BX1lIZDJLTE0xZHpla3pWVndhdGVubG9GbHpZc2c0bllXdlBMTl9fUFhscGJZYTlQMUVYc1FYRkhNS0RvRFU5Q3cxaElaaDZBT3o2QVpWeFU2M2xhSlhIazVNVzJwOElHeURsbDJaRXhKeEdnX0xta3RNVXRzZzBvYUNPLTZKcnlJ0gGQAUFVX3lxTE1jZUpkZlU4dk41NVpmbE1RblhoYzdOTlJZSWEzbFVHVmNGakxUNmxrNmFCcjdHeWJMVTY4Y2NmOHJ3cG5XdENTVDQ2LUxETldlZlVBblBka0NVRHhWVERBeEgtampzNFBHd2NKcmVYb3c2aEszVWEzc1ZEbjZYTnlwQ2FDOGd3Si1idkM0NlpnTQ?oc=5",
-      "published": "Mon, 21 Dec 2026 21:13:00 GMT",
-      "summary": "Five things to know about the powerful Christmas week storm&nbsp;&nbsp;FOX Weather",
+      "title": "Severe Storms Cause Major Delays at Airports Ahead of Christmas - TODAY.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd1VjQTEwbkpLZ0MtdGNlLTdHSmR1OTFibnNQSEhDVUJzTUJHVU1PUTBVQU5aMDdBWC12d1hWTzluMXB0MC1wTFV4S2ZDQUZ1NjFKbGVKLVlLaWY2bGxiX1hqLTdfUnBlTzNCN1g4MjhGZXNtTU4tRlBwOUxaam9Db25ObmpNdDh1MXhJTk9mQnNmQ1Y2U215b204RXdWMEVXLWF0WmZuMA?oc=5",
+      "published": "Mon, 21 Dec 2026 12:19:01 GMT",
+      "summary": "Severe Storms Cause Major Delays at Airports Ahead of Christmas&nbsp;&nbsp;TODAY.com",
       "source": "Google News Travel"
     },
     {
-      "title": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0o0dDhTV1NyVGdQYnoybmtPckoxNWxocGN2UTUtNG4xZ1Z0R21weDZVYjdMVlFFR0tPb2RiRjNRanRIMTlnZnBvYXNXU3ByYncyVzJ5bmFfejU1aDd1ZXNWbHVwZGRQcVJSS2ZsRnVxdWppN0FlMDRsSWN4ZEZOU0gxNkpxTXZ5MGwtMVhPMkJVMTVRZ0xZeEV0S3VBZ0ZIempJQ1gwS0xHVHJoLWtIdkpwNU5tYndS?oc=5",
-      "published": "Mon, 21 Dec 2026 18:42:27 GMT",
-      "summary": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day&nbsp;&nbsp;Yahoo",
+      "title": "Travel troubles as holiday storm wreaks havoc - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZkZwSUxibFRtd2xlcmVWR3ozTWJSWjktY0ItZGhUZ1VmbHEybThVSjJjbDdzbm9RQnFqREY4SVZ2VkhSOTdZVk9UUmJGMjFpcUlaSXJjajRiU1Z1SXI3cVBFckdadnk5RW9nSTVpUEw2aUNHYlJCakpwWEZZNnhoOVdQMmNZbTJxM082QVBB?oc=5",
+      "published": "Tue, 22 Dec 2026 07:26:00 GMT",
+      "summary": "Travel troubles as holiday storm wreaks havoc&nbsp;&nbsp;Yahoo",
       "source": "Google News Travel"
     },
     {
-      "title": "Snow strands passengers at Seattle\u2019s airport as Christmas week storm begins cross-country trek - CNN",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5",
-      "published": "Sun, 20 Dec 2026 18:01:00 GMT",
-      "summary": "Snow strands passengers at Seattle\u2019s airport as Christmas week storm begins cross-country trek&nbsp;&nbsp;CNN",
+      "title": "Holiday storms could trigger cascading flight delays nationwide, expert warns - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DNXp3cTR4c0xUTUFqR3hZOGM5bW5SdDc0S19sSmdwTUtIc1ZLczdYUk1hd0M1Qk1aUllWUzFGRVIzbWstaXg4MkhucjY0VFgwVTV0YVB3?oc=5",
+      "published": "Mon, 21 Dec 2026 16:44:53 GMT",
+      "summary": "Holiday storms could trigger cascading flight delays nationwide, expert warns&nbsp;&nbsp;Fox News",
       "source": "Google News Travel"
     },
     {
-      "title": "Passengers stuck on SEA tarmac for up to 9 hours amid snowstorm, ground stop - KIRO 7 News Seattle",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1dqemZ0dkdlOGQzRndrN2FKYzZZWHpvSldULXJTXzZqQlIwS281V2taZFdnMllRSzNXOW9laUZRcXltTFJTUE16WlRaVWk1QXFidnZucWI1aldrVnNCTl9UdXkzYlJmQVpGemZTazNIc0l2alhrdHd4ZkVEeEZOS2d1cUI0YVViU19HT1pkaERHX0NETVZqUUNKT2pDRzRCSzNpSXBCNWJWWGZ1YVFhVi1VMVRkcEVjZU9LUUdIVkdzOUxnZ05LWU1pYXJGSWfSAeMBQVVfeXFMTWd4c04zVXRpTHQ5UVFVNnBZSHRBZlV3eVh6bHNCaFZJYU1qci1TQjVkM1d2cDB4b3pqRXdXenFKeHl6bXFFOVNtSWN4LWxUYzZ3eDhqTXhMTmNmcFhKb3I4bUt5eEpXeUg2cDVCMDlQODQzQS0tZ2lLamdSQm9zRVo0TDZzM0ZRY29JVWRueEU4a0phbWVmOTRPLU14bTR0Z2RaS2Ztc3A0dmQ3elJSVTM4NzhTTFoxQUpyelFuUDQzYWllSTdyOWIyVEZFQlQxX3lTZTllT2RaSEJmd2VaRm9pZlE?oc=5",
-      "published": "Mon, 21 Dec 2026 16:50:15 GMT",
-      "summary": "Passengers stuck on SEA tarmac for up to 9 hours amid snowstorm, ground stop&nbsp;&nbsp;KIRO 7 News Seattle",
+      "title": "Winter storms could impact holiday air travel: What you need to know - WHIO TV",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVUllbVlSX00td1Q0SlFyRnhzb2h1cGI0QWhNVW9odWUwN0ZoTGJOMEZIbDF2SUpPbFNFeVN2Y2hKRFpmTWM2QmdmNGZ1MzE2dGdsRzhaeUNPbWF0aWNkcVVRbFNNTWtqbm9zVHJxWm5rYmdCdGRRbkR5bzBWeVJ3MWdJemgzbVEyaHZHT0U2UldRaThPMlJEakpITzhiMFF4WVlyaDVtNTdMT0xpTGQxNldBeTE1UVh0cTZKT09FbDlIUU54eEHSAdoBQVVfeXFMTXZETmZaa3FKbUt6TzRFci1TemxxVFlLcWFBVU9KVjNYc3lZM0U2V0hCSHFhUTlKMjJVQWFVYloxcklydU9SNVZXRDJRMV8wbkUyUHdOZHNFSDBXcmNrMGN5a3kySTMyNVIzaFY1YlJNRWpjZDI5QWdjdXdkRE9zeGlOTjRpR19ad0ZtMzQtczdRZ3hPM3RxUURkcGVKSERzQXdHMWl5Sm1uWkJpeFlNU01zdGJhUy0ybExZYXF6dkRwSTdWSldwNThhbUtuajlWLUV1UkI3eFRuY1E?oc=5",
+      "published": "Tue, 22 Dec 2026 13:36:48 GMT",
+      "summary": "Winter storms could impact holiday air travel: What you need to know&nbsp;&nbsp;WHIO TV",
       "source": "Google News Travel"
     }
   ]
