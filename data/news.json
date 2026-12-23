@@ -1,11 +1,53 @@
 {
-  "last_updated": "2026-12-23T11:03:55.039233+00:00",
+  "last_updated": "2026-12-23T18:22:14.440809+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Travel, 2027 and Beyond",
+      "link": "https://skift.com/2026/12/23/travel-2027-and-beyond/",
+      "published": "Wed, 23 Dec 2026 16:53:44 +0000",
+      "summary": "For decades, the travel industry mistook the political momentum behind globalization for its own influence. We are now discovering the difference.",
+      "source": "Skift"
+    },
+    {
+      "title": "Marriott Funds Korean Partner to Run Series Hotels on Its Own Tech",
+      "link": "https://skift.com/2026/12/23/marriott-funds-korean-partner-to-run-series-hotels-on-its-own-tech/",
+      "published": "Wed, 23 Dec 2026 16:29:01 +0000",
+      "summary": "Marriott&apos;s stakes in Concept in India and The Hyoosik in South Korea point to another way to add hotels in bulk: back the local operator instead of paying key money hotel by hotel. In Korea, the money is going into the partner&apos;s own technology. Whether that pays off dep",
+      "source": "Skift"
+    },
+    {
+      "title": "Skift Megatrends L.A. 2027: The Premiere Lands at LAX",
+      "link": "https://skift.com/2026/12/23/announcing-skift-megatrends-la-2027/",
+      "published": "Wed, 23 Dec 2026 16:02:34 +0000",
+      "summary": "Skift Megatrends comes to Los Angeles on January 14. At LAX, Skift\u2019s research team and the executives behind the trends will put the 2027 report to the test in front of travel leaders.",
+      "source": "Skift"
+    },
+    {
+      "title": "Berkshire\u2019s Delta Stake Shows Airlines Have Changed Since Buffett Called the Stocks a \u2018Death Trap\u2019",
+      "link": "https://skift.com/2026/12/23/berkshires-delta-stake-shows-airlines-have-changed-since-buffett-called-the-stocks-a-death-trap/",
+      "published": "Wed, 23 Dec 2026 15:23:35 +0000",
+      "summary": "Warren Buffett once held up airlines as the worst kind of business. Berkshire&apos;s return under Greg Abel is a bet on what Delta has become: a premium and loyalty company that also flies planes.",
+      "source": "Skift"
+    },
+    {
+      "title": "Lindblad Keeps Expanding Ahead of $3.2 Billion Sale, Adding Two New Ships",
+      "link": "https://skift.com/2026/12/23/lindblad-expanding-new-ships-before-advance-deal-closes/",
+      "published": "Wed, 23 Dec 2026 15:12:24 +0000",
+      "summary": "New charter agreements let Lindblad add more than 25% to its expedition cruise capacity without buying ships, but commit the company to payments that will run well beyond the anticipated spring 2027 close of Advance&apos;s takeover.",
+      "source": "Skift"
+    },
+    {
+      "title": "IHG Buys Plum Guide to Take Its Loyalty Program Into Luxury Vacation Rentals",
+      "link": "https://skift.com/2026/12/23/ihg-buys-plum-guide-to-take-its-loyalty-program-into-luxury-vacation-rentals/",
+      "published": "Wed, 23 Dec 2026 14:32:28 +0000",
+      "summary": "Plum Guide built a collection of 35,000 luxury homes and $82 million in losses. IHG can offer it a huge audience at little marketing cost. What it hasn\u2019t said is how much it will spend on points to get them booking.",
+      "source": "Skift"
+    },
     {
       "title": "The Trouble With Room Nights as a Measure of OTA Momentum",
       "link": "https://skift.com/2026/12/22/the-trouble-with-room-nights-as-a-measure-of-ota-momentum/",
@@ -21,59 +63,38 @@
       "source": "Skift"
     },
     {
-      "title": "Private Equity\u2019s Latest Cruise Deal Shows Investors Want the Demand Without the Ships",
-      "link": "https://skift.com/2026/12/22/private-equity-investment-cruise-planners/",
-      "published": "Tue, 22 Dec 2026 17:33:23 +0000",
-      "summary": "Private equity has found a way into the latest cruise boom: investing in the middlemen who book more than 60% of cruisers.",
-      "source": "Skift"
-    },
-    {
-      "title": "Slower Hotel Supply Can\u2019t Fix the UAE\u2019s Demand Problem",
-      "link": "https://skift.com/2026/12/22/slower-hotel-supply-cant-fix-the-uaes-demand-problem/",
-      "published": "Tue, 22 Dec 2026 13:29:25 +0000",
-      "summary": "A thin year for openings has spared UAE hotels some new competition, but it can&apos;t bring back the airlines and long-haul visitors they lost. Dubai still has about 28,000 rooms in its pipeline, and if they open before demand returns, the pressure on rates will get worse.",
-      "source": "Skift"
-    },
-    {
-      "title": "Gulf Airlines Are Chasing Africa\u2019s Outbound Travelers",
-      "link": "https://skift.com/2026/12/22/gulf-airlines-are-chasing-africas-outbound-travelers/",
-      "published": "Tue, 22 Dec 2026 13:22:56 +0000",
-      "summary": "Gulf carriers have built networks around travelers from five of Africa&apos;s biggest markets, who now spend about $19 billion a year abroad. Hotel developers and most airlines haven&apos;t followed: only one of 168 brands signed in Africa is economy, and fewer than one in five i",
-      "source": "Skift"
-    },
-    {
-      "title": "Airbnb Is Looking to Strike Deals With Ticket Marketplaces",
-      "link": "https://skift.com/2026/12/21/airbnb-is-looking-to-strike-deals-with-ticket-marketplaces/",
-      "published": "Mon, 21 Dec 2026 17:47:19 +0000",
-      "summary": "Airbnb wants to get to travelers before they start looking for somewhere to stay. Ticketing could give it a considerable head start.",
-      "source": "Skift"
-    },
-    {
-      "title": "The End of Snow",
-      "link": "https://skift.com/2026/12/21/the-end-of-snow/",
-      "published": "Mon, 21 Dec 2026 15:34:36 +0000",
-      "summary": "Travel businesses that depend on snow face a less predictable winter as climate change makes it harder to count on, and the main fix, snowmaking, is costly and carries climate costs of its own.",
-      "source": "Skift"
-    },
-    {
-      "title": "Riyadh Air Retains Its 2030 Goal With 15 Destinations and a Damaged Hub",
-      "link": "https://skift.com/2026/12/21/riyadh-air-retains-its-2030-goal-with-15-destinations-and-a-damaged-hub/",
-      "published": "Mon, 21 Dec 2026 12:41:58 +0000",
-      "summary": "Riyadh Air needs more planes and a working hub to grow from 15 destinations to 100 by 2030. State backing can&apos;t speed up aircraft deliveries or bring foreign airlines back to Riyadh, so the target now looks more like an ambition than a plan.",
-      "source": "Skift"
-    },
-    {
-      "title": "Severe weather threatens busy US holiday travel - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERkNYMGtKclFtNFFzc2xLRDVlTnNTZW5qb0VTaTFxZUxnTEpTTndEb1lEMXQxbVU4NzdRZmVmZy1jWFpBVkdva0JTVkR4ZWNyU0FsRU44SkFFT2M?oc=5",
-      "published": "Wed, 23 Dec 2026 03:45:09 GMT",
-      "summary": "Severe weather threatens busy US holiday travel&nbsp;&nbsp;BBCDelta, United, American and other airlines issue flight waivers ahead of the Christmas week storm&nbsp;&nbsp;YahooChristmas Week Storm: Worst Days and Places to Fly or Drive&nbsp;&nbsp;Newsweek",
+      "title": "Blizzard conditions disrupt holiday travel in Midwest, while a tornado leaves 1 person dead in Texas - PBS",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVGhuMEF1bTlYbzF6eE1Jc3FzLURYdXBZdWlYSEhhdllZOXpkXzZhYnFmUmlHa3hjUXdmeWhYUFUtYl9zLU1MYTA5SXVoeGt3WnMzRWQza3dLc3RxWDNmNWxJVVgxaFFNcGNzQTlKUWgzMGFwdXhKQ3ZCb2FCdzluNHh4QUpiRzVRZmRwckdSYUMwMDZHSXJsSTctNEs1TzUwbEdCVWpla0xyQlEtNGVsNFN4aWlORXRvdVlMVktTRUR4b0xZUzluX0laRDM3dFFG?oc=5",
+      "published": "Wed, 23 Dec 2026 16:35:07 GMT",
+      "summary": "Blizzard conditions disrupt holiday travel in Midwest, while a tornado leaves 1 person dead in Texas&nbsp;&nbsp;PBS",
       "source": "Google News Travel"
     },
     {
-      "title": "Christmas travel weather: Holiday storm means flight delays - The Weather Channel",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01STEzM2xFbVNTTDhsLTl6NTJpLUVaeU5rOTlJUXN5NXpPci1MMl9FR3hVRWVLMW1nUk5wV1dzcGRZXzBsQ2NEeU5PUW4tYUlTa0wzWVpmYlRsUkZISjhIaFJZbnhETzZ0VTVLTU9hNTFJVWVBNFlEXw?oc=5",
-      "published": "Tue, 22 Dec 2026 20:30:00 GMT",
-      "summary": "Christmas travel weather: Holiday storm means flight delays&nbsp;&nbsp;The Weather Channel",
+      "title": "Track flight delays, cancellations out of San Antonio International Airport amid busy travel week - KSAT",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMk9rNU1SZkxxRWZOR1BjMGdCVC01MmVmc0ZCSmh0M0tNRnhrUFJVbkdRR1RVUDNUYU9Zak40aU5qWXZDUlo0dTJpSGFiejE4QlljMG5QLUNVU3dvNVBITHBpUTEtWDFicVVxWGtpLTZOLWlzbkdCNWNqR1RySTV6OXlUc0hSeF96R1U2eGk5X2xQOEhYWVAxUWthdnlpZ1VINE1ZQ1Bxb2VVbmlMdXdlNnJBWkNFMzl3MnNFamZYZnZtNW9NVjVSZHhBNEZOM2ZaSDdkTWR4aw?oc=5",
+      "published": "Wed, 23 Dec 2026 17:59:06 GMT",
+      "summary": "Track flight delays, cancellations out of San Antonio International Airport amid busy travel week&nbsp;&nbsp;KSAT",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "150 million on alert as deadly cross-country storm unleashes chaos - The Weather Channel",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KemFxTEwtdU0wM0ZaM3RrV0RKaUZ3MWMxaXZKM3BWWDduTzVzRW11a0xuY1BYalBRMFZnSWRSSXZ0dkFmek9EVFNZdUg5UHBIVnRrTkFmRUVQTkdOUlNqQUZHYVRiZno0Q3dlUHNhaXl4YlJoTDN6Vg?oc=5",
+      "published": "Wed, 23 Dec 2026 16:25:00 GMT",
+      "summary": "150 million on alert as deadly cross-country storm unleashes chaos&nbsp;&nbsp;The Weather Channel",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Deadly winter storm unleashes dangerous weather on one of the busiest travel days of the year - CNN",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVDNURWdDWmJaaThuWlotZ3E3ZjBXMUdXeFFUOFU1X3lyZGpZZ1VlNWFqYWxaSHFFRUJxVWZJZ0J6ZkRZVXBTRUQ1eWFNYWZ4N2t1NUh6aE5VYjd3cWYxMktTWVkzUHkwNWRnRjlZZVdxUnFuXzdleGJXMC1UNUJmUmxEdmhGTHFvbFE?oc=5",
+      "published": "Wed, 23 Dec 2026 17:05:00 GMT",
+      "summary": "Deadly winter storm unleashes dangerous weather on one of the busiest travel days of the year&nbsp;&nbsp;CNN",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Live updates: Massive winter storm threatens to disrupt Christmas plans on the year\u2019s busiest travel day - NBC News",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUNlbURDTEtGMTBNWkVzdHR4ZFJkMFduMEdQQkNPR3VUMzNlemhXMmlrcGZENUdLdHAwYnNUYWExdGRPWGtsOFltUG84a0ZGSWxDY0tMcjc2OXNKMHRhVkVXY28wMXlCX2RkM2FGTzZxOWhZOHBfTlVRbUZmMXF3OWxZVWFvWS1TWnZmOXE3MHJVd2RiX1hDY1ZMSnRudVA2WGwwNjJUVDhhZmsyNW9ZVENWNkFMTEE?oc=5",
+      "published": "Wed, 23 Dec 2026 18:11:18 GMT",
+      "summary": "Live updates: Massive winter storm threatens to disrupt Christmas plans on the year\u2019s busiest travel day&nbsp;&nbsp;NBC NewsSevere weather threatens busy US holiday travel&nbsp;&nbsp;BBCAirlines issue travel waivers ahead of Christmas week storms&nbsp;&nbsp;The Points Guy",
       "source": "Google News Travel"
     },
     {
@@ -84,38 +105,17 @@
       "source": "Google News Travel"
     },
     {
+      "title": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0o0dDhTV1NyVGdQYnoybmtPckoxNWxocGN2UTUtNG4xZ1Z0R21weDZVYjdMVlFFR0tPb2RiRjNRanRIMTlnZnBvYXNXU3ByYncyVzJ5bmFfejU1aDd1ZXNWbHVwZGRQcVJSS2ZsRnVxdWppN0FlMDRsSWN4ZEZOU0gxNkpxTXZ5MGwtMVhPMkJVMTVRZ0xZeEV0S3VBZ0ZIempJQ1gwS0xHVHJoLWtIdkpwNU5tYndS?oc=5",
+      "published": "Wed, 23 Dec 2026 18:14:29 GMT",
+      "summary": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day&nbsp;&nbsp;Yahoo",
+      "source": "Google News Travel"
+    },
+    {
       "title": "Travelers still stuck at SEA days after winter storm as FAA reviews response - KIRO 7 News Seattle",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGRrWmhJbHVzcXlLRzZHTG81d2F1Qk5UM1JfWTZGY0lUV1dOWlVmcXJlcDJXZ1IwenJNZFc4VGdKX2FxNlBacWxNZ3EwYXZZZzRDcC1nbjc1bl8xbE10WFpPc3dhZGRzV0JndTJxaVliLUJKbWQyMXBfaEM5Qnk0VEp0RXVYN2xteVAzM0MzZnQxVERCTHNsMnRLZFh5bG5zS3dERjJqMi1CVlRsTkU2QzA1QzJhUUpYdkc0anlieUhFbERBR3Itb3dmc0FlX2lGWk9Mc9IB6AFBVV95cUxNWUYxY3l4RmxCMVU4cENyeHFKb084OFM0YVpZV1JNZ1BDUGZXblJ4OTc4d1p6SVFhcjluU2ZvNzFsZ2NfS0htcFJjOWtlYUFMNzk4emJpMFR2eFBRdWl3Qm9paDNfS29jdFYwc1MyTG9ud3p4UHZnelAzWnlKcElFb0oxdmMzWHJvVV9MN2hCNXU2RDVrXzA5WmNXTjB2UGU3VldfNmFraWJMVHZLNEpydzQ5dnpSYnVCc3dGcVV3Z2wyZkkzWjlTdk9kS1diXy1uM08xWnpINkdJUURQdlQtOEpvekFVRUR2?oc=5",
       "published": "Tue, 22 Dec 2026 19:24:44 GMT",
       "summary": "Travelers still stuck at SEA days after winter storm as FAA reviews response&nbsp;&nbsp;KIRO 7 News Seattle",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Over 1,241 flights delayed, 331 canceled amid widespread U.S. travel disruptions - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDl1cWd3bm01NlBiSThoeE1SY3F1V0FJeVllaEZ3anhraVM1eXppS0x5UVA5TjBXNUlCa0JKdF9ZbHlPeUx1dWlJSjBwSnhYa2hHdzI2UzgzckJicEVlTjRXU1hvbE5NYlZVVEY5alZ4elNKNmlGeFBIejgxa0NBVWZ0LUFIVFJTdkk0ZEtmV3FON2ttcEtWSGdxb1l1enpqZExKOGR2V3g0ZjJzNWkxS0J6UdIBxwFBVV95cUxOWEFKcEdVb2pQbTUyN2R1cUxCZzItUzRrY2pnTVBadTR3c2h6LVUwV3Jqc0pjRTJScjJxRVRha3JvQ0pIemxqRnNsRmRQVnAtTlZBNk1pV1V5M2ZzUHhfLWxFbjF3TVdLc05sVC1teTBXQWFRN3BsMHhadTBpM2xOOFdUY0k5eEU1OFozamwxTVBSOFNsc0h5Y09jSVBCTXFnb010ZzZ2RGdBWWFUcGwxOW5Nb2ZZQWdRQV9SNDdGTjRhWHQzSFYw?oc=5",
-      "published": "Mon, 21 Dec 2026 14:34:00 GMT",
-      "summary": "Over 1,241 flights delayed, 331 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Delta expects winter storm to disrupt Christmas week flights at MSP - The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbU43NFJfaUxwdFN6OGptd3Z2amNtUmMzNFItdWM2YlZSM0RWZXQ3T3JLdkxhejVubmo4bHFMSG9rVVNobzduX2xsem9DQnlEOEdWVThuX184R0tXenFLZVA5d0hvdzhJQVlZeUhqX0VQbTNLdzBwSnRaeExBR2RRTlM5bjZuMFc5RWpfYWhTVE9CNXpaVWhpYjl3?oc=5",
-      "published": "Tue, 22 Dec 2026 17:35:00 GMT",
-      "summary": "Delta expects winter storm to disrupt Christmas week flights at MSP&nbsp;&nbsp;The Business Journals",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Western WA digs out of snowstorm as flight cancellations, power outages persist - The Seattle Times",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnVmVmZmQVdjNHpUSnAxTXhoX2k2ZURQRmRyMmpEaXFwNE1KTThrYWtoaUdCLU9uOWxxT3I0TXhNM1BjMW43OGllUlNIeG9TZmRMeFFhU2JRc0Vfd3RGZUJKcHJnVW9Jd3dOVkZ1b21qV0hORkNuelZJSkQ5bWJMWVpzM29FQjIwajZLR09KSTE1Xzd5bzlpelc3V2M4U0VpWkppLQ?oc=5",
-      "published": "Mon, 21 Dec 2026 14:01:56 GMT",
-      "summary": "Western WA digs out of snowstorm as flight cancellations, power outages persist&nbsp;&nbsp;The Seattle Times",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "5 things to know about the powerful Christmas week storm - FOX Weather",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYm9BX1lIZDJLTE0xZHpla3pWVndhdGVubG9GbHpZc2c0bllXdlBMTl9fUFhscGJZYTlQMUVYc1FYRkhNS0RvRFU5Q3cxaElaaDZBT3o2QVpWeFU2M2xhSlhIazVNVzJwOElHeURsbDJaRXhKeEdnX0xta3RNVXRzZzBvYUNPLTZKcnlJ0gGQAUFVX3lxTE1jZUpkZlU4dk41NVpmbE1RblhoYzdOTlJZSWEzbFVHVmNGakxUNmxrNmFCcjdHeWJMVTY4Y2NmOHJ3cG5XdENTVDQ2LUxETldlZlVBblBka0NVRHhWVERBeEgtampzNFBHd2NKcmVYb3c2aEszVWEzc1ZEbjZYTnlwQ2FDOGd3Si1idkM0NlpnTQ?oc=5",
-      "published": "Mon, 21 Dec 2026 21:13:00 GMT",
-      "summary": "5 things to know about the powerful Christmas week storm&nbsp;&nbsp;FOX Weather",
       "source": "Google News Travel"
     }
   ]
