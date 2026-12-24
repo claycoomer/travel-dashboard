@@ -1,11 +1,25 @@
 {
-  "last_updated": "2026-12-24T03:59:24.204544+00:00",
+  "last_updated": "2026-12-24T11:11:39.761186+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "The Future Luxury Flagship: the Relationship Between Guest and Host",
+      "link": "https://skift.com/2026/12/24/the-future-luxury-flagship-the-relationship-between-guest-and-host/",
+      "published": "Thu, 24 Dec 2026 10:34:00 +0000",
+      "summary": "Luxury travel businesses invest heavily in acquiring and retaining high-value guests. There\u2019s a largely untapped commercial opportunity in extending those relationships beyond the experiences they provide themselves.",
+      "source": "Skift"
+    },
+    {
+      "title": "Why Is Qantas Cutting India Flights When Demand Is Rising?",
+      "link": "https://skift.com/2026/12/23/why-is-qantas-cutting-india-flights-when-demand-is-rising/",
+      "published": "Thu, 24 Dec 2026 04:10:24 +0000",
+      "summary": "Travel between India and Australia keeps growing, but most passengers still connect through hubs such as Singapore and Dubai. Qantas&apos; seven-month pause suggests nonstop flying between the two countries pays only in peak season, and leaves Air India carrying the risk the rest",
+      "source": "Skift"
+    },
     {
       "title": "Larry Ellison to Sell Sensei to Montage as the Longevity Brand Shrinks to One Resort",
       "link": "https://skift.com/2026/12/23/larry-ellison-to-sell-sensei-to-montage-as-the-longevity-brand-shrinks-to-one-resort/",
@@ -49,31 +63,10 @@
       "source": "Skift"
     },
     {
-      "title": "Lindblad Keeps Expanding Ahead of $3.2 Billion Sale, Adding Two New Ships",
-      "link": "https://skift.com/2026/12/23/lindblad-expanding-new-ships-before-advance-deal-closes/",
-      "published": "Wed, 23 Dec 2026 15:12:24 +0000",
-      "summary": "New charter agreements let Lindblad add more than 25% to its expedition cruise capacity without buying ships, but commit the company to payments that will run well beyond the anticipated spring 2027 close of Advance&apos;s takeover.",
-      "source": "Skift"
-    },
-    {
-      "title": "IHG Buys Plum Guide to Take Its Loyalty Program Into Luxury Vacation Rentals",
-      "link": "https://skift.com/2026/12/23/ihg-buys-plum-guide-to-take-its-loyalty-program-into-luxury-vacation-rentals/",
-      "published": "Wed, 23 Dec 2026 14:32:28 +0000",
-      "summary": "Plum Guide built a collection of 35,000 luxury homes and $82 million in losses. IHG can offer it a huge audience at little marketing cost. What it hasn\u2019t said is how much it will spend on points to get them booking.",
-      "source": "Skift"
-    },
-    {
-      "title": "Storms, fatal crash and flight delays hit DMV during one of the busiest holiday travel days - FOX 5 DC",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQblotTEhRNjE1ZzNJeS1xSEZyc3J0MktfR3lfVUpoc1NBSkpINnpuS2xaUzRiS0JTSnFHVlMyaldRYzdabWl3aVZDN2pLWWdSWWRvX05VbGtuamJqbmtnbFQ1cjQ1NEF6d2NnYWdWeFRNd21WbU5xajVqRlF4X2ZFdGYyNlU5RkQ2QW8wbnNvME83T1FhMHRiMXNOWTEzRVpGWkI4Q1duVUw4RDjSAbABQVVfeXFMTTVtUkZJaGNBa0drVFNTTHRzWTlJejJQTE5vS2lfM0ZJVEFQem1pWmZsbjdsSWZKbFlPejV6MnNmQW9wNWdXRjhPVVkwSmhaTnFFLURYeERaZkI5ZnktdC16c3pNODJ6TWd1ZFhGdC14akJ0LVVNMTNURTFOR1VINndOVXpNd0RqSG5DR1p5czk0SVpkNWFpVFItZC05SUNuTVNxT1VpZE1PRTVzMFprU2g?oc=5",
-      "published": "Thu, 24 Dec 2026 03:19:19 GMT",
-      "summary": "Storms, fatal crash and flight delays hit DMV during one of the busiest holiday travel days&nbsp;&nbsp;FOX 5 DC",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Live updates: Massive winter storm puts Christmas plans in disarray on year\u2019s busiest travel day - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUNlbURDTEtGMTBNWkVzdHR4ZFJkMFduMEdQQkNPR3VUMzNlemhXMmlrcGZENUdLdHAwYnNUYWExdGRPWGtsOFltUG84a0ZGSWxDY0tMcjc2OXNKMHRhVkVXY28wMXlCX2RkM2FGTzZxOWhZOHBfTlVRbUZmMXF3OWxZVWFvWS1TWnZmOXE3MHJVd2RiX1hDY1ZMSnRudVA2WGwwNjJUVDhhZmsyNW9ZVENWNkFMTEE?oc=5",
-      "published": "Thu, 24 Dec 2026 03:08:00 GMT",
-      "summary": "Live updates: Massive winter storm puts Christmas plans in disarray on year\u2019s busiest travel day&nbsp;&nbsp;NBC NewsSevere weather sweeps across US on busiest travel day before Christmas&nbsp;&nbsp;BBCThousands of flights delayed as winter weather snarls holiday travel&nbsp;&nbsp",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rTml2Smp6Q3AwNVFoSzFsVU5xOUpuOGZtd18xejBIOXVfSFFGOFdQcjRqTU5lNnlaYnRlbW43aGU0dEo3VlZYV0cyczhQdlh0R3Y0UDBIMm5WRm8?oc=5",
+      "published": "Thu, 24 Dec 2026 01:46:12 GMT",
+      "summary": "Severe weather sweeps across US on busiest travel day before Christmas&nbsp;&nbsp;BBCYellow Alert: Hundreds of outages in Finger Lakes, hundreds of flights delayed or canceled across the U.S.&nbsp;&nbsp;WHEC.comMassive winter storm puts Christmas plans in disarray on year\u2019s busie",
       "source": "Google News Travel"
     },
     {
@@ -84,38 +77,45 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Tracking the winter storm impacting holiday travel across the US - CNN",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeW5FSGtMc2Z0emhRZkQ0RkNkMmNya1pad0VUdjFWdWpFSmI4RVliQ0VFeTJFSktKQV9rWjdfQUlKZ0M0WWRrODB3ODBqSllpVEt2RWtQRFhMbEs1TjJIdWZfSnJ5M1YyZ0R4ZEdfNDNDS0tkMGVIT210elFwVjU3VE5aZjM?oc=5",
-      "published": "Wed, 23 Dec 2026 16:22:42 GMT",
-      "summary": "Tracking the winter storm impacting holiday travel across the US&nbsp;&nbsp;CNN",
+      "title": "Boston 25 News. . \u2708\ufe0f Flying home for Christmas? A powerful storm could throw your travel plans off course. Airlines are already offering waivers as millions prepare to fly. - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1dnY2hyblJoLVgtY3RGUEk2NW43eUd4RzRwVVZMSWV6VUV4a1hEVEtrTWRRd1Znc3F6aVBzSHR4QUtPQU5vSkFkRmkzaTV0X1JreHpsb19lZ2hYOUVpVVFXYk13OFFzQzFaLVZKV3dLNW0tVDY3b0kwM2s3cFcwNGh1QzB0MmhIQ2tKYmtNSTIta3FMU09hTFFXRkREYXpUcGhvNERnNTR6T1BDcy05aGtWX1g?oc=5",
+      "published": "Tue, 22 Dec 2026 16:53:35 GMT",
+      "summary": "Boston 25 News. . \u2708\ufe0f Flying home for Christmas? A powerful storm could throw your travel plans off course. Airlines are already offering waivers as millions prepare to fly.&nbsp;&nbsp;Facebook",
       "source": "Google News Travel"
     },
     {
-      "title": "Track flight delays, cancellations out of San Antonio International Airport amid busy travel week - KSAT",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMk9rNU1SZkxxRWZOR1BjMGdCVC01MmVmc0ZCSmh0M0tNRnhrUFJVbkdRR1RVUDNUYU9Zak40aU5qWXZDUlo0dTJpSGFiejE4QlljMG5QLUNVU3dvNVBITHBpUTEtWDFicVVxWGtpLTZOLWlzbkdCNWNqR1RySTV6OXlUc0hSeF96R1U2eGk5X2xQOEhYWVAxUWthdnlpZ1VINE1ZQ1Bxb2VVbmlMdXdlNnJBWkNFMzl3MnNFamZYZnZtNW9NVjVSZHhBNEZOM2ZaSDdkTWR4aw?oc=5",
-      "published": "Wed, 23 Dec 2026 17:59:06 GMT",
-      "summary": "Track flight delays, cancellations out of San Antonio International Airport amid busy travel week&nbsp;&nbsp;KSAT",
+      "title": "U.S. State Department Reissues Level 3 Travel Advisory For This Ultra-Modern Luxury Hotspot - Travel Off Path",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPek93S1kxZjloVEZINlpiNXV6RGVSV0lMcXNGb1VUQkg5bVNCZE5sTUlZT2NkMV9NX1pGM0FEd0VLTFlvVmt0TTZWS25pNEFDMHc5RGhic2xSOW1Ndi1ESlJ3MDFVX3hLZTdHeWxxeFBKTng2VDBJMnR3ZFdod19MSnY0T1Q2YmZJbTlHVmVlYlJTWGl5OEF6YVVLR29Ib3ZvLXV1WmJWd1lNS0RmR25iV2RiMnFSUEFISl9nUUdB?oc=5",
+      "published": "Wed, 23 Dec 2026 22:21:15 GMT",
+      "summary": "U.S. State Department Reissues Level 3 Travel Advisory For This Ultra-Modern Luxury Hotspot&nbsp;&nbsp;Travel Off Path",
       "source": "Google News Travel"
     },
     {
-      "title": "Delta, United, American and more airlines issue flight waivers due to the Christmas week storm. Here's which flights qualify. - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeF9UMGZVa2FaVnRwbVQyYU9CWTRfZUVVT2ZrSm9jQngxQXZSZ3ZQZEZ3V2hUX2JLbi1aa2pHVWY0UU5jZEp3OF83MnZHM3VIM3h0dVFkMzU4dWt0OTJna1NFM1Z4b1V5dWVnMmM2c21uQTVaWVRqTllWZzY1bHBFd19VYU5vZGtaZUVpV0Fob1A0X250STgxdU1zTXgtb3dwZlVJemp3U3N0ZHk0WEt6bUgzV0dWWDdqR2I2QWZ4bjlZZ0N5dlVOSERSMXlHLXoxdnk3YlllTmM5TUI2cGF2ckx1M3I?oc=5",
-      "published": "Wed, 23 Dec 2026 15:07:16 GMT",
-      "summary": "Delta, United, American and more airlines issue flight waivers due to the Christmas week storm. Here's which flights qualify.&nbsp;&nbsp;Yahoo",
+      "title": "Airlines waive change fees ahead of Christmas storm. What travelers flying through PHL should know - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTE5yTkYzcjc1RUtyYkoycmtWbjZWRzluOXhLVVItbkNMTVJ3c3NfS1ZrRVZvY3g4ZjkyVW9aWWMtRElXZndXd2dCdnEyLTJxUjlUODNNTzJKMExvNHg3VHo5dFphazU1WlNPX29EdWptTFd6RGNzWC1kbGhiUFFaT3ROZ3F5X0dPX2Y0TUE0SkJNcnF2eDRHcllmc2JyZE9fUFBPUVJCQ0V3TlE?oc=5",
+      "published": "Tue, 22 Dec 2026 14:12:49 GMT",
+      "summary": "Airlines waive change fees ahead of Christmas storm. What travelers flying through PHL should know&nbsp;&nbsp;CBS News",
       "source": "Google News Travel"
     },
     {
-      "title": "Christmas Eve storm live updates: Parts of Iowa hit with 14 inches of snow, closing interstates and canceling dozens of flights - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVVUSjdMZUp2Tk9hLU9CSXRneVJaQ0s1ZnFJNmJzaTNzVWQzRDhVS0tObEVFLXBoMzhjeUhDdWUxUWVsMGlrald0T0pENlBCZnMtYTQtSlI1TTUyanY2aW5YeWhfNWtHZHBCTk51QkVsMWI4YXgxUFZPeWFWejdyWVZJeEYtVDQzSEVabmNqa09xRUN6d0xpOWRwRm9WampSTmwyNTFpSkx0ZUdGNVJTNkxxWWV0Mm9FV2UwRzRR?oc=5",
-      "published": "Thu, 24 Dec 2026 00:49:00 GMT",
-      "summary": "Christmas Eve storm live updates: Parts of Iowa hit with 14 inches of snow, closing interstates and canceling dozens of flights&nbsp;&nbsp;New York Post",
+      "title": "US Mission to UAE issues security alert, urges Americans across Middle East to remain vigilant - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVkxmajVCdUhTNmtEWHZublRtay1ramMtSHlFdG4tQU5KRkFTMVlpLXVPQlBuMW5KZi0xci1McGpoUmNvNFV0NVdMYW5aeHZCczAzd3Mycl9pUXJyZEoxRzMwWHhYZi0zR2tiOFU4c2Rha2o4ZTQtejZHOVhGOHFiVW9pUzZRQy1yYThZcmY5eGlzMlB4d20zMkVwU0VuSmdWdkRaTG9qa3pFYXhFelptVkRyOGxTalNhZ09DdU1LQTd3SFFFYTR1SHBVSGxzemZGeEdsWXZ1ejlZbl8wRUE?oc=5",
+      "published": "Thu, 24 Dec 2026 05:05:00 GMT",
+      "summary": "US Mission to UAE issues security alert, urges Americans across Middle East to remain vigilant&nbsp;&nbsp;ANI News",
       "source": "Google News Travel"
     },
     {
-      "title": "Over 2,039 flights delayed, 131 canceled amid widespread U.S. travel disruptions - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTGxEazFOQVZiRUFEa09ieGtjVUJEMGg1V1I1dEVXRVJBclFqTUpnUUJNY0lsdUsxRnhoZ2RGcHZDeUtjMTc1UVloZ0cyanJIbE9VYVUycmtBcXdkNWxKRUU1TVVLQ2dCeVd5cEdueTloLVFGT2dPa3JwcG9Kdm9PNl9vUU43MDR3cjJFUlZ6Rl9yNFNaSHMzZ0szWlc5aW5qUmt0a3JkcU4zcFdlUkRhTTg2TdIBxwFBVV95cUxNc3BmdENGcXlWVnM3MlplY2IzRm5DbHJ2Ul9sOU5pUnBuaXpxa0JKMGp0TTFLdGpCYVRVZXBNR1pvQ0lKeDlPOUIxbjZmM21jX2V2NmJua2Q1ZVFqdUhoQkJpaEVxZFhCQVotbmx3TGFWWUNTTkVPWWJjOFB4d1pTYmZyUVVqWjVWZ0V6RTA2TkZQRW9Yc293MTVuSTlyMkczekN6UGJNWU95MEk3NFhNSmlsM3JaN3AtSzU4TTFWNmhIQkpBSTBR?oc=5",
-      "published": "Wed, 23 Dec 2026 15:39:00 GMT",
-      "summary": "Over 2,039 flights delayed, 131 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;NJ.com",
+      "title": "US Keeps Level 3 'Reconsider Travel' Advisory for UAE Over Terrorism and Armed Conflict Risks - Avi-Go",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqTGZpT1p2QU42bGtyVVZMRWFDQUFULXpEd1JSVFJ6RWRvd3IxNUoxZ00xdUoySlRtWHRsVWlFNlJtcVM5ZkJVTWc2dl85ZVlXR2wxX29CM0cyWVluWnpCOU8wdENKaThOMV9ZSHdYcER0Wjg?oc=5",
+      "published": "Tue, 22 Dec 2026 10:42:05 GMT",
+      "summary": "US Keeps Level 3 'Reconsider Travel' Advisory for UAE Over Terrorism and Armed Conflict Risks&nbsp;&nbsp;Avi-Go",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Airlines are already issuing warnings as Christmas storm causes travel havoc across US - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXFxR2hwT0RjSGVJMDh1UHVnbUFaTlJNa2FaanU4Rmtobko4MUtCOFozcXpOTTR2S2V4M2F0R3VvSmdEOG1TOTFFSGpsRnNHQ29KZi1HZ21XVXBiWllMTlVaRGlfVm9vV2JEeVBqUkpyR1dUeHNTUnZsNTBlRmI0ZWdiQlVuZXYxa2hWYWUxZGFaNGR0anBrQ0JVdw?oc=5",
+      "published": "Tue, 22 Dec 2026 21:00:00 GMT",
+      "summary": "Airlines are already issuing warnings as Christmas storm causes travel havoc across US&nbsp;&nbsp;The Independent",
       "source": "Google News Travel"
     }
   ]
