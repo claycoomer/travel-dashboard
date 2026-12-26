@@ -1,11 +1,18 @@
 {
-  "last_updated": "2026-12-26T03:43:54.758913+00:00",
+  "last_updated": "2026-12-26T10:42:32.089497+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "5 Dilemmas Facing Luxury Hotel Companies in 2027",
+      "link": "https://skift.com/2026/12/26/5-dilemmas-facing-luxury-hotel-companies-in-2027/",
+      "published": "Sat, 26 Dec 2026 09:00:00 +0000",
+      "summary": "Luxury hotel groups want to grow without compromising their brands\u2019 exclusivity or pricing power. The choices in 2026 on brands, ownership, revenue, and AI set up five dilemmas for 2027.",
+      "source": "Skift"
+    },
     {
       "title": "What Serena Hotels Reveals About Hospitality as Infrastructure",
       "link": "https://skift.com/2026/12/24/what-serena-hotels-reveals-about-hospitality-as-infrastructure/",
@@ -56,27 +63,6 @@
       "source": "Skift"
     },
     {
-      "title": "Skift Megatrends L.A. 2027: The Premiere Lands at LAX",
-      "link": "https://skift.com/2026/12/23/announcing-skift-megatrends-la-2027/",
-      "published": "Wed, 23 Dec 2026 16:02:34 +0000",
-      "summary": "Skift Megatrends comes to Los Angeles on January 14. At LAX, Skift\u2019s research team and the executives behind the trends will put the 2027 report to the test in front of travel leaders.",
-      "source": "Skift"
-    },
-    {
-      "title": "Storms still disrupting travel as holidays provide no break from winter's grasp - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaVJwWWkxZENGOVhOM05aSHpzNEhkd01tX3drdWl0cGx2WVUxNGNKZDVGeGJ4MGVXcWp4cWJnRmNwQW5aS1BnWUlfNEpFQ3pFMW4wVFZUR2cwMFdUWHppWDVNbDFGb0pKZ2c0OVctXzl2emVacUM0VmhlNGNpVFR6dmdIYTZLRVZBSXNad2ZyUVhnbE4xYWxqT2F0TzB0Y1JhaDAxVHowNTFMbm1OV0NobzhZQUlka0Fo?oc=5",
-      "published": "Sat, 26 Dec 2026 02:41:00 GMT",
-      "summary": "Storms still disrupting travel as holidays provide no break from winter's grasp&nbsp;&nbsp;CBS News",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Storms are still disrupting travel as the holidays provide no break from winter's grasp - WMUR",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHdpNjB6ZXVVY2ZjMWVXUnUzYlpKS2ZzWkN6NG4wMlBhUjU3eWpKR2kzWktQa1hsbWRHVUJ2RmJGMTF0UEZURjBaaG0wRzQ5cjhDeGpyakFydHFFRFd1blNkbzRldVU5Zno2ZTVxeGFaa3psODBVMU5kNm5GS2R6WHZR?oc=5",
-      "published": "Sat, 26 Dec 2026 01:51:00 GMT",
-      "summary": "Storms are still disrupting travel as the holidays provide no break from winter's grasp&nbsp;&nbsp;WMUR",
-      "source": "Google News Travel"
-    },
-    {
       "title": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers - CBS News",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSQ2t5N040cG80cTFwYUcyT3VpZ01iWllsaDlRZWJxSGxRNm9YYnI4UHBKWlpzS3A1Z1ZVcGZWTnBiQXB0TXhLTWZuZ1NBOWVPeHYyYmdSWFJQcnZfcTJHUmlGQWNXZzNpV2JFMkpab3NPWW02TW03LUpLM0FIZw?oc=5",
       "published": "Fri, 25 Dec 2026 12:54:00 GMT",
@@ -84,38 +70,52 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide - CNN",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYmdMMEMtaVVESXI4YkllRFktMWhLOEllal9ZcVFMNHRPdVlpUW56MVVzWWV4eThvbUJTb3pxempfalpxUjZlaWxIb2NEalJFTjNjOWlqS1VIN1hEcERmWlJaR1RJMmxHR1ZJUFZ3?oc=5",
-      "published": "Thu, 24 Dec 2026 21:56:13 GMT",
-      "summary": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide&nbsp;&nbsp;CNN",
+      "title": "Tracking the winter storm impacting holiday travel across the US - CNN",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeW5FSGtMc2Z0emhRZkQ0RkNkMmNya1pad0VUdjFWdWpFSmI4RVliQ0VFeTJFSktKQV9rWjdfQUlKZ0M0WWRrODB3ODBqSllpVEt2RWtQRFhMbEs1TjJIdWZfSnJ5M1YyZ0R4ZEdfNDNDS0tkMGVIT210elFwVjU3VE5aZjM?oc=5",
+      "published": "Wed, 23 Dec 2026 16:22:42 GMT",
+      "summary": "Tracking the winter storm impacting holiday travel across the US&nbsp;&nbsp;CNN",
       "source": "Google News Travel"
     },
     {
-      "title": "Hundreds of flights cancelled, thousands delayed as storm batters the East Coast - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFNYR0xnWFBDQzN2MGQ5U3BQek43T3N0M0N3UmlUallWdkl4MlhLQWpLMDZpRnNUdHBtV0ZyX043ZE85QlFzRmJDT2JfY1NYVWh6Y21ScU1OYVJnS2ZBb2dxRkF2ZXhWNXFiM3dkYnpLajMwbi1WWmQ2QjAyVDcwSFdpSzVzUThRZmpJZ0xOaC1FRGdIT1ZUclgtVGrSAaIBQVVfeXFMT09wNkx1cHp5bGQyN24tUFpYVEhvb29OaHNHUHVka2ViYk44TU82eWduT2s3WTNWWHNzdTJ0TUE3STVKeXltVmt1bnpfTVdTeGszOWd1bzA2Vm1YbldkVFc4ckpnV2pmbTdiYnNjN3E1cG5udDFITWNIQU9zNks2TzJXWEpJTkRQRWRFS2h3Zi1YVTVQQl95STV1RWxFRGUyakxn?oc=5",
-      "published": "Thu, 24 Dec 2026 14:21:47 GMT",
-      "summary": "Hundreds of flights cancelled, thousands delayed as storm batters the East Coast&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
+      "title": "Security Alert: U.S. Embassy Jerusalem \u2013 December 22, 2026 - U.S. Embassy Jerusalem (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX0V3OTdaTzhwQ2kzVWlKemZKOUVXbzNxNG1HS1dHUThNVHdMajY1dFpldGZzLWVYRGZqa2J4Q3c4QVA4TEt5OWFlZzljbXlIZ2s5SzZaVnhpSTNSU1dYUXFUMHN6QVk3SUVIcjd4cXNZYzNCbWpIdnFSLVRuV2lPY2dhOWMxZw?oc=5",
+      "published": "Tue, 22 Dec 2026 16:42:24 GMT",
+      "summary": "Security Alert: U.S. Embassy Jerusalem \u2013 December 22, 2026&nbsp;&nbsp;U.S. Embassy Jerusalem (.gov)",
       "source": "Google News Travel"
     },
     {
-      "title": "Heavy lake-effect snow threatens holiday travel in the Midwest as deadly Christmas week storm moves offshore - FOX Weather",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMk5lVloycXhqUUgxVm5POU5VbFhDRlg2Wm43T2xWTUhiS2pZT1l1UXVmaG14QzhOQVlDRS1nN3NfWGw4M1RRY0l6T251WFI1dnZPaXB3T1BKYVQwYThlS3Brc0ZxV1VxbFFIbXV1UW9qUWpKUGRjZ2xvUDdjeTFMYWJrZFd2UTRIeDhJempKZWlQTGVDcWJZZHlpMno4Z1FKUEVLWkxFTXNjc0dKa25KdG1GNlhOTDk0dXh2LXRmVm5RaVNyenBCenQ0VEpBZFcwZXcyQ9IB2gFBVV95cUxQZkszeS1EWWpVSDRyX0JpVTRHbVB1S05iLUFCaU1ndHN1RTZLeE93bmN6VXA1T1NnQmVtdlhLa0doVkJBS0lTT0p6cUp4T3dXVVhRbWFHVzVUY2poNlJRaXlRazdQOUc0dFl4OGx0LXBBNlBlUVRSZEZFbXI2RktZRHcteWp2TlV2SHJrdHZKV0NQcFlTT2RlNnBWWnJSTzZYb0JxeC1FQmhpMWZkSGpLM2ZRcjZXZ0sxV3VUdmtrUzl2UVBSdlRPUDVIdm1takREQ2g5SjBBd1JCQQ?oc=5",
-      "published": "Fri, 25 Dec 2026 18:18:00 GMT",
-      "summary": "Heavy lake-effect snow threatens holiday travel in the Midwest as deadly Christmas week storm moves offshore&nbsp;&nbsp;FOX Weather",
+      "title": "Boston 25 News. . \u2708\ufe0f Flying home for Christmas? A powerful storm could throw your travel plans off course. Airlines are already offering waivers as millions prepare to fly. - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1dnY2hyblJoLVgtY3RGUEk2NW43eUd4RzRwVVZMSWV6VUV4a1hEVEtrTWRRd1Znc3F6aVBzSHR4QUtPQU5vSkFkRmkzaTV0X1JreHpsb19lZ2hYOUVpVVFXYk13OFFzQzFaLVZKV3dLNW0tVDY3b0kwM2s3cFcwNGh1QzB0MmhIQ2tKYmtNSTIta3FMU09hTFFXRkREYXpUcGhvNERnNTR6T1BDcy05aGtWX1g?oc=5",
+      "published": "Tue, 22 Dec 2026 16:53:35 GMT",
+      "summary": "Boston 25 News. . \u2708\ufe0f Flying home for Christmas? A powerful storm could throw your travel plans off course. Airlines are already offering waivers as millions prepare to fly.&nbsp;&nbsp;Facebook",
       "source": "Google News Travel"
     },
     {
-      "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - AP News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
-      "published": "Fri, 25 Dec 2026 02:59:00 GMT",
-      "summary": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads&nbsp;&nbsp;AP News",
+      "title": "Over 1,382 flights delayed, 334 canceled amid widespread U.S. travel disruptions - MLive.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOGlKWFlRTkF5YVFDSm1wdHVEMTdMY2tPRkNoa2lkUl9wYzRxdUJFRFpiN044RFM1SVdVWktLYmlldGc1WU1mMFJwY0ZhNDJPWDU0VnQzMWdtTjBzOWdfaXhlV3Z1RHRXOFBDNFFsaXpqaFFEeG9Oa2FoNkstbTdvXzR4NWlRYTFtNTV1Yno5MDZUck5xcXFSSF9jcjJSMnY4WkUxcUppWjBzRnpiV2pSdE5ub0hlTkE?oc=5",
+      "published": "Thu, 24 Dec 2026 14:55:00 GMT",
+      "summary": "Over 1,382 flights delayed, 334 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;MLive.com",
       "source": "Google News Travel"
     },
     {
-      "title": "Peak Christmas travel disrupted by storm systems on each coast - The Weather Channel",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mZ0RmZHgxU2VIZ0k0YnJBSzhUMGMya21JUXhqLXU5bTZTelhZekJRbXFZdzRFZkR0blBZUWJOb0phaXJtNVJ6MlpfTE5mNjVjaDhVNWRoTUNFU0lUTTZqOVZPcVVzZ3FSdTRiNmdPbFFMWHB5bFJhWQ?oc=5",
-      "published": "Fri, 25 Dec 2026 10:58:00 GMT",
-      "summary": "Peak Christmas travel disrupted by storm systems on each coast&nbsp;&nbsp;The Weather Channel",
+      "title": "Travel Expert Shares Advice for Navigating Winter Weather Flight Disruptions - Travel Pulse",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbEVRQ2JvbUdadWNVejJnUDhXZkFVeWRMOTJ4bGpfS256STktbVFfUU9UUFpVS3Y1MGx0YnVLR0lTV2NUMlZwMlVMNUZ5VFRfT3BxUjR1WXR0VTJLaWE2aXVMOUxFY0RJYzdKMmtDdkV0bDBiMWRWQTR2QzFKTWtnY1AwWUhscUZKVkdEcVFRc0ptekVlY0NMSU9JMGdqREJlM3pZVGxnYm9pSDFUMHJQUlQ0dDlFVG4tYjY0Vk1fbUt2dkZz?oc=5",
+      "published": "Wed, 23 Dec 2026 19:20:00 GMT",
+      "summary": "Travel Expert Shares Advice for Navigating Winter Weather Flight Disruptions&nbsp;&nbsp;Travel Pulse",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Christmas travel nightmare: 398 flights canceled, 2,152 delayed today as storms bring snow to New York, po - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNVHlocUlQR01GN1J6MmVOYVcyRjNUUFp3OWtkd3F3WGpXV1k5V25QcDhkeno4R09GWG85Zm04SWpWWGczTjBwb0Z4WXFQNm5MaVBkR3pOc1VqUlRrQl9rTWR0aFF2TEhHRHN4UjNwRXdXMXp0cl9fUUp1M0V3NjE0X0FvWjU3NWpuVzlPbEN4S1d6RjNLOU5nM3llTmxFclkwVGJZXy1jMUJ4SnJucDZlejFMRUw4OFVsbXU5V09keEs2NU1YV25WV1B0VFZIVzBBWGRIQXhfV2hRUzA3UmxkaTYwSFNNTXJaTmVVb194c2Zza0tjajg0M3NET08zVXNScDBGQktDMmR3bFJsbnBYOFVyamFhLXMtdmplSFliQ292UmlLWjlJc3pSSWZrbzZfb3hMbHFVTzl1dXVMZmRwaFlCRkQ3ODBiNFNhUWExZWPSAdYCQVVfeXFMUFNuWEprNXdTcXI0ZHd3bFBhekp4aUoyMl9ObkZmbmVqSHNRRWtfUTRHQVBYcXVaclUwTFNTTTBWQUtlOE1GWExNNGRKX1djUnU3eFBqTHpsUGtSQnVwLXlsYjBCaGRrYXR2RFVJRldOUF92MVVZd1NURkU2cGVkMmFMMFUtR2F3dkNJaEZnaFpYSDNqb0pVREgxVU1PeFYxclRBcnRSY1J5VWZJX1pYSnlFbmFyU2FFajRxNHVEMkstU2xhZUlDTE5lNmxaVkdvMkFtOGl1c0tuell1bGVVN1lGSENEQ2ZvbEU0RkVzMHZic0p2UVI1MnYyRmdhUnRubGlvSDYxMXEtQWVSa2FwTllsVTg1ak8yZ2h2YnljQ0l5LVlac0FXdElVUWxTTDBIWFdmNmtTRmZOWVVHQXA3TWxJN3NsZWJjS3hiMFE5dzVLa1dkRFd3?oc=5",
+      "published": "Fri, 25 Dec 2026 19:16:41 GMT",
+      "summary": "Christmas travel nightmare: 398 flights canceled, 2,152 delayed today as storms bring snow to New York, po&nbsp;&nbsp;The Economic Times",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Trump Admin Issues Christmas Travel Warning Amid FAA and Snow Concerns - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM2pQNUwzbGRiN0R5R3g4dWtkS1JzOVRSU1ZjMzRoUUNOVlZ5TzVMUGI5cUNCb3JQYW5OcGY4cnRWME50b3REOWlkWHdzbWhleExsSG9jWFNDNHBGZDJGaHRpSUVHaWNVVGlwWnZGTmZJck5vR285czhoYm01SndRaHVkXzN3d3YybnhfZFBGU3VWclhfSGJqQk1vVjVOaVhDeDNNaDdDQQ?oc=5",
+      "published": "Mon, 21 Dec 2026 22:42:00 GMT",
+      "summary": "Trump Admin Issues Christmas Travel Warning Amid FAA and Snow Concerns&nbsp;&nbsp;Newsweek",
       "source": "Google News Travel"
     }
   ]
