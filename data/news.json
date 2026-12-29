@@ -1,11 +1,25 @@
 {
-  "last_updated": "2026-12-28T12:38:20.523594+00:00",
+  "last_updated": "2026-12-29T00:20:28.311948+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "U.S. Strikes on Cuba Disrupt Flights Across the Caribbean",
+      "link": "https://skift.com/2026/12/28/u-s-strikes-on-cuba-disrupt-flights-to-jamaica-mexico-and-venezuela/",
+      "published": "Mon, 28 Dec 2026 13:40:40 +0000",
+      "summary": "Tourism to Cuba has collapsed. Yet the island remains central to Caribbean aviation, even for airlines that don\u2019t fly to Havana.",
+      "source": "Skift"
+    },
+    {
+      "title": "What a Year of War and Sky-High Costs Revealed About Air Travel",
+      "link": "https://skift.com/2026/12/28/what-a-year-of-war-and-sky-high-costs-revealed-about-air-travel/",
+      "published": "Mon, 28 Dec 2026 13:00:00 +0000",
+      "summary": "Airlines got through 2026 on higher fares rather than more passengers, with a relative scarcity of seats doing much of the work.",
+      "source": "Skift"
+    },
     {
       "title": "5 Dilemmas Facing Luxury Hotel Companies in 2027",
       "link": "https://skift.com/2026/12/26/5-dilemmas-facing-luxury-hotel-companies-in-2027/",
@@ -49,45 +63,10 @@
       "source": "Skift"
     },
     {
-      "title": "Travel, 2027 and Beyond",
-      "link": "https://skift.com/2026/12/23/travel-2027-and-beyond/",
-      "published": "Wed, 23 Dec 2026 16:53:44 +0000",
-      "summary": "For decades, the travel industry mistook the political momentum behind globalization for its own influence. We are now discovering the difference.",
-      "source": "Skift"
-    },
-    {
-      "title": "Marriott Funds Korean Partner to Run Series Hotels on Its Own Tech",
-      "link": "https://skift.com/2026/12/23/marriott-funds-korean-partner-to-run-series-hotels-on-its-own-tech/",
-      "published": "Wed, 23 Dec 2026 16:29:01 +0000",
-      "summary": "Marriott&apos;s stakes in Concept in India and The Hyoosik in South Korea point to another way to add hotels in bulk: back the local operator instead of paying key money hotel by hotel. In Korea, the money is going into the partner&apos;s own technology. Whether that pays off dep",
-      "source": "Skift"
-    },
-    {
-      "title": "Storm Set to Batter US Northeast, Canceling Hundreds of Flights - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNHZUFNejVCM19TSnN2MDIxTG5mSWQ1SmNSWG1ZTVQ4ZDZaYzlPNDdjaWlxeGZLSnVOZDg3VTd3ZEk5LVExR3dFVGxCenlWSVEwTzlBaG5yNHA1UkFHQ3ZNSGp2aW9ueHhmaHlKUENER29WYVlvQldhVkF1WEFiUXpFazE0WmszOWRtbC02Tm5aUjg1M3dYams4Y01UVVFxZ2g3ZGFqTEdRazNvRVlvRVRKTQ?oc=5",
-      "published": "Mon, 28 Dec 2026 10:48:36 GMT",
-      "summary": "Storm Set to Batter US Northeast, Canceling Hundreds of Flights&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "US airlines banned from Cuban airspace after Trump\u2019s strike on country - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXI3VDl2UlpHMzBmWENzRTFDbEFsdk4xdWFQRHFOSnZKX2NvQzBLanphVFRrU2dCSFpYNl9XRm9rcE9XOGgwN2RzVlBfNzVOemR0RjZNTjBKMDFVaEVKZTdCbFVvSHBuVXRXTFNGWklBbTNvcmMzb3FwcGs4c1B1dVBxOGhEc191cmlkSHdMN2FoTENreFhSRWFtWC1lQQ?oc=5",
-      "published": "Mon, 28 Dec 2026 12:09:00 GMT",
-      "summary": "US airlines banned from Cuban airspace after Trump\u2019s strike on country&nbsp;&nbsp;The Independent",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Nor\u2019easter to explode in strength tonight as holiday travel nears final peak - CNN",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkoxWER4czM0SnBZZy1JX0Yxc2pkbjNGQ29MRGNlX19vN19MTXE0WnpyWDRNbTdWR2tsS2xtdl9TZ1BPVUJoUVcxbWtjMWhrUVlqdk1weld2UXVvS1g0QjhERm1HQm1OdzFLNVQ2b0hnV1pESkhScWlrZ1F0djVOSGU2d1VpRGRwVS1z?oc=5",
-      "published": "Sat, 26 Dec 2026 20:22:00 GMT",
-      "summary": "Nor\u2019easter to explode in strength tonight as holiday travel nears final peak&nbsp;&nbsp;CNN",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "A powerful nor'easter could disrupt flights Monday and Tuesday. Here's what to do if yours is delayed or canceled. - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcVFmZXN0NkZqbHpvQlRtRVFkYXNyOHVmMndGaXVFSHRUc0hTbURlSjQ5UlRlSEdpMlJnM2ZuRWg2eHI3YkNqZm9YeER4NG9pZmhkTHZ4WVVaelVwb2djanR4N0w5WkdPQW03bndGMGhOT1M2ZHRTak9RRExNNHM3WEIxZWRSWG1fSGd3RWJNSEREMHktOXpCVGZ4aWV3NFpYQk92N2Q4Q1FPUlQ3Zm4zMldjUXNzTXM4MU5SSjhLX3RBbXZNeWI1N0dHMm9EaTNpbmJuUnJvR2JZcmdHTXpyWV9nWHFwX0RvX1U5Rkx2aDR5V1M4Z21QRg?oc=5",
-      "published": "Sat, 26 Dec 2026 23:17:11 GMT",
-      "summary": "A powerful nor'easter could disrupt flights Monday and Tuesday. Here's what to do if yours is delayed or canceled.&nbsp;&nbsp;Yahoo",
+      "title": "Flight disruptions ripple across the Americas after US attack on Cuba - AP News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
+      "published": "Mon, 28 Dec 2026 20:11:00 GMT",
+      "summary": "Flight disruptions ripple across the Americas after US attack on Cuba&nbsp;&nbsp;AP NewsFAA Extends Cuba Flight Ban After US Strikes: What Travelers Should Know&nbsp;&nbsp;NewsweekAmerican Air suspends Cuba flights through the New Year after US strikes&nbsp;&nbsp;Reuters",
       "source": "Google News Travel"
     },
     {
@@ -98,24 +77,45 @@
       "source": "Google News Travel"
     },
     {
-      "title": "SFO travelers face 5-hour flight delays as staffing issues disrupt holiday travel - San Francisco Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVNKcFJpWDZqWHVIWmNodlpwNm1MZHc3clhZVE9LRHBYdFB2NFBRYzJmUnIxNzBXZFZVMllKRWhpT3JvY09qUXNvZ3JJS1ZaMnpCLUFWX2UtLWJRYmhRbDFPNk80b3M2aHpoZzJhNVg0LUVmcHZkdFFISURhWFZPTC1seEV0MEMy?oc=5",
-      "published": "Mon, 28 Dec 2026 01:34:22 GMT",
-      "summary": "SFO travelers face 5-hour flight delays as staffing issues disrupt holiday travel&nbsp;&nbsp;San Francisco Chronicle",
+      "title": "Delta flight lands safely after midair collision alert triggered in incident involving private jet - CNN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wRkozd2xXaGo2cy1KWEJ6bmg5TktXYUkwd3ZuaVJyOFZIZXZUMDZ1MHpITUxWOTFkWXllZW41VVlnc0p1X3hucnkzbHhodGpxMGpTTVo2MllYbjJUZ0pRQnR3M3JNVUprUTFaaHRTUll5aXZaZ28wZlh4aVpLbUE?oc=5",
+      "published": "Mon, 28 Dec 2026 12:52:36 GMT",
+      "summary": "Delta flight lands safely after midair collision alert triggered in incident involving private jet&nbsp;&nbsp;CNN",
       "source": "Google News Travel"
     },
     {
       "title": "US storm continues to disrupt holiday travel - BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5",
       "published": "Sat, 26 Dec 2026 15:12:08 GMT",
-      "summary": "US storm continues to disrupt holiday travel&nbsp;&nbsp;BBCHoliday travel plans disrupted as winter weather cancels thousands of flights&nbsp;&nbsp;WDRBThousands of flights disrupted, power cut due to US storms: The latest&nbsp;&nbsp;Al Jazeera",
+      "summary": "US storm continues to disrupt holiday travel&nbsp;&nbsp;BBC",
       "source": "Google News Travel"
     },
     {
-      "title": "Powerful nor\u2019easter threatens millions with flooding, heavy snow and damaging winds Monday - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
-      "published": "Sun, 27 Dec 2026 18:02:00 GMT",
-      "summary": "Powerful nor\u2019easter threatens millions with flooding, heavy snow and damaging winds Monday&nbsp;&nbsp;NBC News",
+      "title": "A powerful nor'easter could disrupt flights Monday and Tuesday. Here's what to do if yours is delayed or canceled. - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcVFmZXN0NkZqbHpvQlRtRVFkYXNyOHVmMndGaXVFSHRUc0hTbURlSjQ5UlRlSEdpMlJnM2ZuRWg2eHI3YkNqZm9YeER4NG9pZmhkTHZ4WVVaelVwb2djanR4N0w5WkdPQW03bndGMGhOT1M2ZHRTak9RRExNNHM3WEIxZWRSWG1fSGd3RWJNSEREMHktOXpCVGZ4aWV3NFpYQk92N2Q4Q1FPUlQ3Zm4zMldjUXNzTXM4MU5SSjhLX3RBbXZNeWI1N0dHMm9EaTNpbmJuUnJvR2JZcmdHTXpyWV9nWHFwX0RvX1U5Rkx2aDR5V1M4Z21QRg?oc=5",
+      "published": "Sat, 26 Dec 2026 23:17:11 GMT",
+      "summary": "A powerful nor'easter could disrupt flights Monday and Tuesday. Here's what to do if yours is delayed or canceled.&nbsp;&nbsp;Yahoo",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Nor'easter dumps over a foot of snow, and that's just the beginning - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmI3c2VhTkZwTE01U201QVE5eXpQZFk2WlpNV2twYndWc2Q3dHQ3cjJuRXZMd1ZUR0hzYU0yNGpCQzN0WHNuaVJhVUFYbzg5UHR4TzJPU2FBY2ZFMDBwcDhrYURPM2IyT3ViQW5udFVVRHZUVGJ0ay1kSS1OekVTeV82UlN6RDdEQnJUMUpRaU8wT0MxM0NUUFdvVU9uQmxINjljb0lpR09RY0NWb3pJ?oc=5",
+      "published": "Mon, 28 Dec 2026 23:40:00 GMT",
+      "summary": "Nor'easter dumps over a foot of snow, and that's just the beginning&nbsp;&nbsp;USA Today",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Security Alert: U.S. Embassy Beirut \u2013 December 27, 2026 - U.S. Embassy Beirut (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQnFMVmNkN295S3FnQU1EMF96QW1JbGJqeGw3cFlVMFJLcmVSYVIzdkcwUW5uRFVvNmhIVVdEVjRSZTFNWUxqSERMOHRRX3R6VVBJOUtiVERrUDRzXzVBeldCcE9MVG1nalk5YWRma0NrSUFTeFhnNWh6YnBJbHRSRm1B?oc=5",
+      "published": "Sun, 27 Dec 2026 17:32:29 GMT",
+      "summary": "Security Alert: U.S. Embassy Beirut \u2013 December 27, 2026&nbsp;&nbsp;U.S. Embassy Beirut (.gov)",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "U.S. Exceeds 1,100 Flight Cancellations Monday Amid Storms, Cuba Strikes - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTFKb280ck5LbDZUbF9ZdmwtUDkyN0ExTllXLTJiMmZJNVFkYXlrVVZZc2RDd1JYZXVzLTJOZ2w1T1lBamZIb2ZIZV9mOHJjWW5EWlFpTjFDREx5ZW5pN2h5cVo1VWNSVHJTVHg2ell6c3RVelR6Ui0xNXE1Zy1QNlNCaVltRVVFUFlaSHYwSUplZFFuejQ4SWVEcVQ2c2s0ajVoSWVTQzBKQmRNZlZ2SURQeHIzXzlFa1F3TnR3?oc=5",
+      "published": "Mon, 28 Dec 2026 21:33:23 GMT",
+      "summary": "U.S. Exceeds 1,100 Flight Cancellations Monday Amid Storms, Cuba Strikes&nbsp;&nbsp;Forbes",
       "source": "Google News Travel"
     }
   ]
