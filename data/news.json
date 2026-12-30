@@ -1,11 +1,18 @@
 {
-  "last_updated": "2026-12-30T11:25:14.917874+00:00",
+  "last_updated": "2026-12-30T18:50:18.943537+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Starlink Is the Selling Point Airlines Are Fighting Over in 2027",
+      "link": "https://skift.com/2026/12/30/in-flight-wi-fi-is-airlines-new-battleground-in-2027/",
+      "published": "Wed, 30 Dec 2026 13:00:00 +0000",
+      "summary": "U.S. passengers now check whether a flight has fast Wi-Fi before they book. Airlines that finish Starlink and Amazon Leo installations first expect to win customers in 2027.",
+      "source": "Skift"
+    },
     {
       "title": "India\u2019s 2026 Hotel Signings Still Have to Turn Into Openings",
       "link": "https://skift.com/2026/12/30/indias-2026-hotel-signings-still-have-to-turn-into-openings/",
@@ -56,11 +63,11 @@
       "source": "Skift"
     },
     {
-      "title": "The Future Luxury Flagship: the Relationship Between Guest and Host",
-      "link": "https://skift.com/2026/12/24/the-future-luxury-flagship-the-relationship-between-guest-and-host/",
-      "published": "Thu, 24 Dec 2026 10:34:00 +0000",
-      "summary": "Luxury travel businesses invest heavily in acquiring and retaining high-value guests. There\u2019s a largely untapped commercial opportunity in extending those relationships beyond the experiences they provide themselves.",
-      "source": "Skift"
+      "title": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans' - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGtoN0FqdXdfaFRCRnQ0ZGxIcWgwTFRkZXoyR09mX0gzTl8xU19QaFZRMVZObElidHhFTXhPUkRsMGszS2lXeUVhWUpaZ1d2aFlsUFpIamljUEpJM0ViSklWUGhGVjV0dzB3OWhicnBrU3NzU21aMG81WTZfdW5MNFBTb1RjeVBmRE92anY4ZEU5U2d0NHVfLVlHVEt2UXBBQVJzM3BlOGJ0UUxHazlmLUln0gG3AUFVX3lxTE9lU214RjJtWWdnZ3YtMDFBM1JtOFRzcEFNa3dDOTEtWWpZN1ZkMDc0ZjhHdHZrcGZhZ2t5WVNWMDBwblVjYW1fR2FFUzFBX1gwVl83RTlXZ3NUUnVUd3RCTk9lMFZxaERzVmZlVDhUSXF3NlV6MldHUExrdHhqb2h0b0xQUDEzX0xPNlAxNTh1N201ZHdxaUtlNkpEcjFhV0dSM19DUXNpMTJqOXJ1RDIyMHRZWlNROA?oc=5",
+      "published": "Wed, 30 Dec 2026 17:23:54 GMT",
+      "summary": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans'&nbsp;&nbsp;Fox News",
+      "source": "Google News Travel"
     },
     {
       "title": "American Air suspends Cuba flights through the New Year after US strikes - Reuters",
@@ -70,17 +77,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "US narrows flight restrictions over Cuba. What that means for you - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbE1oallNWmwzZmE3bXo4QlVZaW8zaEVJTU9VQjhLZDhWdnpxXzFlZVFzNUVOcVRacDJQMDRPazRWd2pFWXh4bzJBNG5FRUZIaU9UcXQ0VE54X040NGo3b05vVGQ3Rks0aXFHdHJ2ZnlkdlBSQlJTb25mU0tSYzZrWU0xelpOaW9jc3hYbW5NMHJLTno4WFU2SktB?oc=5",
-      "published": "Tue, 29 Dec 2026 22:38:00 GMT",
-      "summary": "US narrows flight restrictions over Cuba. What that means for you&nbsp;&nbsp;USA TodayHow The U.S. Strikes On Cuba Are Disrupting Caribbean Travel&nbsp;&nbsp;ForbesFlight disruptions ripple across the Americas after US attack on Cuba&nbsp;&nbsp;ABC News - Breaking News, Latest Ne",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "A powerful nor'easter is disrupting thousands of flights. Here's what to do if yours is delayed or canceled. - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQkM3YXYzNnN6Q25RTGt0M0UtWFY2b3dBa0hZYjNGSWFKMEowSDhjdkhSVG9fWVdVT0tHVEtFZDJwWER2UUd2Zl9ZRmRhQnRYXzlJSlp1Q1FRWUlSd05hSjVMZm1MaXBOeVRsd1ctODF4RTRVVUJMRUx3Z085TjRfZHdDXzBjLVpzeFJwM0RMUlpteFR0R3EwU29xcG0yM1pic3gyM1d6TWk4bTZ3cGxtVnozNE5iN1JiR0wzbGZIRHNSSV9HYjBPTFRzRnJhQVNYOE1sWlo0TU1nNHNsTkV3Y2hXMzI0Wi1faFM4OVBKN3M?oc=5",
-      "published": "Mon, 28 Dec 2026 19:22:36 GMT",
-      "summary": "A powerful nor'easter is disrupting thousands of flights. Here's what to do if yours is delayed or canceled.&nbsp;&nbsp;Yahoo",
+      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+      "published": "Tue, 29 Dec 2026 11:45:00 GMT",
+      "summary": "FAA eases Cuba airspace restrictions for US airlines after military strikes&nbsp;&nbsp;ReutersFlight disruptions ripple across Americas after U.S. attack on Cuba&nbsp;&nbsp;PBSUS narrows flight restrictions over Cuba. What that means for you&nbsp;&nbsp;USA Today",
       "source": "Google News Travel"
     },
     {
@@ -88,6 +88,13 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0xsX0FoOVNtaVFXWFdzc1IxZWRIMTVUdTdBZW55RVl0ZElIOFFpcTdXcGw1OW1PYjM4bFpBWlVUdmR0Y0FIcXQ1R2tVUmpMUWtha3JBajEzN09KemxHSGtyN19EVkZydFF0bnhERzBGTWZRTnZqMjIwWnNoLWFwR1ZwZl9DS09kRVZSWGxn?oc=5",
       "published": "Tue, 29 Dec 2026 15:57:20 GMT",
       "summary": "Security Alert: U.S. Mission to Saudi Arabia \u2013 December 29, 2026&nbsp;&nbsp;U.S. Embassy & Consulates in Saudi Arabia (.gov)",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWpOX1dRUTc3QWFadUJHV1k3QktLMW5zUVE2OVhRdGRiMTdwWjVIUktQeUh2Vm1HVmkzZ2FZNHIzTWNRdHNRclhoV0Ztb0lsQnFrNU9KNjBxSFNTUnFJRHZZdGRveXhLV2NCUlJ6NGk1RjBIWkc5UWR1RlZDNTlndldFV2J1N0JqWGNsZlk0cFZVOWdUNU9RY3R1dFlTY0I2?oc=5",
+      "published": "Wed, 30 Dec 2026 13:02:00 GMT",
+      "summary": "\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes&nbsp;&nbsp;Yahoo",
       "source": "Google News Travel"
     },
     {
@@ -105,17 +112,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Powerful nor\u2019easter threatens millions with flooding, heavy snow and damaging winds Monday - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
-      "published": "Sun, 27 Dec 2026 18:02:00 GMT",
-      "summary": "Powerful nor\u2019easter threatens millions with flooding, heavy snow and damaging winds Monday&nbsp;&nbsp;NBC News",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Miami-Cuba flights canceled after US airstrikes as Caribbean travelers face delays - Caribbean National Weekly",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejd2TldKT0lzYW1zeDRWdjY5SWNKeE9MenZ5dXNOc28zdzNrMmdpci15YU01NzIyNHRGR1ktcERIelJ0c2JNY2Nuek1SUEtVM0NJZzFtWENha21RVDVycjliV0c3R1RUdXVQSTkzaHJSS0NPV0pQV1JFc01mZEpDa29DMDJtSnZHUmI3bUFMT3V4SkRWZzZnemlJLWJiNWJjbXp4TjlJWklmWHJ6VVQ3dEE3MVNVZU1KMFRoSVA2YzJwZWdDbUFv?oc=5",
-      "published": "Mon, 28 Dec 2026 20:04:06 GMT",
-      "summary": "Miami-Cuba flights canceled after US airstrikes as Caribbean travelers face delays&nbsp;&nbsp;Caribbean National Weekly",
+      "title": "Over 1,821 flights delayed, 222 canceled amid widespread U.S. travel disruptions - LehighValleyLive.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWwxNVhIWEsyaTdFcDc5Y2Etd0FGaG0wS2ZNMmlERnVsN0d4MFE2S3pPQnJfQmppZXpiRFNkaFBic1lGZzZzY0VPUUw4MWU5bmNTMzhISHJuSlhxMHB2ZHNUTHp5RW9IZ1k4Sk5WUldvMFZ1a09zY25DcWRKWldyUkRSMGJYTjdnMHppX2ZRUlpac0c1aHlqbXg4X1NZYVRHd3QwbGNkRzNtZWxma2QweklSczVVQXNiWU1FcERTZGlldWhRWnc?oc=5",
+      "published": "Wed, 30 Dec 2026 14:50:00 GMT",
+      "summary": "Over 1,821 flights delayed, 222 canceled amid widespread U.S. travel disruptions&nbsp;&nbsp;LehighValleyLive.com",
       "source": "Google News Travel"
     }
   ]

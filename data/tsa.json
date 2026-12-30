@@ -1,7 +1,12 @@
 {
-  "last_updated": "2026-12-30T11:25:12.984197+00:00",
+  "last_updated": "2026-12-30T18:50:17.278603+00:00",
   "source": "TSA Checkpoint Travel Numbers",
   "records": [
+    {
+      "date": "12/29/2026",
+      "travelers_current": "2744738",
+      "travelers_prior": "2811757"
+    },
     {
       "date": "12/28/2026",
       "travelers_current": "2651487",
@@ -146,11 +151,6 @@
       "date": "11/30/2026",
       "travelers_current": "2726902",
       "travelers_prior": "3134613"
-    },
-    {
-      "date": "11/29/2026",
-      "travelers_current": "3043874",
-      "travelers_prior": "2696816"
     }
   ]
 }
