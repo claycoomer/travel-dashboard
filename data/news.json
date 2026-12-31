@@ -1,11 +1,25 @@
 {
-  "last_updated": "2026-12-31T11:43:50.811989+00:00",
+  "last_updated": "2026-12-31T19:12:59.384312+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "Five Things I Learned From Skift Research in 2026",
+      "link": "https://skift.com/2026/12/31/five-things-i-learned-from-skift-research-in-2026/",
+      "published": "Thu, 31 Dec 2026 13:10:32 +0000",
+      "summary": "Travelers love travel more than anything else they spend on, but in 2026 they rarely did it the way the industry assumed. They kept researching after booking, skipped return visits to places they loved and, in Gen Z&apos;s case, picked the destination last.",
+      "source": "Skift"
+    },
+    {
+      "title": "Where International Travelers Are Going Instead of the U.S.",
+      "link": "https://skift.com/2026/12/31/where-international-travelers-are-going-instead-of-the-u-s/",
+      "published": "Thu, 31 Dec 2026 13:00:00 +0000",
+      "summary": "The U.S. is losing international travelers. Industry leaders have ambitious plans for recovery, but the nation faces tough competition from Japan and other destinations.",
+      "source": "Skift"
+    },
     {
       "title": "Inside Ixigo\u2019s Yatra Deal and the $18 Million Holdback",
       "link": "https://skift.com/2026/12/30/inside-ixigos-yatra-deal-and-the-18-million-holdback/",
@@ -49,38 +63,24 @@
       "source": "Skift"
     },
     {
-      "title": "What a Year of War and Sky-High Costs Revealed About Air Travel",
-      "link": "https://skift.com/2026/12/28/what-a-year-of-war-and-sky-high-costs-revealed-about-air-travel/",
-      "published": "Mon, 28 Dec 2026 13:00:00 +0000",
-      "summary": "Airlines got through 2026 on higher fares rather than more passengers, with a relative scarcity of seats doing much of the work.",
-      "source": "Skift"
-    },
-    {
-      "title": "5 Dilemmas Facing Luxury Hotel Companies in 2027",
-      "link": "https://skift.com/2026/12/26/5-dilemmas-facing-luxury-hotel-companies-in-2027/",
-      "published": "Sat, 26 Dec 2026 09:00:00 +0000",
-      "summary": "Luxury hotel groups want to grow without compromising their brands\u2019 exclusivity or pricing power. The choices in 2026 on brands, ownership, revenue, and AI set up five dilemmas for 2027.",
-      "source": "Skift"
-    },
-    {
-      "title": "\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes - CNN",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEswMEswd0pTb2t2VTJCbVdSRlRpbDlKdUVpdXpERmRHUkg1NnBHbU5Ma1ZSMGxKRGdvSllRSFRvVFNDS3BBM21aT05mTFdhWkIwN2EzRl9EQVB0NjNqdEJ0dW9yZGstZXdob0JxYm9DNEdXbkFLZ0J0NlhTLXdvdWs3SjJtSXc?oc=5",
-      "published": "Wed, 30 Dec 2026 07:29:54 GMT",
-      "summary": "\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes&nbsp;&nbsp;CNNUS narrows flight restrictions over Cuba. What that means for you&nbsp;&nbsp;USA TodayHow The U.S. Strikes On Cuba Are Disrupting Caribbean Travel&nbsp;&nbsp;ForbesFlight disrup",
+      "title": "US State Department issues rare regional warning for Caribbean after Cuba attack - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYk5NM1VDR2Y2dnUzczl5bGJJeWZKTDV0ZTJtZVp1eEhUMkFtVTNPNkNpbWgxVldaWnFpSXhwVFcyUVpCbU1aYU9VR1hTekhiVnBtWTFqcmRqNXZ2R3VVSk9naldjaHdTNXVtQXpfSlJPMHRfQ0RzZEtJazVCOTMyY3ZsM0U4UFJXVWJjbXRXQjZ2cWxPNGg3SkQ5Y2VWZExaVWc?oc=5",
+      "published": "Thu, 31 Dec 2026 16:42:45 GMT",
+      "summary": "US State Department issues rare regional warning for Caribbean after Cuba attack&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes&nbsp;&nbsp;CNNAmericans should consider leaving Cub",
       "source": "Google News Travel"
     },
     {
-      "title": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans' - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGtoN0FqdXdfaFRCRnQ0ZGxIcWgwTFRkZXoyR09mX0gzTl8xU19QaFZRMVZObElidHhFTXhPUkRsMGszS2lXeUVhWUpaZ1d2aFlsUFpIamljUEpJM0ViSklWUGhGVjV0dzB3OWhicnBrU3NzU21aMG81WTZfdW5MNFBTb1RjeVBmRE92anY4ZEU5U2d0NHVfLVlHVEt2UXBBQVJzM3BlOGJ0UUxHazlmLUln0gG3AUFVX3lxTE9lU214RjJtWWdnZ3YtMDFBM1JtOFRzcEFNa3dDOTEtWWpZN1ZkMDc0ZjhHdHZrcGZhZ2t5WVNWMDBwblVjYW1fR2FFUzFBX1gwVl83RTlXZ3NUUnVUd3RCTk9lMFZxaERzVmZlVDhUSXF3NlV6MldHUExrdHhqb2h0b0xQUDEzX0xPNlAxNTh1N201ZHdxaUtlNkpEcjFhV0dSM19DUXNpMTJqOXJ1RDIyMHRZWlNROA?oc=5",
-      "published": "Wed, 30 Dec 2026 17:23:54 GMT",
-      "summary": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans'&nbsp;&nbsp;Fox News",
+      "title": "A Utah couple went to Cuba to learn about life there. U.S. airstrikes left them stranded. - The Salt Lake Tribune",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wSVdiSzVFaEdhZ2ZrLVRWYTVibEw4VDFtRjRXWVFaNUVqOXNjQkMtN1VWd003YXZEcVJScEpsbEhZRklTUVNnMGtIQzk5ejFHcG9uN3lSOWhMTU1CaUxxYXlBTHhnbVJEUDFqeUY2dTBoLVhTdDROb3dQaw?oc=5",
+      "published": "Thu, 31 Dec 2026 13:03:22 GMT",
+      "summary": "A Utah couple went to Cuba to learn about life there. U.S. airstrikes left them stranded.&nbsp;&nbsp;The Salt Lake Tribune",
       "source": "Google News Travel"
     },
     {
-      "title": "Cuba airspace ban stretches into day 3, disrupting Florida flights - The Palm Beach Post",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRuX1NRdW5EOHFJelRVSkJ1NGZLdW55STJaLTF4VFBQZDhhUkwxSXpwdzNJQV85dlkyUDY0Ump1STdIVDcwTTh0eS1VUFNkNkNpYzUtUEdFQUZsU2E3S3lEVy1sQzhpNFNxbVNhVzVndi1lS09SRUpkV2dUdEdjUzg3c2pGT3JTSnRmN1Y3T29xeEZfTzdOdmt5ZnotRTR1dHA1bUIybGl4UWtOOE8wWUlVZk50X1VWeS1FSWN6UlF4MThXV0hPRld5YWJwZw?oc=5",
-      "published": "Wed, 30 Dec 2026 19:02:00 GMT",
-      "summary": "Cuba airspace ban stretches into day 3, disrupting Florida flights&nbsp;&nbsp;The Palm Beach Post",
+      "title": "FAA narrows flight ban over Cuba. Any Florida flight cancellations today? - The Palm Beach Post",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUk9QMGRORHE5TDFQeEFrc2lUYzFzMjJzdzFhLUE2dmNRblAzT1VFVl9xaUgtMkJxXzdtOXdacGZoSUZvVjRMNThSbmhxdW91b3NfczBJWFloUDNReWlzaFZRMFpUX1pwamZvcWg5VUxVb2xwTXUtdGo5YXcwY3c1NHRKdHQ2bGJUWVF6NHFUMl85ZnV4bDd3UjRwenY0M0plTmJxWVNOcjRpcTdtTFB1U1pTcGVESy1lbGRCSTFR?oc=5",
+      "published": "Thu, 31 Dec 2026 12:32:00 GMT",
+      "summary": "FAA narrows flight ban over Cuba. Any Florida flight cancellations today?&nbsp;&nbsp;The Palm Beach Post",
       "source": "Google News Travel"
     },
     {
@@ -91,13 +91,6 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Flight disruptions ripple across the Americas after US attack on Cuba - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNclZKc3p3VGpDXzhNUUlmR2h1WlQzZGEwZmZ1LURNM1llTXg3c1JNZ2l0X1ZBY0FYa3ZwOHd6NlZteFJvcDdONGk2T3NYTzAwTkdtaFRLa0RkX2x2MVlaVHRRcTJiOUNKaEFSU2o3cURYVEZ4cnpsVnQteTlzWTR3RGIyYWNYUFB0RG1DOTUtVkg1eU9YdjZlUGlrY096QjM1cmNyZTBla9IBrAFBVV95cUxOVTVldEVtZGM0UEtoeTRBTkt4bkZtS2Y0ZldObDVrUzdvam5uYndNak1QS1BKbmdYcTNlT2UzLUkzMXNiWVhzdnlwWThZQnd6a2EwVUg3elRvWWRnd2Y3dHZWd0xEX2N6SWl0NkE4TnVacF9iRzF3X21BYWpyQXpucnlJemdrak1GdUR1N3BLb21vRk9tMjFsR1M1RW9VdjhhSHJwMEhwX0ZNQTdX?oc=5",
-      "published": "Tue, 29 Dec 2026 07:56:10 GMT",
-      "summary": "Flight disruptions ripple across the Americas after US attack on Cuba&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
-      "source": "Google News Travel"
-    },
-    {
       "title": "US storm continues to disrupt holiday travel - BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5",
       "published": "Sat, 26 Dec 2026 15:12:08 GMT",
@@ -105,17 +98,24 @@
       "source": "Google News Travel"
     },
     {
-      "title": "American Airlines cancels more Jamaica-US flights amid Cuban airspace disruption - Jamaica Gleaner",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1k1QWhlbnZBUDA3bHJJSktTX3BwTHVmTGdta0VXeFA1OW5PdHFNX2FSZG1scHFNanl0NnpvQ3hPMFRfUTQwZTlhZ0w3b3hHeVc4M1o0VFVSajhRRDY2REJWZzhob1l0TjF4b1ZfU3pORk92RnNzX0VWUWFIT1cyU1M5OUJ2UDJDem5DaVBfRGpaZndWTHhkaTl6cUhUT2prd2lHeHVXanF0SXNna3VCUHB3cVE5SG9ER0E?oc=5",
-      "published": "Tue, 29 Dec 2026 17:21:02 GMT",
-      "summary": "American Airlines cancels more Jamaica-US flights amid Cuban airspace disruption&nbsp;&nbsp;Jamaica Gleaner",
-      "source": "Google News Travel"
-    },
-    {
       "title": "Boston 25 News. . \u2708\ufe0f Flying home for Christmas? A powerful storm could throw your travel plans off course. Airlines are already offering waivers as millions prepare to fly. - Facebook",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1dnY2hyblJoLVgtY3RGUEk2NW43eUd4RzRwVVZMSWV6VUV4a1hEVEtrTWRRd1Znc3F6aVBzSHR4QUtPQU5vSkFkRmkzaTV0X1JreHpsb19lZ2hYOUVpVVFXYk13OFFzQzFaLVZKV3dLNW0tVDY3b0kwM2s3cFcwNGh1QzB0MmhIQ2tKYmtNSTIta3FMU09hTFFXRkREYXpUcGhvNERnNTR6T1BDcy05aGtWX1g?oc=5",
       "published": "Tue, 22 Dec 2026 16:53:35 GMT",
       "summary": "Boston 25 News. . \u2708\ufe0f Flying home for Christmas? A powerful storm could throw your travel plans off course. Airlines are already offering waivers as millions prepare to fly.&nbsp;&nbsp;Facebook",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "NOTAM: FAA restricts flights over Cuba as airlines cancel and reroute Caribbean services - AgroLatam",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTk0zOXV5UzBNd3BTVWRvWC12Zm5QbEdaU1VndGhNdV9BeUt0S2ZKS0tpOGZleTRLaFNUcG55Um1TLWZhZlFENEpna0FXV0dfcjVJTFloMTVfbVpQTjhJcG0tLXozZVlOYmdVbndtZFBrTnRBQWNiN2JiLTBnZ21ienQwWFVUblBkQWgyeXhsNWNtSjBoNUhreU9mU0lOT2tUdy1ONmlubHl2WkVHTVJDRGhTZkN0M2FTSnBjVlFlWWpDUi1SR0VCRlFjNA?oc=5",
+      "published": "Mon, 28 Dec 2026 19:02:16 GMT",
+      "summary": "NOTAM: FAA restricts flights over Cuba as airlines cancel and reroute Caribbean services&nbsp;&nbsp;AgroLatam",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say - CBC",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3eDJlUmNHYS1VTVQ3Ql95dHBMd25XbmNrWlJPSmIwLTNhcTg1N2dQS2VHMWdGbUd2OS00aVN6a19tN2gyMFByblhJemp2NVBXUkhBSTZVQ3RuX2p2UndUQnlyYk5IMnFpelp5YjFDTHEyUUhYQWxHUjMwMVg?oc=5",
+      "published": "Mon, 28 Dec 2026 19:48:43 GMT",
+      "summary": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say&nbsp;&nbsp;CBC",
       "source": "Google News Travel"
     }
   ]
