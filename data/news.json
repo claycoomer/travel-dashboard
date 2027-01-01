@@ -1,11 +1,18 @@
 {
-  "last_updated": "2027-01-01T01:00:17.489107+00:00",
+  "last_updated": "2027-01-01T11:57:15.675883+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "How Residents, Airline Hubs and State Money Kept Gulf Tourism Afloat in 2026",
+      "link": "https://skift.com/2027/01/01/how-residents-airline-hubs-and-state-money-kept-gulf-tourism-afloat-in-2026/",
+      "published": "Fri, 01 Jan 2027 06:01:00 +0000",
+      "summary": "Gulf tourism got through 2026 without collapsing, but not without damage: hotel rates and profits fell sharply even where rooms stayed full. No Gulf hotel market is expected to regain its 2025 occupancy in 2027, and the pace of recovery depends on the conflict, not the region\u2019s a",
+      "source": "Skift"
+    },
     {
       "title": "Five Things I Learned From Skift Research in 2026",
       "link": "https://skift.com/2026/12/31/five-things-i-learned-from-skift-research-in-2026/",
@@ -56,17 +63,10 @@
       "source": "Skift"
     },
     {
-      "title": "U.S. Strikes on Cuba Disrupt Flights Across the Caribbean",
-      "link": "https://skift.com/2026/12/28/u-s-strikes-on-cuba-disrupt-flights-to-jamaica-mexico-and-venezuela/",
-      "published": "Mon, 28 Dec 2026 13:40:40 +0000",
-      "summary": "Tourism to Cuba has collapsed. Yet the island remains central to Caribbean aviation, even for airlines that don\u2019t fly to Havana.",
-      "source": "Skift"
-    },
-    {
       "title": "US State Department issues rare regional warning for Caribbean after Cuba attack - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYk5NM1VDR2Y2dnUzczl5bGJJeWZKTDV0ZTJtZVp1eEhUMkFtVTNPNkNpbWgxVldaWnFpSXhwVFcyUVpCbU1aYU9VR1hTekhiVnBtWTFqcmRqNXZ2R3VVSk9naldjaHdTNXVtQXpfSlJPMHRfQ0RzZEtJazVCOTMyY3ZsM0U4UFJXVWJjbXRXQjZ2cWxPNGg3SkQ5Y2VWZExaVWfSAacBQVVfeXFMUGllR09LcTZReEl3b0hVLWhyUDRJQktFcnBpckF1U1o2bHVHVm9LQTgyalhWQzRwVFkyLUtrZWV6RzlhVHI4Mlk2QXZxVGxyWkdPSTU2SzdMaWwxejhWbFZwZGIzVTdZSGJnUEwtLW55MUV5QkZSMy1JWGZXUS0taGtuWVRoNG1IU0hBOTNZd08xMzRQajdhZkdiVERzZnBRZmZDODljQVk?oc=5",
       "published": "Thu, 31 Dec 2026 16:46:16 GMT",
-      "summary": "US State Department issues rare regional warning for Caribbean after Cuba attack&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes&nbsp;&nbsp;CNNUS narrows flight restrictions over C",
+      "summary": "US State Department issues rare regional warning for Caribbean after Cuba attack&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes&nbsp;&nbsp;CNNAmericans should consider leaving Cub",
       "source": "Google News Travel"
     },
     {
@@ -77,10 +77,10 @@
       "source": "Google News Travel"
     },
     {
-      "title": "FAA narrows flight ban over Cuba. Any Florida flight cancellations today? - The Palm Beach Post",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUk9QMGRORHE5TDFQeEFrc2lUYzFzMjJzdzFhLUE2dmNRblAzT1VFVl9xaUgtMkJxXzdtOXdacGZoSUZvVjRMNThSbmhxdW91b3NfczBJWFloUDNReWlzaFZRMFpUX1pwamZvcWg5VUxVb2xwTXUtdGo5YXcwY3c1NHRKdHQ2bGJUWVF6NHFUMl85ZnV4bDd3UjRwenY0M0plTmJxWVNOcjRpcTdtTFB1U1pTcGVESy1lbGRCSTFR?oc=5",
-      "published": "Thu, 31 Dec 2026 12:32:00 GMT",
-      "summary": "FAA narrows flight ban over Cuba. Any Florida flight cancellations today?&nbsp;&nbsp;The Palm Beach Post",
+      "title": "Is it safe to travel to the Caribbean? What the State Department's security alert after the Cuba strike says - Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmYyWlE3MFBsTFBNY3U2cVNYeTc0QzB0ZW81eWEyb2xtTGsxYXRqWlpwbnVmMndsSldoVlBPaTc4aFB5eEN6MDVCbTJkcm9JZy15aVR5bVk1dHZjT0lSMmt5SER5SElyT1FsS252RmNIUEphNkYyX0ZjV2dIODFDb2JSM3NWLV9vOW5ZeDdxSEE1bllfUlRQWWdRSzFrLVZWblgwTUE4NmpaR29MYURQOGg2NVdBUQ?oc=5",
+      "published": "Fri, 01 Jan 2027 01:29:00 GMT",
+      "summary": "Is it safe to travel to the Caribbean? What the State Department's security alert after the Cuba strike says&nbsp;&nbsp;Nacionale",
       "source": "Google News Travel"
     },
     {
@@ -88,6 +88,20 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM1VQNmJfN0FsNHRLalY2aHMyMHNkU0VxWmcweGZNbnZ1ZUhaU0p2Q1F0UUMzdUlvLVA5MjhHcGxUU1lySkJEVk9lbjNBb1Z2T1RmWW9HRjR0X09tMHV0YWlKUDNjbWVJYUczRnRkRDRHTnVzeld2RW9rcjJMbjhENC1ja0FiRVVMeGhEcF9VbVA5Ti1oaVlPTVI3bC1OSWV4R0ozck83LWRRNm5mTEV1SXVoanplWVdEa2dHb3Frcw?oc=5",
       "published": "Tue, 29 Dec 2026 18:50:15 GMT",
       "summary": "Travel disruptions are spreading beyond Cuba following U.S. strikes. Here\u2019s what to know&nbsp;&nbsp;Fast Company",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "FAA narrows flight ban over Cuba. Any Florida flight cancellations today? - The Palm Beach Post",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUk9QMGRORHE5TDFQeEFrc2lUYzFzMjJzdzFhLUE2dmNRblAzT1VFVl9xaUgtMkJxXzdtOXdacGZoSUZvVjRMNThSbmhxdW91b3NfczBJWFloUDNReWlzaFZRMFpUX1pwamZvcWg5VUxVb2xwTXUtdGo5YXcwY3c1NHRKdHQ2bGJUWVF6NHFUMl85ZnV4bDd3UjRwenY0M0plTmJxWVNOcjRpcTdtTFB1U1pTcGVESy1lbGRCSTFR?oc=5",
+      "published": "Thu, 31 Dec 2026 12:32:00 GMT",
+      "summary": "FAA narrows flight ban over Cuba. Any Florida flight cancellations today?&nbsp;&nbsp;The Palm Beach Post",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "US narrows flight restrictions over Cuba. What that means for you - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbE1oallNWmwzZmE3bXo4QlVZaW8zaEVJTU9VQjhLZDhWdnpxXzFlZVFzNUVOcVRacDJQMDRPazRWd2pFWXh4bzJBNG5FRUZIaU9UcXQ0VE54X040NGo3b05vVGQ3Rks0aXFHdHJ2ZnlkdlBSQlJTb25mU0tSYzZrWU0xelpOaW9jc3hYbW5NMHJLTno4WFU2SktB?oc=5",
+      "published": "Tue, 29 Dec 2026 22:38:00 GMT",
+      "summary": "US narrows flight restrictions over Cuba. What that means for you&nbsp;&nbsp;USA Today",
       "source": "Google News Travel"
     },
     {
@@ -102,20 +116,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5",
       "published": "Sat, 26 Dec 2026 15:12:08 GMT",
       "summary": "US storm continues to disrupt holiday travel&nbsp;&nbsp;BBC",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "Boston 25 News. . \u2708\ufe0f Flying home for Christmas? A powerful storm could throw your travel plans off course. Airlines are already offering waivers as millions prepare to fly. - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1dnY2hyblJoLVgtY3RGUEk2NW43eUd4RzRwVVZMSWV6VUV4a1hEVEtrTWRRd1Znc3F6aVBzSHR4QUtPQU5vSkFkRmkzaTV0X1JreHpsb19lZ2hYOUVpVVFXYk13OFFzQzFaLVZKV3dLNW0tVDY3b0kwM2s3cFcwNGh1QzB0MmhIQ2tKYmtNSTIta3FMU09hTFFXRkREYXpUcGhvNERnNTR6T1BDcy05aGtWX1g?oc=5",
-      "published": "Tue, 22 Dec 2026 16:53:35 GMT",
-      "summary": "Boston 25 News. . \u2708\ufe0f Flying home for Christmas? A powerful storm could throw your travel plans off course. Airlines are already offering waivers as millions prepare to fly.&nbsp;&nbsp;Facebook",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "NOTAM: FAA Restricts Cuba Flights After US Military Strike - AgroLatam",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjVmX0x0UjBIdG9icmRmUEc3aVA5c2JfemRuaTV5UGgwaGtSckNSNUJLc0RXRmxMcTVFSWE3aGtKdWNGU3JzNkJLSG05dXh5QjloY1RJRURWb1JXbEhtOU9FalBLT1dlYWVjOTdNZEJhY0hnaS0xWGttZlhpdWVidWNjV21PZS1MNl9tcXVmZmtYYlRQd2RGSlQtM2JlMmRtM01UN2tRLUpjTDU2MGFZWkxtZHY5Mndaa1E?oc=5",
-      "published": "Mon, 28 Dec 2026 19:02:22 GMT",
-      "summary": "NOTAM: FAA Restricts Cuba Flights After US Military Strike&nbsp;&nbsp;AgroLatam",
       "source": "Google News Travel"
     }
   ]
