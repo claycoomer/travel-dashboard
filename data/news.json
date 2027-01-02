@@ -1,11 +1,18 @@
 {
-  "last_updated": "2027-01-01T19:22:07.754996+00:00",
+  "last_updated": "2027-01-02T00:58:19.211307+00:00",
   "sources": [
     "Skift",
     "Google News Travel",
     "Travel Weekly"
   ],
   "items": [
+    {
+      "title": "How I Discovered the Strange Economics of Weightlessness, 15 Years Into Skift",
+      "link": "https://skift.com/2027/01/01/how-i-discovered-the-strange-economics-of-weightlessness-15-years-into-skift/",
+      "published": "Fri, 01 Jan 2027 21:19:55 +0000",
+      "summary": "Fifteen years into Skift, I\u2019d like to spend more of 2027 thinking about the creative possibilities of travel. I suspect a lot of those possibilities lie well outside the confines of what we know as the travel industry.",
+      "source": "Skift"
+    },
     {
       "title": "U.S. Hotels Face a Profit Squeeze in 2027 Despite More Business Travelers",
       "link": "https://skift.com/2027/01/01/u-s-hotels-face-a-profit-squeeze-in-2027-despite-more-business-travelers/",
@@ -56,24 +63,17 @@
       "source": "Skift"
     },
     {
-      "title": "Inside Ted Turner Reserves\u2019 Unprecedented Bet on Conservation Hospitality",
-      "link": "https://skift.com/2026/12/29/inside-ted-turner-reserves-unprecedented-bet-on-conservation-hospitality/",
-      "published": "Tue, 29 Dec 2026 14:00:00 +0000",
-      "summary": "As New Mexico moves to acquire the 330,000-acre Armendaris Ranch for public conservation, the post-Ted Turner era is revealing a two-track blueprint \u2014 pairing public land handoffs with a high-margin luxury hospitality engine at Vermejo.",
-      "source": "Skift"
+      "title": "Fort Lauderdale airport shuts down after aircraft incident, passengers evacuated - WPEC",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXM3WXR5TVZGMnhMYTVwWHNwZno0a1RoUkFyNjBKMGM5QWt2NHRyemdLdENaaXFiVXNtOVN3b1NIaDhFcEJjTm1NVDhUYnpOQ1NTNV9CVW91TXM1cG1rMGl0ak5rRHdEZ0FhZDFRcTN0WExGRW9WN3pPdmZ2THROcVlKQml4bGxmM2lZVmR6YXJzQUo1cTVmMGxCS0dKcHFwRWtTLUI5MG9OZ05i?oc=5",
+      "published": "Fri, 01 Jan 2027 22:40:01 GMT",
+      "summary": "Fort Lauderdale airport shuts down after aircraft incident, passengers evacuated&nbsp;&nbsp;WPEC",
+      "source": "Google News Travel"
     },
     {
       "title": "US airlines prepare to resume Cuba flights - USA Today",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWFA2M0dLRWtFTEhFOTh5Q0NTODJrT0RvRDc1QVU3LTMza29kc3lGY2hvbEhjZTBERWtPZ1pFRmJyalpyaTRVLWZ4QVpLeGdVUHZyRmVXd2ViSFhLMV9hcGZZSHBLZ3U3Nm5RVTZIWjJXY2pqcDliNlItSzNRSVBVV3p5UFo2Q2lJMlRHSGVHVXprZ1o2b19ueC1xSHVMaF9UaEhYYkFR?oc=5",
       "published": "Fri, 01 Jan 2027 19:07:00 GMT",
-      "summary": "US airlines prepare to resume Cuba flights&nbsp;&nbsp;USA Today",
-      "source": "Google News Travel"
-    },
-    {
-      "title": "US State Department issues rare regional warning for Caribbean after Cuba attack - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYk5NM1VDR2Y2dnUzczl5bGJJeWZKTDV0ZTJtZVp1eEhUMkFtVTNPNkNpbWgxVldaWnFpSXhwVFcyUVpCbU1aYU9VR1hTekhiVnBtWTFqcmRqNXZ2R3VVSk9naldjaHdTNXVtQXpfSlJPMHRfQ0RzZEtJazVCOTMyY3ZsM0U4UFJXVWJjbXRXQjZ2cWxPNGg3SkQ5Y2VWZExaVWfSAacBQVVfeXFMUGllR09LcTZReEl3b0hVLWhyUDRJQktFcnBpckF1U1o2bHVHVm9LQTgyalhWQzRwVFkyLUtrZWV6RzlhVHI4Mlk2QXZxVGxyWkdPSTU2SzdMaWwxejhWbFZwZGIzVTdZSGJnUEwtLW55MUV5QkZSMy1JWGZXUS0taGtuWVRoNG1IU0hBOTNZd08xMzRQajdhZkdiVERzZnBRZmZDODljQVk?oc=5",
-      "published": "Thu, 31 Dec 2026 16:46:16 GMT",
-      "summary": "US State Department issues rare regional warning for Caribbean after Cuba attack&nbsp;&nbsp;ABC News - Breaking News, Latest News and VideosAmericans should consider leaving Cuba, US Embassy says&nbsp;&nbsp;The Hill\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded i",
+      "summary": "US airlines prepare to resume Cuba flights&nbsp;&nbsp;USA Today\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes&nbsp;&nbsp;CNNAmericans should consider leaving Cuba, US Embassy says&nbsp;&nbsp;The Hill",
       "source": "Google News Travel"
     },
     {
@@ -105,17 +105,17 @@
       "source": "Google News Travel"
     },
     {
-      "title": "Some cargo, charter flights return to Havana after US military strikes - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
-      "published": "Wed, 30 Dec 2026 23:57:08 GMT",
-      "summary": "Some cargo, charter flights return to Havana after US military strikes&nbsp;&nbsp;Reuters",
-      "source": "Google News Travel"
-    },
-    {
       "title": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans' - Fox News",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGtoN0FqdXdfaFRCRnQ0ZGxIcWgwTFRkZXoyR09mX0gzTl8xU19QaFZRMVZObElidHhFTXhPUkRsMGszS2lXeUVhWUpaZ1d2aFlsUFpIamljUEpJM0ViSklWUGhGVjV0dzB3OWhicnBrU3NzU21aMG81WTZfdW5MNFBTb1RjeVBmRE92anY4ZEU5U2d0NHVfLVlHVEt2UXBBQVJzM3BlOGJ0UUxHazlmLUln0gG3AUFVX3lxTE9lU214RjJtWWdnZ3YtMDFBM1JtOFRzcEFNa3dDOTEtWWpZN1ZkMDc0ZjhHdHZrcGZhZ2t5WVNWMDBwblVjYW1fR2FFUzFBX1gwVl83RTlXZ3NUUnVUd3RCTk9lMFZxaERzVmZlVDhUSXF3NlV6MldHUExrdHhqb2h0b0xQUDEzX0xPNlAxNTh1N201ZHdxaUtlNkpEcjFhV0dSM19DUXNpMTJqOXJ1RDIyMHRZWlNROA?oc=5",
       "published": "Wed, 30 Dec 2026 17:23:54 GMT",
       "summary": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans'&nbsp;&nbsp;Fox News",
+      "source": "Google News Travel"
+    },
+    {
+      "title": "Fort Lauderdale airport shuts down after JetBlue incident, passengers evacuated - KEYE",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZVZwd3IwOTJ6cEh6amZiSmV3MzZLaFU4cVJDR0szRzhJdm4wY3VvTHltcVI1QnlsS2RwendzMzNXVkdTYmJGbmp5OC1xdVVQRkl5X3h5N0tBOGpydXhNVTBHczdIMU1JOGZfZHN5RWpQZkZMZGNZekdYUEVfOHZKQk94azY1TlZYclN5Y213Y1hwaUtQXzJ4VUxRMFBjWXVlWlhfdGJaUlF6ZFdQa1IxVFNJQWlmX0tiZElr?oc=5",
+      "published": "Fri, 01 Jan 2027 23:27:26 GMT",
+      "summary": "Fort Lauderdale airport shuts down after JetBlue incident, passengers evacuated&nbsp;&nbsp;KEYE",
       "source": "Google News Travel"
     }
   ]
